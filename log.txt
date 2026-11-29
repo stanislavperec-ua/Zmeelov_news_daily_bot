@@ -1,53 +1,3 @@
-[2026-11-23 11:01:15] Story memory: 99 headlines from the last 96 h
-[2026-11-23 11:01:15] Неизвестный источник (tmz.com): Anne Heche Creditors Object to Her Son's
-[2026-11-23 11:01:15] Неизвестный источник (billboard.com): Miley Cyrus Marries Maxx Morando in Pool
-[2026-11-23 11:01:15] Неизвестный источник (cbssports.com): Tomorrow's Top 25 Today: Ohio State, Ind
-[2026-11-23 11:01:15] Неизвестный источник (bgr.com): These iPhone Customizations Can Make You
-[2026-11-23 11:01:15] Неизвестный источник (247sports.com): Lane Kiffin credits Neyland Stadium crow
-[2026-11-23 11:01:15] Неизвестный источник (sfchronicle.com): SFO will flood next week from huge tides
-[2026-11-23 11:01:15] Пропускаю уже отправленную: 'El Chapo Isidro': Mexican drug lord on FBI's 10 m
-[2026-11-23 11:01:15] Неизвестный источник (ktvz.com): USDA Quietly Releases Bigfoot Files, Inc
-[2026-11-23 11:01:15] Неизвестный источник (gsmarena.com): Motorola Moto Tag 3 listed on Amazon - G
-[2026-11-23 11:01:15] Пропускаю уже отправленную: Virginia reports young child is the state’s first 
-[2026-11-23 11:01:15] Заблокированный источник (sports.yahoo.com): UFC Qatar results: Navajo Stirling deton
-[2026-11-23 11:01:15] Неизвестный источник (newsnationnow.com): New pancreatic cancer drug stops tumor g
-[2026-11-23 11:01:15] Неизвестный источник (foxbusiness.com): Anthropic IPO signals ‘beginning of a go
-[2026-11-23 11:01:15] Неизвестный источник (wdsu.com): St. Tammany deputies: Crossbow killing s
-[2026-11-23 11:01:15] Неизвестный источник (variety.com): "The Hunger Games: Sunrise on the Reapin
-[2026-11-23 11:01:15] Старая новость (2026-11-21T10:18:51Z): Voyager 1 hit one light day but isn't se
-[2026-11-23 11:01:15] Старая новость (2026-11-21T09:34:53Z): Nvidia shuts down Jensen Huang’s comebac
-[2026-11-23 11:01:15] Старая новость (2026-11-21T07:59:58Z): Grand Theft Auto VI shatters entertainme
-[2026-11-23 11:01:15] Старая новость (2026-11-20T18:12:03Z): Supermoon could worsen king tide floodin
-[2026-11-23 11:01:15] Старая новость (2026-11-20T17:47:00Z): SpaceX Dragon cargo capsule heads home t
-[2026-11-23 11:01:15] Старая новость (2026-11-19T19:24:00Z): Big Tech companies are the butt of the j
-[2026-11-23 11:01:15] Старая новость (2026-11-19T18:50:00Z): Studies: Blood test has potential to det
-[2026-11-23 11:01:15] Мировые новости: найдено 9 после фильтрации
-[2026-11-23 11:01:17] Редакторский отбор: выбраны позиции [1, 8, 3, 5]
-[2026-11-23 11:01:17] Обрабатываю: Turkey's final draft at UN climate talks doesn't mention the | https://apnews.com/article/climate-un-turkey-fossil-fuels-global-warmi
-[2026-11-23 11:01:17] Попытка 1 для: Turkey's final draft at UN climate talks
-[2026-11-23 11:01:20] Успешно, получено 871 символов
-[2026-11-23 11:01:20] Обрабатываю: BepiColombo finally reaches Mercury after eight-year odyssey | https://www.nature.com/articles/d41586-026-03803-8
-[2026-11-23 11:01:21] Полный текст получен (2939 символов)
-[2026-11-23 11:01:21] Попытка 1 для: BepiColombo finally reaches Mercury afte
-[2026-11-23 11:01:25] Успешно, получено 1946 символов
-[2026-11-23 11:01:25] Обрабатываю: Abdul El-Sayed catches Trump’s attention with pitch for ‘Tru | https://www.nbcnews.com/politics/donald-trump/abdul-el-sayed-catches-t
-[2026-11-23 11:01:25] Полный текст получен (2588 символов)
-[2026-11-23 11:01:25] Попытка 1 для: Abdul El-Sayed catches Trump’s attention
-[2026-11-23 11:01:30] Успешно, получено 1603 символов
-[2026-11-23 11:01:30] Обрабатываю: Princeton University student detained by ICE at Reagan Airpo | https://www.cbsnews.com/philadelphia/news/princeton-student-ice/
-[2026-11-23 11:01:30] Полный текст получен (2446 символов)
-[2026-11-23 11:01:30] Попытка 1 для: Princeton University student detained by
-[2026-11-23 11:01:49] Успешно, получено 1784 символов
-[2026-11-23 11:01:53] Пауза 60 секунд...
-[2026-11-23 11:02:53] Пауза 60 секунд...
-[2026-11-23 11:03:54] Пауза 60 секунд...
-[2026-11-23 11:04:54] sent_urls.txt обрезан: 304 -> 300
-[2026-11-23 11:04:54] === Блок midday завершён ===
-[2026-11-23 16:01:08] Загружено 300 уже отправленных новостей
-[2026-11-23 16:01:08] === Запуск блока: evening (тест: False) ===
-[2026-11-23 16:01:08] Story memory: 96 headlines from the last 96 h
-[2026-11-23 16:01:08] Неизвестный источник (usatoday.com): 'Saturday Night Live' 'Sister' sketch sh
-[2026-11-23 16:01:08] Неизвестный источник (macrumors.com): Apple Black Friday Deals Available Now: 
 [2026-11-23 16:01:08] Заблокированный источник (sports.yahoo.com): Fantasy Football Start 'Em, Sit 'Em: Wee
 [2026-11-23 16:01:08] Неизвестный источник (people.com): “90 Day Fiancé” Star Sheila Mangubat Die
 [2026-11-23 16:01:08] Неизвестный источник (rollingstone.com): Miley Cyrus and Maxx Morando Marry at Pa
@@ -2998,3 +2948,53 @@
 [2026-11-29 08:04:06] Пауза 60 секунд...
 [2026-11-29 08:05:06] sent_urls.txt обрезан: 304 -> 300
 [2026-11-29 08:05:06] === Блок ai_morning завершён ===
+[2026-11-29 11:01:01] Загружено 300 уже отправленных новостей
+[2026-11-29 11:01:01] === Запуск блока: midday (тест: False) ===
+[2026-11-29 11:01:01] Story memory: 97 headlines from the last 96 h
+[2026-11-29 11:01:01] Неизвестный источник (sfgate.com): Horoscope for Saturday, 11/28/26 by Chri
+[2026-11-29 11:01:01] Неизвестный источник (cbssports.com): Texas outlasts Texas A&M: Longhorns book
+[2026-11-29 11:01:01] Неизвестный источник (espn.com): Steelers, fueled by jabs over Aaron Rodg
+[2026-11-29 11:01:01] Спорт, пропускаю: WWE star Bronson Reed dies at 38 due to 
+[2026-11-29 11:01:01] Лента обновлений, пропускаю: Iran War Updates: U.S. forces disable co
+[2026-11-29 11:01:01] Пропускаю уже отправленную: 'Poison seller' Kenneth Law apologises in court to
+[2026-11-29 11:01:01] Неизвестный источник (foxnews.com): Low levels of common vitamin could be st
+[2026-11-29 11:01:01] Пропускаю уже отправленную: Trump officials to speed president’s projects with
+[2026-11-29 11:01:01] Неизвестный источник (foxnews.com): Cowboys' Jerry Jones makes statement on 
+[2026-11-29 11:01:01] Неизвестный источник (pbs.org): Canada's Supreme Court largely upholds a
+[2026-11-29 11:01:01] Неизвестный источник (hollywoodreporter.com): Ben Stiller Says Ariana Grande Exceeded 
+[2026-11-29 11:01:01] Неизвестный источник (eurogamer.net): Yooka-Laylee studio explains upcoming De
+[2026-11-29 11:01:01] Неизвестный источник (marketwatch.com): Stock Market News Nov. 27, 2026: Dow zoo
+[2026-11-29 11:01:01] Неизвестный источник (macrumors.com): The MacRumors Show: iPhone Air 2 and iPh
+[2026-11-29 11:01:01] Пропускаю уже отправленную: BepiColombo’s long-awaited arrival at Mercury isn’
+[2026-11-29 11:01:01] Неизвестный источник (rollbamaroll.com): Jumbo Package: Iron Bowl previews, Black
+[2026-11-29 11:01:01] Неизвестный источник (247wallst.com): Jensen Huang Said Nvidia’s Blackwell Chi
+[2026-11-29 11:01:01] Старая новость (2026-11-27T10:35:00Z): EPA Issues Lead Update After Iowa Army A
+[2026-11-29 11:01:01] Старая новость (2026-11-26T21:23:36Z): In 2015, a prospector in Australia dug u
+[2026-11-29 11:01:01] Старая новость (2026-11-26T16:52:29Z): ESA's Hera Mission Reveals Stadium-Sized
+[2026-11-29 11:01:01] Старая новость (2026-11-26T13:47:09Z): Congo Ebola outbreak reaches 12,000 case
+[2026-11-29 11:01:01] Старая новость (2026-11-24T23:02:54Z): Wisconsin reports 3rd measles death, as 
+[2026-11-29 11:01:01] Мировые новости: найдено 8 после фильтрации
+[2026-11-29 11:01:04] Редакторский отбор: выбраны позиции [1, 2, 5, 6]
+[2026-11-29 11:01:04] Обрабатываю: Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic  | https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-wi
+[2026-11-29 11:01:05] Полный текст получен (3000 символов)
+[2026-11-29 11:01:05] Попытка 1 для: Israeli ‘direct hit ‘on Doctors Without 
+[2026-11-29 11:01:07] Успешно, получено 1535 символов
+[2026-11-29 11:01:07] Обрабатываю: Hundreds of thousands still without power after severe Thank | https://www.nbcnews.com/news/us-news/much-country-thanksgiving-feature
+[2026-11-29 11:01:08] Полный текст получен (3000 символов)
+[2026-11-29 11:01:08] Попытка 1 для: Hundreds of thousands still without powe
+[2026-11-29 11:01:11] Успешно, получено 1680 символов
+[2026-11-29 11:01:11] Обрабатываю: Two American Airlines planes clip wings before takeoff at Re | https://www.bbc.com/news/articles/cqkgr4g5nrnlo
+[2026-11-29 11:01:12] Полный текст получен (3000 символов)
+[2026-11-29 11:01:12] Попытка 1 для: Two American Airlines planes clip wings 
+[2026-11-29 11:01:24] Успешно, получено 1195 символов
+[2026-11-29 11:01:24] Обрабатываю: Postponed Macy's 100th Thanksgiving parade mostly the same,  | https://apnews.com/article/macys-thanksgiving-day-parade-rescheduled-b
+[2026-11-29 11:01:24] Попытка 1 для: Postponed Macy's 100th Thanksgiving para
+[2026-11-29 11:01:34] Ошибка (попытка 1): Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kjyc495rffebezqxrk8rymn9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6098, Requested 1929. Please try again in 202.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'
+[2026-11-29 11:01:34] Лимит запросов, ждём 60 секунд...
+[2026-11-29 11:02:34] Попытка 2 для: Postponed Macy's 100th Thanksgiving para
+[2026-11-29 11:02:36] Успешно, получено 1038 символов
+[2026-11-29 11:02:39] Пауза 60 секунд...
+[2026-11-29 11:03:40] Пауза 60 секунд...
+[2026-11-29 11:04:40] Пауза 60 секунд...
+[2026-11-29 11:05:40] sent_urls.txt обрезан: 304 -> 300
+[2026-11-29 11:05:40] === Блок midday завершён ===
