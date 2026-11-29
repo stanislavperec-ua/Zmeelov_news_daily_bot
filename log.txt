@@ -1,109 +1,3 @@
-[2026-11-23 06:01:18] Попытка 1 для: 'El Chapo Isidro': Mexican drug lord on 
-[2026-11-23 06:01:36] Успешно, получено 1802 символов
-[2026-11-23 06:01:36] Обрабатываю: Virginia reports young child is the state’s first measles de | https://apnews.com/article/measles-child-dies-virginia-e0c572252ece06a
-[2026-11-23 06:01:36] Попытка 1 для: Virginia reports young child is the stat
-[2026-11-23 06:01:49] Успешно, получено 702 символов
-[2026-11-23 06:01:52] Пауза 60 секунд...
-[2026-11-23 06:02:53] Пауза 60 секунд...
-[2026-11-23 06:03:53] Пауза 60 секунд...
-[2026-11-23 06:04:54] Обрабатываю: Death toll from Russian attack in Kyiv region's Dymer rises  | https://www.ukrinform.net/rubric-ato/4187507-death-toll-from-russian-a
-[2026-11-23 06:04:55] Полный текст получен (772 символов)
-[2026-11-23 06:04:55] Попытка 1 для: Death toll from Russian attack in Kyiv r
-[2026-11-23 06:04:56] Успешно, получено 968 символов
-[2026-11-23 06:04:56] Обрабатываю: Cyprus expels two Russian diplomats over suspected espionage | https://www.ukrinform.net/rubric-polytics/4187487-cyprus-expels-two-ru
-[2026-11-23 06:04:57] Полный текст получен (1677 символов)
-[2026-11-23 06:04:57] Попытка 1 для: Cyprus expels two Russian diplomats over
-[2026-11-23 06:05:00] Успешно, получено 1623 символов
-[2026-11-23 06:05:00] Обрабатываю: Russian drones strike two districts of Kharkiv | https://www.ukrinform.net/rubric-ato/4187508-russian-drones-strike-two
-[2026-11-23 06:05:01] Полный текст получен (825 символов)
-[2026-11-23 06:05:01] Попытка 1 для: Russian drones strike two districts of K
-[2026-11-23 06:05:03] Успешно, получено 1127 символов
-[2026-11-23 06:05:06] Пауза 60 секунд...
-[2026-11-23 06:06:06] Пауза 60 секунд...
-[2026-11-23 06:07:07] sent_urls.txt обрезан: 307 -> 300
-[2026-11-23 06:07:07] === Блок morning завершён ===
-[2026-11-23 08:01:05] Загружено 300 уже отправленных новостей
-[2026-11-23 08:01:05] === Запуск блока: ai_morning (тест: False) ===
-[2026-11-23 08:01:05] Story memory: 99 headlines from the last 96 h
-[2026-11-23 08:01:05] RSS The Guardian: 20 записей
-[2026-11-23 08:01:05] RSS Wired: 10 записей
-[2026-11-23 08:01:05] RSS TechCrunch: код 403
-[2026-11-23 08:01:05] RSS Ars Technica: 20 записей
-[2026-11-23 08:01:06] RSS MIT Technology Review: 10 записей
-[2026-11-23 08:01:06] RSS BBC News: 21 записей
-[2026-11-23 08:01:06] RSS IEEE Spectrum: 30 записей
-[2026-11-23 08:01:06] AI feeds: 7 candidates from quality outlets
-[2026-11-23 08:01:06] NewsAPI (AI): пришло 24 статей
-[2026-11-23 08:01:06] Нет фото: steuermaschine 0.1.0
-[2026-11-23 08:01:06] Неизвестный источник (rte.ie): Spy and sell: The murky history of econo
-[2026-11-23 08:01:06] Неизвестный источник (sundaytimes.timeslive.co.za): ARTHUR GOLDSTUCK | Eskom finds a new fut
-[2026-11-23 08:01:06] Неизвестный источник (thehindubusinessline.com): Hero FinCorp aims to double loan disburs
-[2026-11-23 08:01:06] Нет фото: Do monkeys use facial expressions?
-[2026-11-23 08:01:06] Неизвестный источник (researchbuzz.me): AI Agent Misinformation, Environmental R
-[2026-11-23 08:01:06] Неизвестный источник (weeklyosm.eu): weeklyOSM: weeklyOSM 852
-[2026-11-23 08:01:06] Нет фото: artificialbrains-sdk 0.4.3
-[2026-11-23 08:01:06] Неизвестный источник (deadline.com): ‘Artificial’ Filmmaker Luca Guadagnino O
-[2026-11-23 08:01:06] Неизвестный источник (cryptobriefing.com): Airbnb authorizes $12 billion buyback af
-[2026-11-23 08:01:06] Нет фото: artificial-intelligence-local 0.0.23b471
-[2026-11-23 08:01:06] Неизвестный источник (siliconangle.com): Sovereign AI: Where control becomes an a
-[2026-11-23 08:01:06] Неизвестный источник (business-standard.com): Hero FinCorp aims to double loan disburs
-[2026-11-23 08:01:06] Неизвестный источник (digitaljournal.com): BlackBerry’s next reinvention: From conn
-[2026-11-23 08:01:06] Неизвестный источник (digitaljournal.com): Canada looks to strengthen its computer 
-[2026-11-23 08:01:06] Заблокированный источник (dailymail.com): Former IRGC commander behind Iran's brut
-[2026-11-23 08:01:06] Неизвестный источник (usatoday.com): When is the best time to buy StubHub tic
-[2026-11-23 08:01:06] Неизвестный источник (timesofindia.indiatimes.com): Florida deploys solar-powered robot rabb
-[2026-11-23 08:01:06] Неизвестный источник (thestar.com): A data centre moved in. Now Cambridge fa
-[2026-11-23 08:01:06] Неизвестный источник (motherjones.com): The Cozy Radicalism of DIY Repair Cafés
-[2026-11-23 08:01:06] Неизвестный источник (timesofindia.indiatimes.com): The tank was once king of the battlefiel
-[2026-11-23 08:01:06] Неизвестный источник (autoexpress.co.uk): Ford Ranger vs BYD Shark: USA and China 
-[2026-11-23 08:01:06] Неизвестный источник (m.economictimes.com): In 2018, Florida reused 6,000 tons of co
-[2026-11-23 08:01:06] AI news: 7 candidates from quality and trusted outlets
-[2026-11-23 08:01:06] Not enough quality AI candidates, adding second-tier outlets
-[2026-11-23 08:01:06] Нет фото: steuermaschine 0.1.0
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: Spy and sell: The murky history of economic espion
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: ARTHUR GOLDSTUCK | Eskom finds a new future in AI
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: Hero FinCorp aims to double loan disbursements ove
-[2026-11-23 08:01:06] Нет фото: Do monkeys use facial expressions?
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: weeklyOSM: weeklyOSM 852
-[2026-11-23 08:01:06] Нет фото: artificialbrains-sdk 0.4.3
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: Airbnb authorizes $12 billion buyback after its fa
-[2026-11-23 08:01:06] Нет фото: artificial-intelligence-local 0.0.23b471
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: Sovereign AI: Where control becomes an architectur
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: Hero FinCorp aims to double loan disbursements ove
-[2026-11-23 08:01:06] Пропускаю уже отправленную: BlackBerry’s next reinvention: From connected cars
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: Canada looks to strengthen its computer chip suppl
-[2026-11-23 08:01:06] Заблокированный источник (dailymail.com): Former IRGC commander behind Iran's brut
-[2026-11-23 08:01:06] Спорт, пропускаю: When is the best time to buy StubHub tic
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: Florida deploys solar-powered robot rabbits to lur
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: A data centre moved in. Now Cambridge faces a powe
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: The Cozy Radicalism of DIY Repair Cafés
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: Ford Ranger vs BYD Shark: USA and China hold a fei
-[2026-11-23 08:01:06] Не про ИИ, пропускаю: In 2018, Florida reused 6,000 tons of concrete fro
-[2026-11-23 08:01:06] AI news: 9 candidates after filtering
-[2026-11-23 08:01:09] Редакторский отбор: выбраны позиции [2, 3, 1, 7]
-[2026-11-23 08:01:09] Обрабатываю: San Francisco is enjoying an AI boom, but worries about a cr | https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&amp;at
-[2026-11-23 08:01:09] Полный текст получен (3000 символов)
-[2026-11-23 08:01:09] Попытка 1 для: San Francisco is enjoying an AI boom, bu
-[2026-11-23 08:01:13] Успешно, получено 1938 символов
-[2026-11-23 08:01:13] Обрабатываю: AI Agent Misinformation, Environmental Racism, New York Ener | https://researchbuzz.me/2026/11/21/ai-agent-misinformation-environment
-[2026-11-23 08:01:13] Текст не совпадает с заголовком, беру описание: https://researchbuzz.me/2026/11/21/ai-agent-misinformation-e
-[2026-11-23 08:01:13] Попытка 1 для: AI Agent Misinformation, Environmental R
-[2026-11-23 08:01:16] Успешно, получено 850 символов
-[2026-11-23 08:01:16] Обрабатываю: Victorian Liberal party uses AI to write Jess Wilson’s tribu | https://www.theguardian.com/australia-news/2026/nov/23/victorian-liber
-[2026-11-23 08:01:16] Полный текст получен (3000 символов)
-[2026-11-23 08:01:16] Попытка 1 для: Victorian Liberal party uses AI to write
-[2026-11-23 08:01:18] Успешно, получено 1365 символов
-[2026-11-23 08:01:18] Обрабатываю: Why I won’t leave mathematics, despite AI solving centuries- | https://www.theguardian.com/commentisfree/2026/nov/22/why-i-wont-leave
-[2026-11-23 08:01:18] Полный текст получен (3000 символов)
-[2026-11-23 08:01:18] Попытка 1 для: Why I won’t leave mathematics, despite A
-[2026-11-23 08:01:38] Успешно, получено 2023 символов
-[2026-11-23 08:01:41] Пауза 60 секунд...
-[2026-11-23 08:02:41] Пауза 60 секунд...
-[2026-11-23 08:03:42] Пауза 60 секунд...
-[2026-11-23 08:04:43] sent_urls.txt обрезан: 304 -> 300
-[2026-11-23 08:04:43] === Блок ai_morning завершён ===
-[2026-11-23 11:01:15] Загружено 300 уже отправленных новостей
-[2026-11-23 11:01:15] === Запуск блока: midday (тест: False) ===
 [2026-11-23 11:01:15] Story memory: 99 headlines from the last 96 h
 [2026-11-23 11:01:15] Неизвестный источник (tmz.com): Anne Heche Creditors Object to Her Son's
 [2026-11-23 11:01:15] Неизвестный источник (billboard.com): Miley Cyrus Marries Maxx Morando in Pool
@@ -2998,3 +2892,109 @@
 [2026-11-29 06:06:24] Пауза 60 секунд...
 [2026-11-29 06:07:25] sent_urls.txt обрезан: 307 -> 300
 [2026-11-29 06:07:25] === Блок morning завершён ===
+[2026-11-29 08:01:10] Загружено 300 уже отправленных новостей
+[2026-11-29 08:01:10] === Запуск блока: ai_morning (тест: False) ===
+[2026-11-29 08:01:10] Story memory: 93 headlines from the last 96 h
+[2026-11-29 08:01:10] RSS The Guardian: код 403
+[2026-11-29 08:01:10] RSS Wired: 10 записей
+[2026-11-29 08:01:10] RSS TechCrunch: код 403
+[2026-11-29 08:01:10] RSS Ars Technica: 20 записей
+[2026-11-29 08:01:10] RSS MIT Technology Review: 10 записей
+[2026-11-29 08:01:10] RSS BBC News: 21 записей
+[2026-11-29 08:01:11] RSS IEEE Spectrum: 30 записей
+[2026-11-29 08:01:11] AI feeds: 0 candidates from quality outlets
+[2026-11-29 08:01:11] NewsAPI (AI): пришло 40 статей
+[2026-11-29 08:01:11] Неизвестный источник (livemint.com): Swiggy Instamart to lay off 340 employee
+[2026-11-29 08:01:11] Нет фото: steuermaschine 0.4.6
+[2026-11-29 08:01:11] Нет фото: steuermaschine 0.4.5
+[2026-11-29 08:01:11] Заблокированный источник (naturalnews.com): “The Health Ranger’s Guide to Surviving 
+[2026-11-29 08:01:11] Заблокированный источник (naturalnews.com): Critics warn of rights erosion as new cr
+[2026-11-29 08:01:11] Заблокированный источник (naturalnews.com): The hidden Gates: Tracing the money from
+[2026-11-29 08:01:11] Неизвестный источник (thehindubusinessline.com): The new agronomist at the counter: How A
+[2026-11-29 08:01:11] Неизвестный источник (ldd.news): US Approves Musk’s Plan for One Million 
+[2026-11-29 08:01:11] Нет фото: Where is the Axolotl Lake?
+[2026-11-29 08:01:11] Неизвестный источник (business-standard.com): OpenAI accuses Apple of trade secret the
+[2026-11-29 08:01:11] Неизвестный источник (abc.net.au): Calls for AI road signs after increased 
+[2026-11-29 08:01:11] Неизвестный источник (livemint.com): OpenAI vs Apple: What is the trade secre
+[2026-11-29 08:01:11] Неизвестный источник (cryptobriefing.com): CryptoStar shareholders to vote on share
+[2026-11-29 08:01:11] Заблокированный источник (biztoc.com): TrueLayer and Papa Johns Pit Pay by Bank
+[2026-11-29 08:01:11] Нет фото: CSTO-Net: a generative adversarial netwo
+[2026-11-29 08:01:11] Неизвестный источник (pymnts.com): TrueLayer and Papa Johns Pit Pay by Bank
+[2026-11-29 08:01:11] Неизвестный источник (cryptobriefing.com): Cryptostar Corp plans shift to AI and HP
+[2026-11-29 08:01:11] Неизвестный источник (cryptobriefing.com): FCC conditionally approves SpaceX plan f
+[2026-11-29 08:01:11] Неизвестный источник (siliconangle.com): Hackers reportedly breach key US Air For
+[2026-11-29 08:01:11] Нет фото: Emotional Perception AI v UK Patent Law
+[2026-11-29 08:01:11] Неизвестный источник (oag.state.va.us): States sue SpaceX to stop Grok from gene
+[2026-11-29 08:01:11] Заблокированный источник (dailymail.com): Guy Fieri fans stunned by new photos as 
+[2026-11-29 08:01:11] Заблокированный источник (dailymail.com): Nvidia's most powerful computer chips di
+[2026-11-29 08:01:11] Неизвестный источник (zycrypto.com): Ethereum’s Next Move: Is the Bottom In, 
+[2026-11-29 08:01:11] Нет фото: geoai-py 0.44.1
+[2026-11-29 08:01:11] Нет фото: feagi 2.6.27
+[2026-11-29 08:01:11] Нет фото: geoai-py 0.44.0
+[2026-11-29 08:01:11] Неизвестный источник (ipwatchdog.com): Other Barks & Bites for Friday, November
+[2026-11-29 08:01:11] Неизвестный источник (timesofindia.indiatimes.com): Swiggy cuts 340 jobs at Instamart
+[2026-11-29 08:01:11] Неизвестный источник (variety.com): Spain Nears New India Co-Production Pact
+[2026-11-29 08:01:11] Неизвестный источник (designboom.com): a review of midcentury kinetic environme
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Welcome to the Repair Café, Where Neighbors Fight 
+[2026-11-29 08:01:11] Неизвестный источник (publishingperspectives.com): Beyond the Bottleneck: Why Literary IP a
+[2026-11-29 08:01:11] Неизвестный источник (thehindubusinessline.com): Election Commission fixes website flaw e
+[2026-11-29 08:01:11] Неизвестный источник (newsbtc.com): Zcash Developers Race to Secure Crypto. 
+[2026-11-29 08:01:11] Неизвестный источник (en.antaranews.com): interpack China 2026 Grandly Opens in Sh
+[2026-11-29 08:01:11] Неизвестный источник (business-standard.com): Only 20-30% of eligible Indian exports u
+[2026-11-29 08:01:11] AI news: 2 candidates from quality and trusted outlets
+[2026-11-29 08:01:11] Not enough quality AI candidates, adding second-tier outlets
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Swiggy Instamart to lay off 340 employees amid mou
+[2026-11-29 08:01:11] Нет фото: steuermaschine 0.4.6
+[2026-11-29 08:01:11] Нет фото: steuermaschine 0.4.5
+[2026-11-29 08:01:11] Заблокированный источник (naturalnews.com): “The Health Ranger’s Guide to Surviving 
+[2026-11-29 08:01:11] Заблокированный источник (naturalnews.com): Critics warn of rights erosion as new cr
+[2026-11-29 08:01:11] Заблокированный источник (naturalnews.com): The hidden Gates: Tracing the money from
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: US Approves Musk’s Plan for One Million Space Sate
+[2026-11-29 08:01:11] Нет фото: Where is the Axolotl Lake?
+[2026-11-29 08:01:11] Same story already published: OpenAI accuses Apple of trade secret theft, unfair ~ OpenAI counter-sues Apple over alleged theft of tr
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: CryptoStar shareholders to vote on share consolida
+[2026-11-29 08:01:11] Заблокированный источник (biztoc.com): TrueLayer and Papa Johns Pit Pay by Bank
+[2026-11-29 08:01:11] Нет фото: CSTO-Net: a generative adversarial netwo
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: FCC conditionally approves SpaceX plan for up to 1
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Hackers reportedly breach key US Air Force cloud p
+[2026-11-29 08:01:11] Нет фото: Emotional Perception AI v UK Patent Law
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: States sue SpaceX to stop Grok from generating chi
+[2026-11-29 08:01:11] Заблокированный источник (dailymail.com): Guy Fieri fans stunned by new photos as 
+[2026-11-29 08:01:11] Заблокированный источник (dailymail.com): Nvidia's most powerful computer chips di
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Ethereum’s Next Move: Is the Bottom In, or Is $1,5
+[2026-11-29 08:01:11] Нет фото: geoai-py 0.44.1
+[2026-11-29 08:01:11] Нет фото: feagi 2.6.27
+[2026-11-29 08:01:11] Нет фото: geoai-py 0.44.0
+[2026-11-29 08:01:11] Пропускаю уже отправленную: Other Barks & Bites for Friday, November 27: EUIPO
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Swiggy cuts 340 jobs at Instamart
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Spain Nears New India Co-Production Pact as It Wra
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: a review of midcentury kinetic environments: when 
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Welcome to the Repair Café, Where Neighbors Fight 
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Beyond the Bottleneck: Why Literary IP and Transme
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Election Commission fixes website flaw exposing vo
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Zcash Developers Race to Secure Crypto. Can Quantu
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: interpack China 2026 Grandly Opens in Shanghai Tod
+[2026-11-29 08:01:11] Не про ИИ, пропускаю: Only 20-30% of eligible Indian exports use FTA ben
+[2026-11-29 08:01:11] AI news: 7 candidates after filtering
+[2026-11-29 08:01:13] Редакторский отбор: выбраны позиции [2, 3, 4, 7]
+[2026-11-29 08:01:13] Обрабатываю: AI shopping agents are having a moment, but Amazon and a gro | https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.htm
+[2026-11-29 08:01:13] Полный текст получен (3000 символов)
+[2026-11-29 08:01:13] Попытка 1 для: AI shopping agents are having a moment, 
+[2026-11-29 08:01:18] Успешно, получено 1650 символов
+[2026-11-29 08:01:18] Обрабатываю: The new agronomist at the counter: How AI is reshaping what  | https://www.thehindubusinessline.com/economy/agri-business/the-new-agr
+[2026-11-29 08:01:18] Полный текст получен (3000 символов)
+[2026-11-29 08:01:18] Попытка 1 для: The new agronomist at the counter: How A
+[2026-11-29 08:01:21] Успешно, получено 1902 символов
+[2026-11-29 08:01:21] Обрабатываю: Calls for AI road signs after increased cassowary road death | https://www.abc.net.au/news/2026-11-28/calls-for-cassowary-ai-signs-am
+[2026-11-29 08:01:22] Полный текст получен (3000 символов)
+[2026-11-29 08:01:22] Попытка 1 для: Calls for AI road signs after increased 
+[2026-11-29 08:01:42] Успешно, получено 1842 символов
+[2026-11-29 08:01:42] Обрабатываю: Cryptostar Corp plans shift to AI and HPC equipment hosting  | https://cryptobriefing.com/cryptostar-ai-hpc-hosting-utah/
+[2026-11-29 08:01:42] Полный текст получен (3000 символов)
+[2026-11-29 08:01:42] Попытка 1 для: Cryptostar Corp plans shift to AI and HP
+[2026-11-29 08:02:01] Успешно, получено 1910 символов
+[2026-11-29 08:02:04] Пауза 60 секунд...
+[2026-11-29 08:03:05] Пауза 60 секунд...
+[2026-11-29 08:04:06] Пауза 60 секунд...
+[2026-11-29 08:05:06] sent_urls.txt обрезан: 304 -> 300
+[2026-11-29 08:05:06] === Блок ai_morning завершён ===
