@@ -1,48 +1,3 @@
-[2026-11-24 16:01:12] Неизвестный источник (foxnews.com): Popular bedroom supplements often fail t
-[2026-11-24 16:01:12] Заблокированный источник (finance.yahoo.com): Stock market today: Dow, S&P 500, Nasdaq
-[2026-11-24 16:01:12] Неизвестный источник (nbcsports.com): Cam Skattebo on unretiring the backflip:
-[2026-11-24 16:01:12] Неизвестный источник (weather.com): Thanksgiving travel forecast 2026: storm
-[2026-11-24 16:01:12] Неизвестный источник (espn.com): 49ers' Brock Purdy beats Vikings blitz, 
-[2026-11-24 16:01:12] Неизвестный источник (androidauthority.com): GrapheneOS just built its own RCS messag
-[2026-11-24 16:01:12] Спорт, пропускаю: Giants intercept Trevor Lawrence twice a
-[2026-11-24 16:01:12] Неизвестный источник (mlb.com): Skubal joining Mets for 9 years, $450M (
-[2026-11-24 16:01:12] Неизвестный источник (phys.org): JWST finds a possible black hole that gr
-[2026-11-24 16:01:12] Старая новость (2026-11-20T10:00:07Z): Galactic shock: Discovery challenges our
-[2026-11-24 16:01:12] Мировые новости: найдено 10 после фильтрации
-[2026-11-24 16:01:14] Редакторский отбор: выбраны позиции [1, 3, 9, 6]
-[2026-11-24 16:01:15] RSS Ukrinform: 30 записей
-[2026-11-24 16:01:16] RSS Ukrinform: 30 записей
-[2026-11-24 16:01:17] Пропускаю уже отправленную: Ukrainian drone units hit over 4,000 Russian groun
-[2026-11-24 16:01:17] Пропускаю уже отправленную: Ukraine's Defense Forces destroy 1,004 Russian tan
-[2026-11-24 16:01:17] RSS Euromaidan Press: 29 записей
-[2026-11-24 16:01:17] NewsAPI (мировые про Украину): пришло 48 статей
-[2026-11-24 16:01:17] Заблокированный источник (biztoc.com): Merz urges new round of Ukraine negotiat
-[2026-11-24 16:01:17] Нет фото: “They’re Hiding Pedophiles”: Only 23 of 
-[2026-11-24 16:01:17] Заблокированный источник (breitbart.com): Moscow Accuses Neighbouring Estonia of '
-[2026-11-24 16:01:17] Спорт, пропускаю: UK confirmed as 2035 Women's World Cup h
-[2026-11-24 16:01:17] Нет фото: 12,000 evacuated from Don Toliver concer
-[2026-11-24 16:01:17] Заблокированный источник (biztoc.com): Ukraine confirms striking Russia's Perm 
-[2026-11-24 16:01:17] Заблокированный источник (biztoc.com): Russia claims strike on cargo ship near 
-[2026-11-24 16:01:17] Заблокированный источник (biztoc.com): Rutte: For every incident in Europe, mor
-[2026-11-24 16:01:17] Заблокированный источник (biztoc.com): Russia makes a new ballistic missile eve
-[2026-11-24 16:01:17] Заблокированный источник (rt-english.com): Moscow summons Baltic state envoy over b
-[2026-11-24 16:01:17] Нет фото: mova-tts 0.2.0
-[2026-11-24 16:01:17] Нет фото: What will Susan Collins’ loss mean to Ma
-[2026-11-24 16:01:17] Нет фото: The 30 Thanksgiving Movies Actually Wort
-[2026-11-24 16:01:17] Заблокированный источник (nypost.com): Poland says Russia allegedly twice tried
-[2026-11-24 16:01:17] Нет фото: Ukrainian Attack Off Coast of Libya Show
-[2026-11-24 16:01:17] Нет фото: Reactor Permits Pile Up Under Trump as D
-[2026-11-24 16:01:17] Заблокированный источник (biztoc.com): Ukraine Sinks Russian Warship off Libyan
-[2026-11-24 16:01:17] Заблокированный источник (breitbart.com): Ukraine Claims Responsibility For Sinkin
-[2026-11-24 16:01:17] Нет фото: AI development is too vital to US securi
-[2026-11-24 16:01:17] Нет фото: Lamentation Of A California Conservative
-[2026-11-24 16:01:17] Нет фото: Ukraine sinks Russian warship off Libya 
-[2026-11-24 16:01:17] Заблокированный источник (biztoc.com): Zelenskyy hails Ukraine's attack on a Ru
-[2026-11-24 16:01:17] Заблокированный источник (biztoc.com): Draganfly Signs Two Agreements at Canadi
-[2026-11-24 16:01:17] Заблокированный источник (biztoc.com): The British Army brought in a battle-tes
-[2026-11-24 16:01:17] Нет фото: NYT Columnist Thought He Had a Tough Que
-[2026-11-24 16:01:17] Same story twice in candidates: Blocked Kerch Strait further traps Russia's Black 
-[2026-11-24 16:01:17] Same story twice in candidates: Zelensky confirms strike on Russian ship in Gulf o
 [2026-11-24 16:01:17] Same story twice in candidates: Russian drone attack on Korosten railway station k
 [2026-11-24 16:01:17] Same story twice in candidates: Hospital damaged in Russian attack on Odesa
 [2026-11-24 16:01:17] Same story twice in candidates: Ukrainian forces hit Russian military truck concen
@@ -2998,3 +2953,48 @@
 [2026-11-30 08:03:25] Пауза 60 секунд...
 [2026-11-30 08:04:25] sent_urls.txt обрезан: 304 -> 300
 [2026-11-30 08:04:25] === Блок ai_morning завершён ===
+[2026-11-30 11:01:09] Загружено 300 уже отправленных новостей
+[2026-11-30 11:01:09] === Запуск блока: midday (тест: False) ===
+[2026-11-30 11:01:09] Story memory: 100 headlines from the last 96 h
+[2026-11-30 11:01:09] Неизвестный источник (abc7.com): Live updates: 5.0 magnitude quake near M
+[2026-11-30 11:01:09] Заблокированный источник (sports.yahoo.com): Yahoo Top 10: Alabama's playoff hopes ma
+[2026-11-30 11:01:09] Неизвестный источник (foxnews.com): US forces reportedly repel suspected Ira
+[2026-11-30 11:01:09] Пропускаю уже отправленную: Israel’s Netanyahu offers to let Eisenkot lead fir
+[2026-11-30 11:01:09] Неизвестный источник (espn.com): Lincoln Riley believes USC among top 12 
+[2026-11-30 11:01:09] Неизвестный источник (ksl.com): Tracking measles cases in the United Sta
+[2026-11-30 11:01:09] Неизвестный источник (cagesideseats.com): WWE Survivor Series 2026 results, live m
+[2026-11-30 11:01:09] Неизвестный источник (usatoday.com): Martha Stewart suffers NSFW Thanksgiving
+[2026-11-30 11:01:09] Неизвестный источник (247sports.com): Watch: Kyle Whittingham makes his case f
+[2026-11-30 11:01:09] Неизвестный источник (newsday.com): Health officials urge flu shots, with ca
+[2026-11-30 11:01:09] Неизвестный источник (spaceflightnow.com): Live coverage: NASA, SpaceX to launch No
+[2026-11-30 11:01:09] Неизвестный источник (cbssports.com): Steelers' Mason Rudolph appears to pick 
+[2026-11-30 11:01:09] Пропускаю уже отправленную: Cyberattack hits U.K. work and pensions department
+[2026-11-30 11:01:09] Неизвестный источник (mashable.com): Wordle today: The answer and hints for N
+[2026-11-30 11:01:09] Неизвестный источник (gsmarena.com): Deal: the Apple AirPods Pro 3 are 40% of
+[2026-11-30 11:01:09] Неизвестный источник (tomsguide.com): Black Friday TV deals are still going st
+[2026-11-30 11:01:09] Старая новость (2026-11-28T07:30:01Z): Uganda starts mRNA Ebola vaccine trial i
+[2026-11-30 11:01:09] Старая новость (2026-11-27T20:20:06Z): Hera reveals stadium-sized asteroid crat
+[2026-11-30 11:01:09] Старая новость (2026-11-27T20:00:00Z): Measles cases continue to increase in Mi
+[2026-11-30 11:01:09] Старая новость (2026-11-27T17:14:15Z): BepiColombo’s long-awaited arrival at Me
+[2026-11-30 11:01:09] Старая новость (2026-11-25T16:21:38Z): How To Get an iPhone Duo or iPhone 18 Pr
+[2026-11-30 11:01:09] Мировые новости: найдено 11 после фильтрации
+[2026-11-30 11:01:12] Редакторский отбор: выбраны позиции [6, 11, 5, 10]
+[2026-11-30 11:01:12] Обрабатываю: Federal regulators close United Fidelity in biggest U.S. ban | https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-fail
+[2026-11-30 11:01:13] Полный текст получен (2504 символов)
+[2026-11-30 11:01:13] Попытка 1 для: Federal regulators close United Fidelity
+[2026-11-30 11:01:16] Успешно, получено 1508 символов
+[2026-11-30 11:01:16] Обрабатываю: Spain has an election on Sunday. What would a new government | https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80
+[2026-11-30 11:01:17] Полный текст получен (3000 символов)
+[2026-11-30 11:01:17] Попытка 1 для: Spain has an election on Sunday. What wo
+[2026-11-30 11:01:20] Успешно, получено 1586 символов
+[2026-11-30 11:01:20] Обрабатываю: Trump says ‘act of God’ flooded DC golf course, continues to | https://thehill.com/homenews/administration/6246374-trump-pressures-ju
+[2026-11-30 11:01:20] Попытка 1 для: Trump says ‘act of God’ flooded DC golf 
+[2026-11-30 11:01:29] Успешно, получено 1028 символов
+[2026-11-30 11:01:29] Обрабатываю: EPA says no rise in contamination after Army detonates lead  | https://apnews.com/article/iowa-lead-detonation-epa-5a6f4ba4bfe9fe792a
+[2026-11-30 11:01:29] Попытка 1 для: EPA says no rise in contamination after 
+[2026-11-30 11:01:40] Успешно, получено 979 символов
+[2026-11-30 11:01:43] Пауза 60 секунд...
+[2026-11-30 11:02:43] Пауза 60 секунд...
+[2026-11-30 11:03:44] Пауза 60 секунд...
+[2026-11-30 11:04:44] sent_urls.txt обрезан: 304 -> 300
+[2026-11-30 11:04:44] === Блок midday завершён ===
