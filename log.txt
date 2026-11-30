@@ -1,107 +1,3 @@
-[2026-11-24 18:01:06] Неизвестный источник (landezine.com): River Flooding: A Landscape of Policy
-[2026-11-24 18:01:06] Неизвестный источник (goodmenproject.com): Opinion: The New Importance of the Scien
-[2026-11-24 18:01:06] Неизвестный источник (timesofindia.indiatimes.com): Assam announces Rs 4,000 crore skill dev
-[2026-11-24 18:01:06] AI news: 10 candidates from quality and trusted outlets
-[2026-11-24 18:01:06] AI news: 10 candidates after filtering
-[2026-11-24 18:01:08] Редакторский отбор: выбраны позиции [7, 5, 9, 4]
-[2026-11-24 18:01:08] Обрабатываю: Amazon says hackers' AI agents found and exploited 0-day wit | https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents
-[2026-11-24 18:01:08] Полный текст получен (2034 символов)
-[2026-11-24 18:01:08] Попытка 1 для: Amazon says hackers' AI agents found and
-[2026-11-24 18:01:12] Успешно, получено 1726 символов
-[2026-11-24 18:01:12] Обрабатываю: CrowdStrike to buy Zscaler in $44 billion deal as AI superch | https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cybe
-[2026-11-24 18:01:12] Полный текст получен (2818 символов)
-[2026-11-24 18:01:12] Попытка 1 для: CrowdStrike to buy Zscaler in $44 billio
-[2026-11-24 18:01:15] Успешно, получено 1359 символов
-[2026-11-24 18:01:15] Обрабатываю: AI Solved Math’s Most Famous Problem. Now Humans Are Struggl | https://www.wired.com/story/ai-solved-maths-most-famous-problem/
-[2026-11-24 18:01:15] Полный текст получен (3000 символов)
-[2026-11-24 18:01:15] Попытка 1 для: AI Solved Math’s Most Famous Problem. No
-[2026-11-24 18:01:25] Успешно, получено 1886 символов
-[2026-11-24 18:01:25] Обрабатываю: Why Does Voice AI Still Struggle With Kenyans’ Speech? | https://spectrum.ieee.org/swahili-speech-recognition
-[2026-11-24 18:01:25] Полный текст получен (3000 символов)
-[2026-11-24 18:01:25] Попытка 1 для: Why Does Voice AI Still Struggle With Ke
-[2026-11-24 18:01:53] Успешно, получено 2383 символов
-[2026-11-24 18:01:57] Пауза 60 секунд...
-[2026-11-24 18:02:58] Пауза 60 секунд...
-[2026-11-24 18:03:58] Ошибка отправки сообщения с превью: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-[2026-11-24 18:03:58] Пауза 60 секунд...
-[2026-11-24 18:04:59] sent_urls.txt обрезан: 304 -> 300
-[2026-11-24 18:04:59] === Блок ai_evening завершён ===
-[2026-11-25 06:01:00] Загружено 300 уже отправленных новостей
-[2026-11-25 06:01:00] === Запуск блока: morning (тест: False) ===
-[2026-11-25 06:01:00] Story memory: 103 headlines from the last 96 h
-[2026-11-25 06:01:01] Лента обновлений, пропускаю: Stock futures inch higher as traders see
-[2026-11-25 06:01:01] Неизвестный источник (hollywoodreporter.com): Bela Bajaria Calls Time at Netflix a “Fu
-[2026-11-25 06:01:01] Неизвестный источник (foxnews.com): Unsealed warrant documents for Ilhan Oma
-[2026-11-25 06:01:01] Неизвестный источник (espn.com): Georgia defensive coordinator Glenn Schu
-[2026-11-25 06:01:01] Неизвестный источник (wgal.com): Ninth measles-related death reported - W
-[2026-11-25 06:01:01] Неизвестный источник (fool.com): Stock Market Today, Nov. 23: Markets Reb
-[2026-11-25 06:01:01] Неизвестный источник (pbs.org): Trump told the Army to pause the detonat
-[2026-11-25 06:01:01] Неизвестный источник (gizmodo.com): Scientists Find Signs of Renewed Rifting
-[2026-11-25 06:01:01] Спорт, пропускаю: Mets owner Steve Cohen paid $450 million
-[2026-11-25 06:01:01] Неизвестный источник (gothamist.com): Reported flu cases surge across New York
-[2026-11-25 06:01:01] Неизвестный источник (nfl.com): NFL Week 11 Sunday aftermath: Brock Purd
-[2026-11-25 06:01:01] Неизвестный источник (boredpanda.com): The Best 17 Photos Taken By Voyager 1, T
-[2026-11-25 06:01:01] Неизвестный источник (techpowerup.com): Samsung Launches the Odyssey G6: The Wor
-[2026-11-25 06:01:01] Неизвестный источник (theregister.com): Software issues have even reached Mercur
-[2026-11-25 06:01:01] Старая новость (2026-11-23T00:15:16Z): SD doctor, mom react to measles cases co
-[2026-11-25 06:01:01] Старая новость (2026-11-22T12:35:00Z): Child who tested positive for measles ha
-[2026-11-25 06:01:01] Мировые новости: найдено 13 после фильтрации
-[2026-11-25 06:01:02] Редакторский отбор: выбраны позиции [2, 7, 13, 1]
-[2026-11-25 06:01:03] RSS Ukrinform: 30 записей
-[2026-11-25 06:01:05] RSS Ukrinform: 30 записей
-[2026-11-25 06:01:05] Пропускаю уже отправленную: Ukrainian drone units hit over 4,000 Russian groun
-[2026-11-25 06:01:05] RSS Euromaidan Press: 29 записей
-[2026-11-25 06:01:05] NewsAPI (мировые про Украину): пришло 50 статей
-[2026-11-25 06:01:05] Заблокированный источник (naturalnews.com): Libya threatens legal action against Ukr
-[2026-11-25 06:01:05] Заблокированный источник (biztoc.com): Pentagon said to delay Patriot deliverie
-[2026-11-25 06:01:05] Заблокированный источник (sports.yahoo.com): UEFA Champions League Matchday 5 Predict
-[2026-11-25 06:01:05] Спорт, пропускаю: Neil Magny books UFC fight No. 39 vs. Da
-[2026-11-25 06:01:05] Заблокированный источник (biztoc.com): Two killed, 22 injured in Russian strike
-[2026-11-25 06:01:05] Заблокированный источник (biztoc.com): Saudi Arabia Turns To South Korea, Ukrai
-[2026-11-25 06:01:05] Заблокированный источник (sputnikglobe.com): Libya Condemns Ukrainian Attacks Near Be
-[2026-11-25 06:01:05] Нет фото: Ukraine sinks Russian warship Merkury of
-[2026-11-25 06:01:05] Заблокированный источник (biztoc.com): Five takeaways about Spain's economy bef
-[2026-11-25 06:01:05] Заблокированный источник (biztoc.com): Kallas using EU-Syria talks to weaken Ru
-[2026-11-25 06:01:05] Нет фото: Ukrainian naval drones strike a new Russ
-[2026-11-25 06:01:05] Заблокированный источник (rt-english.com): EU pressure on Tajikistan to arrest Puti
-[2026-11-25 06:01:05] Заблокированный источник (biztoc.com): Explosions reported in Kyiv
-[2026-11-25 06:01:05] Нет фото: Russia warns of 'preventive nuclear atta
-[2026-11-25 06:01:05] Спорт, пропускаю: Every player from California to play for
-[2026-11-25 06:01:05] Not a news item (listing, forum post), skipping: Show HN: Outloud Reader – photograph a p
-[2026-11-25 06:01:05] Нет фото: US F-35 fighter jet mysteriously vanishe
-[2026-11-25 06:01:05] Заблокированный источник (biztoc.com): News Wrap: Storms threaten Thanksgiving 
-[2026-11-25 06:01:05] Заблокированный источник (rt-english.com): Senior Libyan official wants Zelensky on
-[2026-11-25 06:01:05] Заблокированный источник (dailymail.com): Inside Jared Kushner's billionaire bunke
-[2026-11-25 06:01:05] Нет фото: What strike on Russian ship in Libya say
-[2026-11-25 06:01:05] Same story twice in candidates: Ukrainian defense minister, Norwegian PM discuss b
-[2026-11-25 06:01:05] Same story twice in candidates: One person killed in Russian attack on Bila Tserkv
-[2026-11-25 06:01:05] Same story twice in candidates: Russian drone hits energy repair crew’s vehicle in
-[2026-11-25 06:01:05] Same story twice in candidates: Russian forces reduce assault attempts in Kharkiv 
-[2026-11-25 06:01:05] Same story twice in candidates: Debris from Russian drone causes fire in 16-story 
-[2026-11-25 06:01:05] Same story twice in candidates: Russian drones strike Merefa, Lozova in Kharkiv re
-[2026-11-25 06:01:05] Same story twice in candidates: Russian strikes on Odesa region kill two, includin
-[2026-11-25 06:01:05] Same story twice in candidates: Rescuer killed in Russian shelling of Kramatorsk
-[2026-11-25 06:01:05] Same story twice in candidates: Russian forces strike civilian enterprise in Balak
-[2026-11-25 06:01:05] Same story twice in candidates: Zelensky says comprehensive solution to counter Ru
-[2026-11-25 06:01:05] Same story twice in candidates: Injury toll in Russian strike on Dnipro apartment 
-[2026-11-25 06:01:05] Same story twice in candidates: Russia has targeted Naftogaz facilities more than 
-[2026-11-25 06:01:05] Украинские новости: найдено 80 после фильтрации
-[2026-11-25 06:01:08] Редакторский отбор: выбраны позиции [1, 18]
-[2026-11-25 06:01:09] NewsAPI (Харьков, все издания): пришло 2 статей
-[2026-11-25 06:01:09] RSS Ukrinform: 30 записей
-[2026-11-25 06:01:10] RSS Ukrinform: 30 записей
-[2026-11-25 06:01:11] RSS Euromaidan Press: 29 записей
-[2026-11-25 06:01:11] Same story twice in candidates: Russian forces reduce assault attempts in Kharkiv 
-[2026-11-25 06:01:11] Same story twice in candidates: Russian drones strike Merefa, Lozova in Kharkiv re
-[2026-11-25 06:01:11] Same story twice in candidates: Russian forces strike civilian enterprise in Balak
-[2026-11-25 06:01:11] Харьков: найдена новость: Russian forces reduce assault attempts in Kharkiv 
-[2026-11-25 06:01:11] Обрабатываю: Nato chief vows defence against space threat after Russian n | https://www.bbc.com/news/articles/c9x2er1ry2mzo
-[2026-11-25 06:01:11] Полный текст получен (3000 символов)
-[2026-11-25 06:01:11] Попытка 1 для: Nato chief vows defence against space th
-[2026-11-25 06:01:15] Успешно, получено 2247 символов
-[2026-11-25 06:01:15] Обрабатываю: Poland to get NATO early-warning aircraft after Russian miss | https://www.nbcnews.com/world/russia/poland-nato-early-warning-aircraf
-[2026-11-25 06:01:16] Полный текст получен (1730 символов)
-[2026-11-25 06:01:16] Попытка 1 для: Poland to get NATO early-warning aircraf
 [2026-11-25 06:01:19] Успешно, получено 1640 символов
 [2026-11-25 06:01:19] Обрабатываю: Zelenskyy hails Ukraine's attack on a Russian warship docked | https://www.npr.org/2026/11/23/g-s1-155017/ukraine-attack-russian-wars
 [2026-11-25 06:01:19] Полный текст получен (3000 символов)
@@ -2998,3 +2894,107 @@
 [2026-11-30 16:05:57] Пауза 60 секунд...
 [2026-11-30 16:06:58] sent_urls.txt обрезан: 307 -> 300
 [2026-11-30 16:06:58] === Блок evening завершён ===
+[2026-11-30 18:01:04] Загружено 300 уже отправленных новостей
+[2026-11-30 18:01:04] === Запуск блока: ai_evening (тест: False) ===
+[2026-11-30 18:01:04] Story memory: 104 headlines from the last 96 h
+[2026-11-30 18:01:04] RSS The Guardian: код 403
+[2026-11-30 18:01:04] RSS Wired: 10 записей
+[2026-11-30 18:01:04] RSS TechCrunch: код 403
+[2026-11-30 18:01:04] RSS Ars Technica: 20 записей
+[2026-11-30 18:01:04] RSS MIT Technology Review: 10 записей
+[2026-11-30 18:01:05] RSS BBC News: 21 записей
+[2026-11-30 18:01:05] RSS IEEE Spectrum: 30 записей
+[2026-11-30 18:01:05] AI feeds: 5 candidates from quality outlets
+[2026-11-30 18:01:05] NewsAPI (AI): пришло 37 статей
+[2026-11-30 18:01:05] Нет фото: Cyber Knights Flashpoint v3.0.15-RUNE
+[2026-11-30 18:01:05] Неизвестный источник (rawstory.com): Fox News' Shannon Bream spectacularly de
+[2026-11-30 18:01:05] Неизвестный источник (decrypt.co): What Is Qwen? A Guide to Alibaba’s AI Mo
+[2026-11-30 18:01:05] Неизвестный источник (foxnews.com): LGBTQ writer who ripped Brock Purdy for 
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.10.0
+[2026-11-30 18:01:05] Нет фото: Sunday Morning Book Thread - 11-29-2026 
+[2026-11-30 18:01:05] Неизвестный источник (rawstory.com): Legendary Fox News anchor hits Trump wit
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: He sold cookies from his college apartment. Now th
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.9.0
+[2026-11-30 18:01:05] Неизвестный источник (abcnews.com): Polls open in Spanish elections that cou
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.8.1
+[2026-11-30 18:01:05] Неизвестный источник (jpost.com): Donald Trump interferes in business and 
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.8.0
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.7.1
+[2026-11-30 18:01:05] Неизвестный источник (cryptobriefing.com): Binance Blockchain Week puts AI infrastr
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.6.0
+[2026-11-30 18:01:05] Неизвестный источник (news4jax.com): Spaniards vote in an election dominated 
+[2026-11-30 18:01:05] Неизвестный источник (thehindubusinessline.com): What are AI chips, and what’s so special
+[2026-11-30 18:01:05] Неизвестный источник (timesofindia.indiatimes.com): Is David Fincher considering retirement?
+[2026-11-30 18:01:05] Неизвестный источник (thehindubusinessline.com): GAIL plans data centre foray, seeks 50:5
+[2026-11-30 18:01:05] Неизвестный источник (abcnews.com): Spaniards vote in an election dominated 
+[2026-11-30 18:01:05] Заблокированный источник (naturalnews.com): Microsoft declares “Code Red” after hist
+[2026-11-30 18:01:05] Заблокированный источник (naturalnews.com): Ohio hospital’s shift to AI monitoring s
+[2026-11-30 18:01:05] Неизвестный источник (business-standard.com): Gail plans data centre foray, seeks part
+[2026-11-30 18:01:05] Нет фото: dandy 3.0.0a8
+[2026-11-30 18:01:05] Неизвестный источник (business-standard.com): What are AI chips, and why does Nvidia d
+[2026-11-30 18:01:05] Неизвестный источник (m.economictimes.com): Spaniards vote in an election dominated 
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.5.0
+[2026-11-30 18:01:05] Нет фото: Self-supervised emergence of basic harmo
+[2026-11-30 18:01:05] Нет фото: Spiking neural networks make confident d
+[2026-11-30 18:01:05] Неизвестный источник (english.khabarhub.com): Ghost Airports: China’s Multi-Billion-Do
+[2026-11-30 18:01:05] Неизвестный источник (screenrant.com): 10 1980s Sitcoms That Were Ahead Of Thei
+[2026-11-30 18:01:05] Заблокированный источник (biztoc.com): CoreWeave Is Down 40% This Year. Is This
+[2026-11-30 18:01:05] Неизвестный источник (digitaljournal.com): AI revolution comes at a human cost as t
+[2026-11-30 18:01:05] Неизвестный источник (business-standard.com): Hackers breach US Air Force cloud system
+[2026-11-30 18:01:05] Неизвестный источник (timesofindia.indiatimes.com): Sunday Special: Gujarat’s big ideas face
+[2026-11-30 18:01:05] AI news: 6 candidates from quality and trusted outlets
+[2026-11-30 18:01:05] Not enough quality AI candidates, adding second-tier outlets
+[2026-11-30 18:01:05] Нет фото: Cyber Knights Flashpoint v3.0.15-RUNE
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.10.0
+[2026-11-30 18:01:05] Нет фото: Sunday Morning Book Thread - 11-29-2026 
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Legendary Fox News anchor hits Trump with pointed 
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: He sold cookies from his college apartment. Now th
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.9.0
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Polls open in Spanish elections that could see con
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.8.1
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Donald Trump interferes in business and politics -
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.8.0
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.7.1
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.6.0
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Spaniards vote in an election dominated by housing
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Is David Fincher considering retirement? Filmmaker
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: GAIL plans data centre foray, seeks 50:50 JV partn
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Spaniards vote in an election dominated by housing
+[2026-11-30 18:01:05] Заблокированный источник (naturalnews.com): Microsoft declares “Code Red” after hist
+[2026-11-30 18:01:05] Заблокированный источник (naturalnews.com): Ohio hospital’s shift to AI monitoring s
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Gail plans data centre foray, seeks partner for 5 
+[2026-11-30 18:01:05] Нет фото: dandy 3.0.0a8
+[2026-11-30 18:01:05] Пропускаю уже отправленную: What are AI chips, and why does Nvidia dominate th
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Spaniards vote in an election dominated by housing
+[2026-11-30 18:01:05] Нет фото: steuermaschine 0.5.0
+[2026-11-30 18:01:05] Нет фото: Self-supervised emergence of basic harmo
+[2026-11-30 18:01:05] Нет фото: Spiking neural networks make confident d
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Ghost Airports: China’s Multi-Billion-Dollar White
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: 10 1980s Sitcoms That Were Ahead Of Their Time
+[2026-11-30 18:01:05] Заблокированный источник (biztoc.com): CoreWeave Is Down 40% This Year. Is This
+[2026-11-30 18:01:05] Пропускаю уже отправленную: AI revolution comes at a human cost as technology 
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Hackers breach US Air Force cloud system, but crit
+[2026-11-30 18:01:05] Не про ИИ, пропускаю: Sunday Special: Gujarat’s big ideas face the impac
+[2026-11-30 18:01:05] AI news: 10 candidates after filtering
+[2026-11-30 18:01:08] Редакторский отбор: выбраны позиции [2, 1, 6, 9]
+[2026-11-30 18:01:08] Обрабатываю: Anthropic delays AI model training to address safety, "self  | https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-
+[2026-11-30 18:01:08] Полный текст получен (2149 символов)
+[2026-11-30 18:01:08] Попытка 1 для: Anthropic delays AI model training to ad
+[2026-11-30 18:01:12] Успешно, получено 1526 символов
+[2026-11-30 18:01:12] Обрабатываю: An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort O | https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research
+[2026-11-30 18:01:12] Полный текст получен (3000 символов)
+[2026-11-30 18:01:12] Попытка 1 для: An Actual End-to-End Encrypted AI Chatbo
+[2026-11-30 18:01:15] Успешно, получено 1509 символов
+[2026-11-30 18:01:15] Обрабатываю: What Is Qwen? A Guide to Alibaba’s AI Model Family | https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-famil
+[2026-11-30 18:01:15] Полный текст получен (3000 символов)
+[2026-11-30 18:01:15] Попытка 1 для: What Is Qwen? A Guide to Alibaba’s AI Mo
+[2026-11-30 18:01:20] Успешно, получено 1971 символов
+[2026-11-30 18:01:20] Обрабатываю: OpenAI says Apple is trying to crush its hardware ambitions | https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-tryin
+[2026-11-30 18:01:20] Полный текст получен (1285 символов)
+[2026-11-30 18:01:20] Попытка 1 для: OpenAI says Apple is trying to crush its
+[2026-11-30 18:01:40] Успешно, получено 1595 символов
+[2026-11-30 18:01:43] Пауза 60 секунд...
+[2026-11-30 18:02:44] Пауза 60 секунд...
+[2026-11-30 18:03:44] Пауза 60 секунд...
+[2026-11-30 18:04:46] sent_urls.txt обрезан: 304 -> 300
+[2026-11-30 18:04:46] === Блок ai_evening завершён ===
