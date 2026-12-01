@@ -1,44 +1,3 @@
-[2026-11-25 18:00:59] === Запуск блока: ai_evening (тест: False) ===
-[2026-11-25 18:00:59] Story memory: 96 headlines from the last 96 h
-[2026-11-25 18:00:59] RSS The Guardian: код 403
-[2026-11-25 18:00:59] RSS Wired: 10 записей
-[2026-11-25 18:01:00] RSS TechCrunch: код 403
-[2026-11-25 18:01:00] RSS Ars Technica: 20 записей
-[2026-11-25 18:01:00] RSS MIT Technology Review: 10 записей
-[2026-11-25 18:01:00] RSS BBC News: 21 записей
-[2026-11-25 18:01:00] RSS IEEE Spectrum: 30 записей
-[2026-11-25 18:01:00] AI feeds: 4 candidates from quality outlets
-[2026-11-25 18:01:01] NewsAPI (AI): пришло 56 статей
-[2026-11-25 18:01:01] Неизвестный источник (esquire.com): The Inconvenient Truth About the Electri
-[2026-11-25 18:01:01] Неизвестный источник (siliconangle.com): Cloudera launches digital sovereignty pl
-[2026-11-25 18:01:01] Нет фото: ALERT | Unreleased AI models at OpenAI a
-[2026-11-25 18:01:01] Неизвестный источник (insideradio.com): More Income, Fewer Ads: NPR Means To Rai
-[2026-11-25 18:01:01] Неизвестный источник (kdnuggets.com): How to Run Inkling 2 Mini Locally on an 
-[2026-11-25 18:01:01] Нет фото: sidik-ml added to PyPI
-[2026-11-25 18:01:01] Неизвестный источник (vanityfair.com): Are the World’s Top Literary Scholars Be
-[2026-11-25 18:01:01] Заблокированный источник (arxiv.org): Normative and neural network models of m
-[2026-11-25 18:01:01] Не про ИИ, пропускаю: OpenAI asked me to assess GPT-2 before its release
-[2026-11-25 18:01:01] Неизвестный источник (siliconangle.com): Three insights you may have missed from 
-[2026-11-25 18:01:01] Неизвестный источник (dailycaller.com): Signs Point Toward AI Safety Crackdown F
-[2026-11-25 18:01:01] Нет фото: Congress shreds Nvidia’s ‘outrageous’ de
-[2026-11-25 18:01:01] Нет фото: MATE-runtime 1.6.0
-[2026-11-25 18:01:01] Неизвестный источник (siliconangle.com): Astelia’s autonomous network mitigation 
-[2026-11-25 18:01:01] Неизвестный источник (nextgov.com): Recent tech outages raise concerns over 
-[2026-11-25 18:01:01] Заблокированный источник (journals.plos.org): Vascular modelling of peripheral ischaem
-[2026-11-25 18:01:01] Заблокированный источник (journals.plos.org): TRAFIKK: Systematic prediction and mecha
-[2026-11-25 18:01:01] Неизвестный источник (bleepingcomputer.com): New Shirudo tool uses AI to shield unpat
-[2026-11-25 18:01:01] Неизвестный источник (allthingsdistributed.com): Tech predictions for 2027 and beyond
-[2026-11-25 18:01:01] Неизвестный источник (siliconangle.com): 10Web turns social media profiles into w
-[2026-11-25 18:01:01] Неизвестный источник (siliconangle.com): Verra raises $5M to help consulting firm
-[2026-11-25 18:01:01] Неизвестный источник (siliconangle.com): Zipher lands $53M to put AI agents, not 
-[2026-11-25 18:01:01] Неизвестный источник (kdnuggets.com): 7 Most Downloaded AI Models on Hugging F
-[2026-11-25 18:01:01] Не про ИИ, пропускаю: Does the Nvidia-led rip mark the market bottom? Ma
-[2026-11-25 18:01:01] Неизвестный источник (siliconangle.com): Exein launches Ray AI agent to show manu
-[2026-11-25 18:01:01] Неизвестный источник (dagens.com): Trump pockets up to $15M after bragging 
-[2026-11-25 18:01:01] Нет фото: artificial-intelligence-local 0.0.24b471
-[2026-11-25 18:01:01] Неизвестный источник (blogs.lse.ac.uk): How pioneer communities have shaped the 
-[2026-11-25 18:01:01] Неизвестный источник (esquire.com): How Anthony Boyle Got Inside the Mind of
-[2026-11-25 18:01:01] Нет фото: mopt-py added to PyPI
 [2026-11-25 18:01:01] Неизвестный источник (digitaljournal.com): Megaspeed: U.S.-blacklisted AI firm with
 [2026-11-25 18:01:01] Неизвестный источник (infoq.com): Article: Engineering Around Non-Determin
 [2026-11-25 18:01:01] Нет фото: jt-coding-agent 0.1.0
@@ -2998,3 +2957,44 @@
 [2026-12-01 08:03:34] Пауза 60 секунд...
 [2026-12-01 08:04:35] sent_urls.txt обрезан: 304 -> 300
 [2026-12-01 08:04:35] === Блок ai_morning завершён ===
+[2026-12-01 11:01:14] Загружено 300 уже отправленных новостей
+[2026-12-01 11:01:14] === Запуск блока: midday (тест: False) ===
+[2026-12-01 11:01:14] Story memory: 100 headlines from the last 96 h
+[2026-12-01 11:01:14] Неизвестный источник (espn.com): Deshaun Watson suffers 'significant' leg
+[2026-12-01 11:01:14] Неизвестный источник (bleacherreport.com): NFL Playoff Bracket Picture 2026-27 and 
+[2026-12-01 11:01:14] Неизвестный источник (abc7.com): Live updates: Powerful storm expected to
+[2026-12-01 11:01:14] Неизвестный источник (notebookcheck.net): Exclusive: Qualcomm's next flagship Snap
+[2026-12-01 11:01:14] Пропускаю уже отправленную: Israel approves pilot entry of foreign force in Ga
+[2026-12-01 11:01:14] Неизвестный источник (cbssports.com): NFL Week 12 winners and losers: Sam Darn
+[2026-12-01 11:01:14] Неизвестный источник (space.com): Pakistani astronaut returns to Earth aft
+[2026-12-01 11:01:14] Неизвестный источник (adn.com): Alaska wildlife disease discoveries show
+[2026-12-01 11:01:14] Неизвестный источник (imdb.com): Dakota Johnson & Machine Gun Kelly Dine 
+[2026-12-01 11:01:14] Неизвестный источник (space.com): SpaceX Falcon 9 rocket launches private 
+[2026-12-01 11:01:14] Старая новость (2026-11-29T11:00:00Z): NASA flattened half of asteroid Dimorpho
+[2026-12-01 11:01:14] Старая новость (2026-11-29T05:15:00Z): Last Chance To See The ‘Planet Parade’ —
+[2026-12-01 11:01:14] Старая новость (2026-11-29T04:19:26Z): China insists on ‘reunification’ after T
+[2026-12-01 11:01:14] Старая новость (2026-11-28T19:05:36Z): Apple's Latest, Greatest Laptop Is The L
+[2026-12-01 11:01:14] Старая новость (2026-11-27T18:00:00Z): The surprising reason some people sleep 
+[2026-12-01 11:01:14] Старая новость (2026-11-27T01:00:00Z): Pennsylvania Races to Stem Measles Outbr
+[2026-12-01 11:01:14] Мировые новости: найдено 12 после фильтрации
+[2026-12-01 11:01:16] Редакторский отбор: выбраны позиции [4, 2, 1, 10]
+[2026-12-01 11:01:16] Обрабатываю: China's factory activity contracts for a second month in Nov | https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html
+[2026-12-01 11:01:17] Полный текст получен (3000 символов)
+[2026-12-01 11:01:17] Попытка 1 для: China's factory activity contracts for a
+[2026-12-01 11:01:20] Успешно, получено 1608 символов
+[2026-12-01 11:01:20] Обрабатываю: North Korea's Kim Jong Un to visit China, says state media | https://www.bbc.com/news/articles/c6zjrp3lk84zo
+[2026-12-01 11:01:20] Полный текст получен (3000 символов)
+[2026-12-01 11:01:20] Попытка 1 для: North Korea's Kim Jong Un to visit China
+[2026-12-01 11:01:22] Успешно, получено 1371 символов
+[2026-12-01 11:01:22] Обрабатываю: Pedro Sánchez, Spain’s left-wing anti-Trump, is ousted in na | https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-le
+[2026-12-01 11:01:34] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/world/2026/11/29/pedro-snchez
+[2026-12-01 11:01:34] Попытка 1 для: Pedro Sánchez, Spain’s left-wing anti-Tr
+[2026-12-01 11:01:36] Успешно, получено 887 символов
+[2026-12-01 11:01:36] Обрабатываю: Israel unity government prospect fizzles as Netanyahu-Eisenk | https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a162
+[2026-12-01 11:01:36] Попытка 1 для: Israel unity government prospect fizzles
+[2026-12-01 11:01:38] Успешно, получено 791 символов
+[2026-12-01 11:01:41] Пауза 60 секунд...
+[2026-12-01 11:02:42] Пауза 60 секунд...
+[2026-12-01 11:03:42] Пауза 60 секунд...
+[2026-12-01 11:04:42] sent_urls.txt обрезан: 304 -> 300
+[2026-12-01 11:04:42] === Блок midday завершён ===
