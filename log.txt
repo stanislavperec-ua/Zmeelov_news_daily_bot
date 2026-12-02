@@ -1,48 +1,3 @@
-[2026-11-26 16:01:17] Попытка 1 для: Democrats clinch a historic House majori
-[2026-11-26 16:01:20] Успешно, получено 1069 символов
-[2026-11-26 16:01:20] Обрабатываю: Army to detonate cache of lead explosives Wednesday, sending | https://www.nbcnews.com/news/us-news/iowa-lead-azide-explosion-dust-ar
-[2026-11-26 16:01:21] Полный текст получен (3000 символов)
-[2026-11-26 16:01:21] Попытка 1 для: Army to detonate cache of lead explosive
-[2026-11-26 16:01:32] Успешно, получено 1828 символов
-[2026-11-26 16:01:32] Обрабатываю: Democrats in Congress poised to avoid some voter ire if gas  | https://www.politico.com/news/2026/11/25/poll-democrats-congress-gas-p
-[2026-11-26 16:01:32] Попытка 1 для: Democrats in Congress poised to avoid so
-[2026-11-26 16:01:51] Успешно, получено 1087 символов
-[2026-11-26 16:01:54] Пауза 60 секунд...
-[2026-11-26 16:02:55] Пауза 60 секунд...
-[2026-11-26 16:03:55] Пауза 60 секунд...
-[2026-11-26 16:04:56] Обрабатываю: Russia’s November losses in Ukraine already top 55,000, sett | https://www.ukrinform.net/rubric-ato/4188814-russias-november-losses-i
-[2026-11-26 16:04:57] Полный текст получен (1317 символов)
-[2026-11-26 16:04:57] Попытка 1 для: Russia’s November losses in Ukraine alre
-[2026-11-26 16:05:00] Успешно, получено 1391 символов
-[2026-11-26 16:05:00] Обрабатываю: Ukraine receives $450 mln from World Bank with Japanese gove | https://www.ukrinform.net/rubric-economy/4188958-ukraine-receives-450-
-[2026-11-26 16:05:02] Полный текст получен (1994 символов)
-[2026-11-26 16:05:02] Попытка 1 для: Ukraine receives $450 mln from World Ban
-[2026-11-26 16:05:05] Успешно, получено 1755 символов
-[2026-11-26 16:05:05] Обрабатываю: Injury toll from Russian attack on Kharkiv rises to eight, o | https://www.ukrinform.net/rubric-ato/4188924-injury-toll-from-russian-
-[2026-11-26 16:05:06] Полный текст получен (1280 символов)
-[2026-11-26 16:05:06] Попытка 1 для: Injury toll from Russian attack on Khark
-[2026-11-26 16:05:10] Успешно, получено 1463 символов
-[2026-11-26 16:05:13] Пауза 60 секунд...
-[2026-11-26 16:06:13] Пауза 60 секунд...
-[2026-11-26 16:07:14] sent_urls.txt обрезан: 307 -> 300
-[2026-11-26 16:07:14] === Блок evening завершён ===
-[2026-11-26 18:01:11] Загружено 300 уже отправленных новостей
-[2026-11-26 18:01:11] === Запуск блока: ai_evening (тест: False) ===
-[2026-11-26 18:01:11] Story memory: 93 headlines from the last 96 h
-[2026-11-26 18:01:11] RSS The Guardian: код 403
-[2026-11-26 18:01:11] RSS Wired: 10 записей
-[2026-11-26 18:01:11] RSS TechCrunch: код 403
-[2026-11-26 18:01:11] RSS Ars Technica: 20 записей
-[2026-11-26 18:01:11] RSS MIT Technology Review: 10 записей
-[2026-11-26 18:01:12] RSS BBC News: 21 записей
-[2026-11-26 18:01:12] RSS IEEE Spectrum: 30 записей
-[2026-11-26 18:01:12] AI feeds: 1 candidates from quality outlets
-[2026-11-26 18:01:12] NewsAPI (AI): пришло 60 статей
-[2026-11-26 18:01:12] Нет фото: steuermaschine 0.4.0
-[2026-11-26 18:01:12] Неизвестный источник (thewrap.com): David Fincher Details His Vision for AI 
-[2026-11-26 18:01:12] Неизвестный источник (timesofindia.indiatimes.com): Mobile towers, AI cameras to keep Magh M
-[2026-11-26 18:01:12] Неизвестный источник (cointelegraph.com): FCC authorizes SpaceX to deploy 1M satel
-[2026-11-26 18:01:12] Неизвестный источник (economictimes.indiatimes.com): Musk's SpaceX gets FCC nod for 1 million
 [2026-11-26 18:01:12] Неизвестный источник (business-standard.com): Bharti Airtel to invest ₹1,200 crore in 
 [2026-11-26 18:01:12] Нет фото: steuermaschine 0.3.7
 [2026-11-26 18:01:12] Неизвестный источник (siliconangle.com): Open-weight models are the hottest thing
@@ -2998,3 +2953,48 @@
 [2026-12-02 08:03:53] Пауза 60 секунд...
 [2026-12-02 08:04:53] sent_urls.txt обрезан: 304 -> 300
 [2026-12-02 08:04:53] === Блок ai_morning завершён ===
+[2026-12-02 11:01:07] Загружено 300 уже отправленных новостей
+[2026-12-02 11:01:07] === Запуск блока: midday (тест: False) ===
+[2026-12-02 11:01:07] Story memory: 104 headlines from the last 96 h
+[2026-12-02 11:01:07] Неизвестный источник (nbcsports.com): Ravens great Haloti Ngata dies at 42 - N
+[2026-12-02 11:01:07] Same story already published: North Korean leader Kim Jong Un arrives in Beijing ~ North Korea's Kim Jong Un to visit China, says sta
+[2026-12-02 11:01:07] Неизвестный источник (espn.com): Chuba Hubbard continues career year as P
+[2026-12-02 11:01:07] Неизвестный источник (investing.com): Asian stocks rise as chip demand lifts K
+[2026-12-02 11:01:07] Неизвестный источник (eonline.com): Chris Hughes Breaks Silence on JoJo Siwa
+[2026-12-02 11:01:07] Неизвестный источник (foxnews.com): Eating before bed may raise your odds of
+[2026-12-02 11:01:07] Неизвестный источник (macrumors.com): PSA: Don't Update Google Authenticator o
+[2026-12-02 11:01:07] Неизвестный источник (6abc.com): Sean Higgins case: NJ driver charged wit
+[2026-12-02 11:01:07] Неизвестный источник (pbs.org): Nvidia CEO testimony and shutdown fight 
+[2026-12-02 11:01:07] Неизвестный источник (usatoday.com): Kyle Juszczyk says Seahawks players cros
+[2026-12-02 11:01:07] Неизвестный источник (huffpost.com): We Were So Close To Ending The HIV Epide
+[2026-12-02 11:01:07] Неизвестный источник (pagesix.com): Go West guitarist Richard Drummie dead a
+[2026-12-02 11:01:07] Заблокированный источник (finance.yahoo.com): Tesla–SpaceX merger premium scenarios: w
+[2026-12-02 11:01:07] Неизвестный источник (pbs.org): Ebola death toll in Congo exceeds 6,000 
+[2026-12-02 11:01:07] Неизвестный источник (gameinformer.com): Phantom Blade Zero: New Gameplay Content
+[2026-12-02 11:01:07] Неизвестный источник (pbs.org): First lady Melania Trump unveils White H
+[2026-12-02 11:01:07] Неизвестный источник (gothamist.com): The long, dark nights of December bring 
+[2026-12-02 11:01:07] Заблокированный источник (finance.yahoo.com): Google stock jumps amid plan to make Sea
+[2026-12-02 11:01:07] Неизвестный источник (starwars.com): Star Wars: Starfighter Teaser Trailer an
+[2026-12-02 11:01:07] Старая новость (2026-11-29T16:46:43Z): SpaceX launches Northrop Grumman cargo s
+[2026-12-02 11:01:07] Мировые новости: найдено 12 после фильтрации
+[2026-12-02 11:01:09] Редакторский отбор: выбраны позиции [3, 5, 6, 1]
+[2026-12-02 11:01:09] Обрабатываю: Cause of FAA systems failure that grounded flights nationwid | https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure
+[2026-12-02 11:01:10] Полный текст получен (3000 символов)
+[2026-12-02 11:01:10] Попытка 1 для: Cause of FAA systems failure that ground
+[2026-12-02 11:01:12] Успешно, получено 1648 символов
+[2026-12-02 11:01:12] Обрабатываю: Burnham warns AI reaching a 'tipping point' as he calls for  | https://www.bbc.com/news/articles/cmx28pdqp3r3o
+[2026-12-02 11:01:12] Полный текст получен (3000 символов)
+[2026-12-02 11:01:12] Попытка 1 для: Burnham warns AI reaching a 'tipping poi
+[2026-12-02 11:01:14] Успешно, получено 1671 символов
+[2026-12-02 11:01:14] Обрабатываю: Macron tells Trump 'not to interfere' in French presidential | https://www.france24.com/en/france/20261201-macron-trump-french-presid
+[2026-12-02 11:01:15] Попытка 1 для: Macron tells Trump 'not to interfere' in
+[2026-12-02 11:01:17] Успешно, получено 1278 символов
+[2026-12-02 11:01:17] Обрабатываю: Judge halts Fort Hood shooter’s execution three days before  | https://www.washingtonpost.com/politics/2026/11/30/judge-halts-fort-ho
+[2026-12-02 11:01:29] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/politics/2026/11/30/judge-hal
+[2026-12-02 11:01:29] Попытка 1 для: Judge halts Fort Hood shooter’s executio
+[2026-12-02 11:01:32] Успешно, получено 1003 символов
+[2026-12-02 11:01:35] Пауза 60 секунд...
+[2026-12-02 11:02:35] Пауза 60 секунд...
+[2026-12-02 11:03:36] Пауза 60 секунд...
+[2026-12-02 11:04:36] sent_urls.txt обрезан: 304 -> 300
+[2026-12-02 11:04:36] === Блок midday завершён ===
