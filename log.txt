@@ -1,43 +1,3 @@
-[2026-11-27 16:01:12] Заблокированный источник (thegatewaypundit.com): WONDERFUL NEWS: First Lady Melania Trump
-[2026-11-27 16:01:12] Заблокированный источник (biztoc.com): Ukraine's fight showed the British Army 
-[2026-11-27 16:01:12] Same story twice in candidates: Spox Pletenchuk: Russia seeks alternative supply r
-[2026-11-27 16:01:12] Same story twice in candidates: Russian forces prepare for winter and new landings
-[2026-11-27 16:01:12] Same story twice in candidates: Power engineers come under fire in Zaporizhzhia
-[2026-11-27 16:01:12] Same story twice in candidates: Russian strike hits infrastructure in Zhytomyr reg
-[2026-11-27 16:01:12] Same story twice in candidates: Ukrainian border guards reporting no unusual incid
-[2026-11-27 16:01:12] Same story twice in candidates: Russian strike on enterprise in Nizhyn kills two, 
-[2026-11-27 16:01:12] Same story twice in candidates: Ukrainian forces strike Russian oil facilities, de
-[2026-11-27 16:01:12] Same story twice in candidates: Russian strikes hit railways and energy infrastruc
-[2026-11-27 16:01:12] Same story twice in candidates: Russian aggression claims 777 children's lives in 
-[2026-11-27 16:01:12] Same story twice in candidates: Explosions rock Russian plant producing components
-[2026-11-27 16:01:12] Same story twice in candidates: War update: 136 clashes on front line over past da
-[2026-11-27 16:01:12] Same story twice in candidates: Russian forces launch nearly 60 strikes on Sumy re
-[2026-11-27 16:01:12] Same story twice in candidates: Air defences shoot down 110 of 155 Russian drones 
-[2026-11-27 16:01:12] Same story twice in candidates: Russian strike hits petrol station in Kharkiv
-[2026-11-27 16:01:12] Same story twice in candidates: Russian shelling of Dnipropetrovsk region kills on
-[2026-11-27 16:01:12] Same story twice in candidates: Russia loses 2,262 more soldiers in war against Uk
-[2026-11-27 16:01:12] Same story twice in candidates: Russian attacks on Izium injure six, damage homes 
-[2026-11-27 16:01:12] Украинские новости: найдено 68 после фильтрации
-[2026-11-27 16:01:15] Редакторский отбор: выбраны позиции [14, 16]
-[2026-11-27 16:01:15] NewsAPI (Харьков, все издания): пришло 9 статей
-[2026-11-27 16:01:16] RSS Ukrinform: 30 записей
-[2026-11-27 16:01:17] RSS Ukrinform: 30 записей
-[2026-11-27 16:01:17] RSS Euromaidan Press: 29 записей
-[2026-11-27 16:01:17] Заблокированный источник (nypost.com): Russian forces hit Kyiv with ballistic m
-[2026-11-27 16:01:17] Заблокированный источник (dailymail.com): Jared Kushner is condemned for hailing P
-[2026-11-27 16:01:17] Not an English headline, skipping: 烏克蘭男子遭「赤身拖行」塞入車！驚悚畫面曝光
-[2026-11-27 16:01:17] Заблокированный источник (biztoc.com): 2 killed, 3 injured in drone strike on K
-[2026-11-27 16:01:17] Пропускаю уже отправленную: Ukraine foils Russia’s ‘Bear’s Corner’ encirclemen
-[2026-11-27 16:01:17] Пропускаю уже отправленную: Ukraine foils Russia’s ‘Bear’s Corner’ encirclemen
-[2026-11-27 16:01:17] Same story twice in candidates: Russian strike hits petrol station in Kharkiv
-[2026-11-27 16:01:17] Харьков: найдена новость: Russian strike hits petrol station in Kharkiv
-[2026-11-27 16:01:17] Обрабатываю: Ukraine says five jets damaged in attack on Russia’s Savasle | https://www.aljazeera.com/news/2026/11/26/ukraine-attacks-russian-mili
-[2026-11-27 16:01:19] Полный текст получен (1890 символов)
-[2026-11-27 16:01:19] Попытка 1 для: Ukraine says five jets damaged in attack
-[2026-11-27 16:01:22] Успешно, получено 1219 символов
-[2026-11-27 16:01:22] Обрабатываю: Global stocks climb after volatile US trading over AI risks | https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25
-[2026-11-27 16:01:22] Попытка 1 для: Global stocks climb after volatile US tr
-[2026-11-27 16:01:24] Успешно, получено 981 символов
 [2026-11-27 16:01:24] Обрабатываю: Norse Atlantic suspends all flights as it faces potential co | https://www.bbc.com/news/articles/c9kgmd0ldy0lo
 [2026-11-27 16:01:25] Полный текст получен (3000 символов)
 [2026-11-27 16:01:25] Попытка 1 для: Norse Atlantic suspends all flights as i
@@ -2998,3 +2958,43 @@
 [2026-12-03 08:03:48] Пауза 60 секунд...
 [2026-12-03 08:04:48] sent_urls.txt обрезан: 304 -> 300
 [2026-12-03 08:04:48] === Блок ai_morning завершён ===
+[2026-12-03 11:01:07] Загружено 300 уже отправленных новостей
+[2026-12-03 11:01:07] === Запуск блока: midday (тест: False) ===
+[2026-12-03 11:01:07] Story memory: 100 headlines from the last 96 h
+[2026-12-03 11:01:07] Неизвестный источник (tmz.com): 'DWTS' Pro Gleb Savchenko Asks Judge to 
+[2026-12-03 11:01:07] Пропускаю уже отправленную: Asian stocks pick up as AI demand resumes - Financ
+[2026-12-03 11:01:07] Лента обновлений, пропускаю: Sir Michael Caine, star of Batman films 
+[2026-12-03 11:01:07] Лента обновлений, пропускаю: US billionaire investing magnate Warren 
+[2026-12-03 11:01:07] Пропускаю уже отправленную: First newborn dies of congenital measles in the U.
+[2026-12-03 11:01:07] Неизвестный источник (deadline.com): Richard Drummie Dies: Go West Co-Founder
+[2026-12-03 11:01:07] Неизвестный источник (variety.com): Meg Ryan Sued by Former Personal Assista
+[2026-12-03 11:01:07] Неизвестный источник (fujirumors.com): It's Time for the Fujifilm X-T6 to Shine
+[2026-12-03 11:01:07] Неизвестный источник (foxnews.com): US loses 26-year measles elimination sta
+[2026-12-03 11:01:07] Неизвестный источник (espn.com): Who's on the College Football Playoff bu
+[2026-12-03 11:01:07] Неизвестный источник (nbcsports.com): PFT’s Week 13 2026 NFL power rankings - 
+[2026-12-03 11:01:07] Неизвестный источник (searchenginejournal.com): Google Search Console Now Shows Clicks F
+[2026-12-03 11:01:07] Старая новость (2026-12-01T10:18:45Z): HIV infections rise in several countries
+[2026-12-03 11:01:07] Старая новость (2026-12-01T02:37:00Z): December skywatching guide: Supermoon, m
+[2026-12-03 11:01:07] Старая новость (2026-11-30T23:00:00Z): Private Cygnus XL spacecraft delivering 
+[2026-12-03 11:01:07] Старая новость (2026-11-27T05:01:00Z): Shivelyuch Socked In - NASA Science (.go
+[2026-12-03 11:01:07] Мировые новости: найдено 14 после фильтрации
+[2026-12-03 11:01:11] Редакторский отбор: выбраны позиции [2, 8, 10, 5]
+[2026-12-03 11:01:11] Обрабатываю: Senate Democrats move to curb Iran war funds as oil slips pa | https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html
+[2026-12-03 11:01:11] Полный текст получен (3000 символов)
+[2026-12-03 11:01:11] Попытка 1 для: Senate Democrats move to curb Iran war f
+[2026-12-03 11:01:13] Успешно, получено 1693 символов
+[2026-12-03 11:01:14] Обрабатываю: 'Gnarly' storm causes flash flooding and rescues across sout | https://www.bbc.com/news/articles/cq36gz582ex6o
+[2026-12-03 11:01:14] Полный текст получен (3000 символов)
+[2026-12-03 11:01:14] Попытка 1 для: 'Gnarly' storm causes flash flooding and
+[2026-12-03 11:01:17] Успешно, получено 1776 символов
+[2026-12-03 11:01:17] Обрабатываю: House passes landmark permitting reform bill, sending it to  | https://thehill.com/policy/energy-environment/6251636-house-passes-baa
+[2026-12-03 11:01:17] Попытка 1 для: House passes landmark permitting reform 
+[2026-12-03 11:01:19] Успешно, получено 957 символов
+[2026-12-03 11:01:19] Обрабатываю: ‘Willful blindness’: House members rip Jensen Huang followin | https://www.politico.com/news/2026/12/01/willful-blindness-house-membe
+[2026-12-03 11:01:19] Попытка 1 для: ‘Willful blindness’: House members rip J
+[2026-12-03 11:01:28] Успешно, получено 979 символов
+[2026-12-03 11:01:32] Пауза 60 секунд...
+[2026-12-03 11:02:32] Пауза 60 секунд...
+[2026-12-03 11:03:33] Пауза 60 секунд...
+[2026-12-03 11:04:34] sent_urls.txt обрезан: 304 -> 300
+[2026-12-03 11:04:34] === Блок midday завершён ===
