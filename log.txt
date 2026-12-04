@@ -1,100 +1,3 @@
-[2026-11-28 06:01:23] Попытка 1 для: Major Thanksgiving storm brings flooding
-[2026-11-28 06:01:40] Успешно, получено 1791 символов
-[2026-11-28 06:01:40] Обрабатываю: UK to pay 'participation' fee to deliver EU deals | https://www.bbc.com/news/articles/ck2057x387ego
-[2026-11-28 06:01:40] Полный текст получен (3000 символов)
-[2026-11-28 06:01:40] Попытка 1 для: UK to pay 'participation' fee to deliver
-[2026-11-28 06:01:58] Успешно, получено 1955 символов
-[2026-11-28 06:02:01] Пауза 60 секунд...
-[2026-11-28 06:03:02] Пауза 60 секунд...
-[2026-11-28 06:04:02] Пауза 60 секунд...
-[2026-11-28 06:05:03] Обрабатываю: Cabinet approves revised 2027 State Budget for second readin | https://www.ukrinform.net/rubric-economy/4189409-cabinet-approves-revi
-[2026-11-28 06:05:04] Полный текст получен (3000 символов)
-[2026-11-28 06:05:04] Попытка 1 для: Cabinet approves revised 2027 State Budg
-[2026-11-28 06:05:07] Успешно, получено 1877 символов
-[2026-11-28 06:05:07] Обрабатываю: Ukrainian forces strike 15 Russian military depots in one we | https://www.ukrinform.net/rubric-ato/4189463-ukrainian-forces-strike-1
-[2026-11-28 06:05:07] Полный текст получен (398 символов)
-[2026-11-28 06:05:07] Попытка 1 для: Ukrainian forces strike 15 Russian milit
-[2026-11-28 06:05:09] Успешно, получено 1269 символов
-[2026-11-28 06:05:09] Обрабатываю: Russian attack on Pisochyn in Kharkiv region leaves eight in | https://www.ukrinform.net/rubric-ato/4189394-russian-attack-on-pisochy
-[2026-11-28 06:05:10] Полный текст получен (641 символов)
-[2026-11-28 06:05:10] Попытка 1 для: Russian attack on Pisochyn in Kharkiv re
-[2026-11-28 06:05:13] Успешно, получено 833 символов
-[2026-11-28 06:05:16] Пауза 60 секунд...
-[2026-11-28 06:06:16] Пауза 60 секунд...
-[2026-11-28 06:07:17] sent_urls.txt обрезан: 307 -> 300
-[2026-11-28 06:07:17] === Блок morning завершён ===
-[2026-11-28 08:01:08] Загружено 300 уже отправленных новостей
-[2026-11-28 08:01:08] === Запуск блока: ai_morning (тест: False) ===
-[2026-11-28 08:01:08] Story memory: 93 headlines from the last 96 h
-[2026-11-28 08:01:08] RSS The Guardian: код 403
-[2026-11-28 08:01:09] RSS Wired: 10 записей
-[2026-11-28 08:01:09] RSS TechCrunch: код 403
-[2026-11-28 08:01:09] RSS Ars Technica: 20 записей
-[2026-11-28 08:01:09] RSS MIT Technology Review: 10 записей
-[2026-11-28 08:01:09] RSS BBC News: 21 записей
-[2026-11-28 08:01:09] RSS IEEE Spectrum: 30 записей
-[2026-11-28 08:01:09] AI feeds: 0 candidates from quality outlets
-[2026-11-28 08:01:10] NewsAPI (AI): пришло 46 статей
-[2026-11-28 08:01:10] Нет фото: artificialbrains-sdk 0.4.9
-[2026-11-28 08:01:10] Неизвестный источник (m.economictimes.com): Election Commission website flaw exposin
-[2026-11-28 08:01:10] Неизвестный источник (channelnewsasia.com): Exclusive-India's election body website 
-[2026-11-28 08:01:10] Неизвестный источник (business-standard.com): Swiggy's Instamart lays off 340 employee
-[2026-11-28 08:01:10] Неизвестный источник (m.economictimes.com): Can SpaceX's AI ambitions drive further 
-[2026-11-28 08:01:10] Неизвестный источник (medicaldaily.com): AI Analysis of 6,148 Children's Brain Sc
-[2026-11-28 08:01:10] Неизвестный источник (everything-everywhere.com): The History of the Cocktail
-[2026-11-28 08:01:10] Неизвестный источник (en.antaranews.com): Together for a bright Asia-Pacific futur
-[2026-11-28 08:01:10] Заблокированный источник (naturalnews.com): FCC greenlights SpaceX plan to deploy sa
-[2026-11-28 08:01:10] Неизвестный источник (lokmattimes.com): Union Health Secretary Punya Salila Sriv
-[2026-11-28 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): China link, US curbs & new executive con
-[2026-11-28 08:01:10] Неизвестный источник (abc.net.au): Google's Indonesian-linked YouTube purge
-[2026-11-28 08:01:10] Неизвестный источник (livemint.com): Elon Musk's SpaceX share giveaway could 
-[2026-11-28 08:01:10] Неизвестный источник (siliconangle.com): SAP reportedly plans to lay off 10,000+ 
-[2026-11-28 08:01:10] Нет фото: Do betta fish like plant roots?
-[2026-11-28 08:01:10] Неизвестный источник (punchng.com): SAA promotes responsible AI, women’s lea
-[2026-11-28 08:01:10] Нет фото: Causal discovery guided machine learning
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: Genome-wide association analyses of suicidality id
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: Membraneless barriers compartmentalize RNA surveil
-[2026-11-28 08:01:10] Неизвестный источник (lemire.me): Our textbook on machine learning and art
-[2026-11-28 08:01:10] Неизвестный источник (cointelegraph.com): BNB Chain details new layer-1 for tradin
-[2026-11-28 08:01:10] Неизвестный источник (cryptobriefing.com): Ethereum core devs push hash-based signa
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: Friday essay: What if …? The imaginative adventure
-[2026-11-28 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): AI Identifies Three Brain Patterns: Stan
-[2026-11-28 08:01:10] Неизвестный источник (cryptoslate.com): OpenAI’s Codex helps amateur astronomer 
-[2026-11-28 08:01:10] Неизвестный источник (disneyfoodblog.com): Is AI Behind Disney’s Layoffs? Here’s Ho
-[2026-11-28 08:01:10] Неизвестный источник (legalinsurrection.com): Treasury Dept. Reports Cyber Breach as U
-[2026-11-28 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): India's answer to drone swarms? Bhargava
-[2026-11-28 08:01:10] Неизвестный источник (livemint.com): Explained: What is ‘Starmind’? SpaceX ge
-[2026-11-28 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): CM sets target of 1cr litres of daily mi
-[2026-11-28 08:01:10] Неизвестный источник (telecomtv.com): What’s up with… SpaceX, BT, Colt
-[2026-11-28 08:01:10] Неизвестный источник (cbc.ca): U.S. approves SpaceX plan to deploy 1 mi
-[2026-11-28 08:01:10] Неизвестный источник (medicaldaily.com): Alaska Hospitals Use AI to Flag Stroke C
-[2026-11-28 08:01:10] Заблокированный источник (dailymail.com): Elon Musk is building a data centre in S
-[2026-11-28 08:01:10] Неизвестный источник (thoughtcatalog.com): Astronomers Warn SpaceX’s Approved 1 Mil
-[2026-11-28 08:01:10] Неизвестный источник (foxnews.com): Holiday scammers hook older Americans fi
-[2026-11-28 08:01:10] Неизвестный источник (qatar-tribune.com): Qatar strengthens public-private ties to
-[2026-11-28 08:01:10] Неизвестный источник (en.protothema.gr): Not only Jensen: Nvidia sales chief had 
-[2026-11-28 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): How fake gangster identities are keeping
-[2026-11-28 08:01:10] Неизвестный источник (newsbtc.com): Bitcoin Mining Difficulty Faces a 9% Jum
-[2026-11-28 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): Emerging brands shaping India's business
-[2026-11-28 08:01:10] Неизвестный источник (openchannels.fm): Open Channels FM: Rethinking Human Work 
-[2026-11-28 08:01:10] Неизвестный источник (privacyneedle.com): Fitness App Sleep Data: Who Else Knows Y
-[2026-11-28 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): As AI reshapes every industry, CEP, IIT 
-[2026-11-28 08:01:10] AI news: 2 candidates from quality and trusted outlets
-[2026-11-28 08:01:10] Not enough quality AI candidates, adding second-tier outlets
-[2026-11-28 08:01:10] Нет фото: artificialbrains-sdk 0.4.9
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: Election Commission website flaw exposing voter da
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: Exclusive-India's election body website flaw expos
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: Swiggy's Instamart lays off 340 employees amid wid
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: AI Analysis of 6,148 Children's Brain Scans Points
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: The History of the Cocktail
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: Together for a bright Asia-Pacific future
-[2026-11-28 08:01:10] Заблокированный источник (naturalnews.com): FCC greenlights SpaceX plan to deploy sa
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: Union Health Secretary Punya Salila Srivastava Emp
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: Elon Musk's SpaceX share giveaway could be worth $
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: SAP reportedly plans to lay off 10,000+ employees 
-[2026-11-28 08:01:10] Нет фото: Do betta fish like plant roots?
-[2026-11-28 08:01:10] Нет фото: Causal discovery guided machine learning
-[2026-11-28 08:01:10] Не про ИИ, пропускаю: Genome-wide association analyses of suicidality id
 [2026-11-28 08:01:10] Не про ИИ, пропускаю: Membraneless barriers compartmentalize RNA surveil
 [2026-11-28 08:01:10] Не про ИИ, пропускаю: Friday essay: What if …? The imaginative adventure
 [2026-11-28 08:01:10] Не про ИИ, пропускаю: AI Identifies Three Brain Patterns: Stanford study
@@ -2998,3 +2901,100 @@
 [2026-12-03 18:03:44] Пауза 60 секунд...
 [2026-12-03 18:04:45] sent_urls.txt обрезан: 304 -> 300
 [2026-12-03 18:04:45] === Блок ai_evening завершён ===
+[2026-12-04 06:01:00] Загружено 300 уже отправленных новостей
+[2026-12-04 06:01:00] === Запуск блока: morning (тест: False) ===
+[2026-12-04 06:01:00] Story memory: 97 headlines from the last 96 h
+[2026-12-04 06:01:00] Неизвестный источник (hollywoodreporter.com): ‘Dune: Part Three’: First Reactions From
+[2026-12-04 06:01:00] Неизвестный источник (espn.com): Sources: Suns trading Jalen Green to Pel
+[2026-12-04 06:01:00] Неизвестный источник (katu.com): Social media abuzz over possible meteor 
+[2026-12-04 06:01:00] Same story already published: Why China rolled out the red carpet for North Kore ~ North Korea's Kim Jong Un to visit China, says sta
+[2026-12-04 06:01:00] Неизвестный источник (on3.com): FINAL: Milan Momcilovic drops 26 as Kent
+[2026-12-04 06:01:00] Неизвестный источник (detroitnews.com): Ohio sweethearts' deaths precede Ford re
+[2026-12-04 06:01:00] Заблокированный источник (sports.yahoo.com): Josh Allen's slump and the Titans' surge
+[2026-12-04 06:01:00] Неизвестный источник (pbs.org): Rubio warns against widening the Ukraine
+[2026-12-04 06:01:00] Неизвестный источник (foxnews.com): Taking Ozempic after common cancer surge
+[2026-12-04 06:01:00] Неизвестный источник (abc7.com): El Nino 2026: NASA satellite data record
+[2026-12-04 06:01:00] Неизвестный источник (gamesindustry.biz): Xbox announces raft of dev features incl
+[2026-12-04 06:01:00] Неизвестный источник (livescience.com): Gaia spacecraft reveals largest-ever map
+[2026-12-04 06:01:00] Неизвестный источник (9to5mac.com): Apple’s HomeView just got a new software
+[2026-12-04 06:01:00] Неизвестный источник (eonline.com): Taylor Swift Puts New Hairstyle on Displ
+[2026-12-04 06:01:00] Старая новость (2026-12-01T20:43:02Z): ‘Holiday gift from the cosmos’: Colorado
+[2026-12-04 06:01:00] Мировые новости: найдено 17 после фильтрации
+[2026-12-04 06:01:03] Редакторский отбор: выбраны позиции [1, 6, 10, 15]
+[2026-12-04 06:01:04] RSS Ukrinform: 30 записей
+[2026-12-04 06:01:04] Пропускаю уже отправленную: NBU plans to replace dollar with euro as base curr
+[2026-12-04 06:01:05] RSS Ukrinform: 30 записей
+[2026-12-04 06:01:05] RSS Euromaidan Press: 29 записей
+[2026-12-04 06:01:05] NewsAPI (мировые про Украину): пришло 50 статей
+[2026-12-04 06:01:05] Заблокированный источник (naturalnews.com): Rubio Warns Ukraine War Could “Metastasi
+[2026-12-04 06:01:05] Заблокированный источник (naturalnews.com): While the West watches Ukraine, Russia h
+[2026-12-04 06:01:05] Заблокированный источник (naturalnews.com): Russia brushes off British sanctions wit
+[2026-12-04 06:01:05] Заблокированный источник (naturalnews.com): Trump Draws the Line on Iran: Nuclear We
+[2026-12-04 06:01:05] Нет фото: Trump’s diesel deal with Putin ‘dead in 
+[2026-12-04 06:01:05] Заблокированный источник (sputnikglobe.com): Macron and Burnham Leaks Expose Europe’s
+[2026-12-04 06:01:05] Нет фото: Deepin: deepin Community Monthly Report 
+[2026-12-04 06:01:05] Нет фото: Rubio warns against widening the Ukraine
+[2026-12-04 06:01:05] Спорт, пропускаю: Every player from California to play for
+[2026-12-04 06:01:05] Заблокированный источник (biztoc.com): Prime Minister Carney speaks with Presid
+[2026-12-04 06:01:05] Нет фото: Rubio warns Ukraine war risks spreading 
+[2026-12-04 06:01:05] Заблокированный источник (biztoc.com): Xi and Kim agree to deepen cooperation b
+[2026-12-04 06:01:05] Same story twice in candidates: Russian drone strikes car park near Kyiv shopping 
+[2026-12-04 06:01:05] Same story twice in candidates: Germany to supply Ukraine with batch of IRIS-T mis
+[2026-12-04 06:01:05] Same story twice in candidates: National Medical Library in Kyiv damaged in Russia
+[2026-12-04 06:01:05] Same story twice in candidates: Russian strike kills man in Zaporizhzhia region’s 
+[2026-12-04 06:01:05] Same story twice in candidates: UN mission describes latest Russian attacks on Kyi
+[2026-12-04 06:01:05] Same story twice in candidates: Zelensky: Ukraine needs more F-16s to shoot down j
+[2026-12-04 06:01:05] Same story twice in candidates: Russian attacks on Kyiv kill 19, injure about 160 
+[2026-12-04 06:01:05] Same story twice in candidates: Gripen fighters armed with long-range missiles cou
+[2026-12-04 06:01:05] Same story twice in candidates: Zelensky visits new underground kindergarten in Za
+[2026-12-04 06:01:05] Same story twice in candidates: Injury toll from Russian drone attack on Kyiv rise
+[2026-12-04 06:01:05] Same story twice in candidates: Drone debris recovered from car park after strike 
+[2026-12-04 06:01:05] Same story twice in candidates: Four injured in Russian attack on Sofiivska Borshc
+[2026-12-04 06:01:05] Same story twice in candidates: Drones unlikely to fully replace manned aircraft i
+[2026-12-04 06:01:05] Same story twice in candidates: Russian drone strikes car park near Kyiv shopping 
+[2026-12-04 06:01:05] Same story twice in candidates: Aviation expert outlines Ukraine’s efforts to stre
+[2026-12-04 06:01:05] Украинские новости: найдено 84 после фильтрации
+[2026-12-04 06:01:08] Редакторский отбор: выбраны позиции [3, 7]
+[2026-12-04 06:01:09] NewsAPI (Харьков, все издания): пришло 40 статей
+[2026-12-04 06:01:10] RSS Ukrinform: 30 записей
+[2026-12-04 06:01:11] RSS Ukrinform: 30 записей
+[2026-12-04 06:01:11] RSS Euromaidan Press: 29 записей
+[2026-12-04 06:01:11] Заблокированный источник (naturalnews.com): While the West watches Ukraine, Russia h
+[2026-12-04 06:01:11] Not an English headline, skipping: 俄軍狂轟烏克蘭多地！哈爾科夫公車站、基輔德國大使館遭襲
+[2026-12-04 06:01:11] Not an English headline, skipping: 俄軍再炸烏克蘭釀19死逾60傷！女店主死裡逃生　目睹剛從前線返回士兵罹難
+[2026-12-04 06:01:11] Заблокированный источник (nypost.com): Russia bombards Ukraine with drones, kil
+[2026-12-04 06:01:11] Заблокированный источник (biztoc.com): Russian attacks in the cities of Kyiv an
+[2026-12-04 06:01:11] Харьков: найдена новость: Russian attacks on Kyiv and Kharkiv have killed 14
+[2026-12-04 06:01:11] Обрабатываю: Army made ‘every effort’ to prevent deaths from Iranian dron | https://apnews.com/article/iran-war-port-shuaiba-attack-soldiers-08057
+[2026-12-04 06:01:11] Попытка 1 для: Army made ‘every effort’ to prevent deat
+[2026-12-04 06:01:13] Успешно, получено 1116 символов
+[2026-12-04 06:01:13] Обрабатываю: Strike in Kyiv kills 10, damages another European diplomatic | https://www.washingtonpost.com/world/2026/12/02/russian-strike-central
+[2026-12-04 06:01:26] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/world/2026/12/02/russian-stri
+[2026-12-04 06:01:26] Попытка 1 для: Strike in Kyiv kills 10, damages another
+[2026-12-04 06:01:28] Успешно, получено 1015 символов
+[2026-12-04 06:01:28] Обрабатываю: This new COVID variant is spreading fast. What to know about | https://www.axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21
+[2026-12-04 06:01:28] Попытка 1 для: This new COVID variant is spreading fast
+[2026-12-04 06:01:31] Успешно, получено 610 символов
+[2026-12-04 06:01:31] Обрабатываю: Major Blow To Trump-Putin Deal As Last Ship Sails Away From  | https://www.newsweek.com/major-blow-to-trump-putin-deal-as-last-ship-s
+[2026-12-04 06:01:31] Полный текст получен (3000 символов)
+[2026-12-04 06:01:31] Попытка 1 для: Major Blow To Trump-Putin Deal As Last S
+[2026-12-04 06:01:47] Успешно, получено 1845 символов
+[2026-12-04 06:01:50] Пауза 60 секунд...
+[2026-12-04 06:02:50] Пауза 60 секунд...
+[2026-12-04 06:03:51] Пауза 60 секунд...
+[2026-12-04 06:04:51] Обрабатываю: Ukraine has repatriated 2,881 children from Russia and occup | https://www.ukrinform.net/rubric-society/4191432-ukraine-has-repatriat
+[2026-12-04 06:04:52] Полный текст получен (2400 символов)
+[2026-12-04 06:04:52] Попытка 1 для: Ukraine has repatriated 2,881 children f
+[2026-12-04 06:04:55] Успешно, получено 1472 символов
+[2026-12-04 06:04:55] Обрабатываю: Ukraine exports 3.3 Mt of agricultural products in November | https://www.ukrinform.net/rubric-economy/4191320-ukraine-exports-33-mt
+[2026-12-04 06:04:56] Полный текст получен (1649 символов)
+[2026-12-04 06:04:56] Попытка 1 для: Ukraine exports 3.3 Mt of agricultural p
+[2026-12-04 06:05:00] Успешно, получено 1851 символов
+[2026-12-04 06:05:00] Обрабатываю: Russian attacks on Kyiv and Kharkiv have killed 14 people on | https://abcnews.com/US/wireStory/russian-attacks-kyiv-kharkiv-killed-1
+[2026-12-04 06:05:01] Полный текст получен (3000 символов)
+[2026-12-04 06:05:01] Попытка 1 для: Russian attacks on Kyiv and Kharkiv have
+[2026-12-04 06:05:05] Успешно, получено 1603 символов
+[2026-12-04 06:05:08] Пауза 60 секунд...
+[2026-12-04 06:06:08] Пауза 60 секунд...
+[2026-12-04 06:07:09] sent_urls.txt обрезан: 307 -> 300
+[2026-12-04 06:07:09] === Блок morning завершён ===
