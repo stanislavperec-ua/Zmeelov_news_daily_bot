@@ -1,51 +1,3 @@
-[2026-11-30 16:01:12] Same story twice in candidates: Injury toll in Russian strike on Chuhuiv rises to 
-[2026-11-30 16:01:12] Same story twice in candidates: Russian drone strikes car in Kramatorsk, killing t
-[2026-11-30 16:01:12] Same story twice in candidates: Russian drone strikes Polish medical mission’s veh
-[2026-11-30 16:01:12] Same story twice in candidates: Ukrainian forces repel Russian mechanized assault 
-[2026-11-30 16:01:12] Same story twice in candidates: Ukrainian forces strike Yeysk airfield in Russia’s
-[2026-11-30 16:01:12] Same story twice in candidates: Russian strike on Kamianske injures three in Dnipr
-[2026-11-30 16:01:12] Same story twice in candidates: Russian attacks on Sumy and surrounding communitie
-[2026-11-30 16:01:12] Same story twice in candidates: Russian attacks cause power outages in nine region
-[2026-11-30 16:01:12] Same story twice in candidates: Russian attack damages four houses in Bila Tserkva
-[2026-11-30 16:01:12] Same story twice in candidates: Russian forces attack high-voltage substations in 
-[2026-11-30 16:01:12] Same story twice in candidates: Ukrainian forces liberate village of Filiia in Dni
-[2026-11-30 16:01:12] Same story twice in candidates: Kherson governor shows aftermath of Russian strike
-[2026-11-30 16:01:12] Same story twice in candidates: Russian forces consider Ukrainian radar systems pr
-[2026-11-30 16:01:12] Same story twice in candidates: Russian forces strike apartment building in Odesa,
-[2026-11-30 16:01:12] Same story twice in candidates: One of Russia's largest heavy electrical engineeri
-[2026-11-30 16:01:12] Same story twice in candidates: Ten people injured in Russian strike on Zaporizhzh
-[2026-11-30 16:01:12] Same story twice in candidates: War update: 145 clashes on front line over past da
-[2026-11-30 16:01:12] Same story twice in candidates: Nearly 60 Russian attacks pound Sumy region in 24 
-[2026-11-30 16:01:12] Same story twice in candidates: Russian forces launch over 20 drone attacks on Dni
-[2026-11-30 16:01:12] Same story twice in candidates: Air defense forces down 104 drones launched by Rus
-[2026-11-30 16:01:12] Same story twice in candidates: Russia’s war casualty toll in Ukraine up by 2,878 
-[2026-11-30 16:01:12] Украинские новости: найдено 67 после фильтрации
-[2026-11-30 16:01:13] Редакторский отбор: выбраны позиции [2, 13]
-[2026-11-30 16:01:14] NewsAPI (Харьков, все издания): пришло 7 статей
-[2026-11-30 16:01:15] RSS Ukrinform: 30 записей
-[2026-11-30 16:01:16] RSS Ukrinform: 30 записей
-[2026-11-30 16:01:16] RSS Euromaidan Press: 29 записей
-[2026-11-30 16:01:16] Заблокированный источник (biztoc.com): At least 11 injured in latest strikes on
-[2026-11-30 16:01:16] Заблокированный источник (rt-english.com): Ukrainian drones attacked fleeing civili
-[2026-11-30 16:01:16] Заблокированный источник (dailymail.com): Putin spies pay girls as young as 11 jus
-[2026-11-30 16:01:16] Заблокированный источник (nypost.com): Meloni warns Zelensky after Ukrainian dr
-[2026-11-30 16:01:16] Заблокированный источник (thegatewaypundit.com): Ukraine Field Report: Russian Strike Wou
-[2026-11-30 16:01:16] Пропускаю уже отправленную: Russian invaders hit hospital in Kharkiv with dron
-[2026-11-30 16:01:16] Старая новость (2026-11-28T15:42:11Z): Russia spins EU budget talks into story 
-[2026-11-30 16:01:16] Same story twice in candidates: Injury toll in Russian strike on Chuhuiv rises to 
-[2026-11-30 16:01:16] Same story twice in candidates: Russian drone strikes Polish medical mission’s veh
-[2026-11-30 16:01:16] Харьков: найдена новость: Russian drone strikes Polish medical mission’s veh
-[2026-11-30 16:01:16] Обрабатываю: Attacks kill at least 4 in Ukraine and Russia as Moscow says | https://apnews.com/article/russia-ukraine-war-drones-attack-7402f17817
-[2026-11-30 16:01:16] Попытка 1 для: Attacks kill at least 4 in Ukraine and R
-[2026-11-30 16:01:18] Успешно, получено 766 символов
-[2026-11-30 16:01:18] Обрабатываю: Iran reels from ‘silent war’ as Trump’s blockade hits hard | https://www.nbcnews.com/world/iran/iran-reels-silent-war-trumps-blocka
-[2026-11-30 16:01:19] Попытка 1 для: Iran reels from ‘silent war’ as Trump’s 
-[2026-11-30 16:01:21] Успешно, получено 1063 символов
-[2026-11-30 16:01:21] Обрабатываю: Black Friday online spending climbs to $13.1 billion, data s | https://www.washingtonpost.com/business/2026/11/29/black-friday-online
-[2026-11-30 16:01:33] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/business/2026/11/29/black-fri
-[2026-11-30 16:01:33] Попытка 1 для: Black Friday online spending climbs to $
-[2026-11-30 16:01:35] Успешно, получено 826 символов
-[2026-11-30 16:01:35] Обрабатываю: 6 Trump Cabinet members facing intense scrutiny when Democra | https://thehill.com/homenews/administration/6243137-democrats-target-t
 [2026-11-30 16:01:35] Попытка 1 для: 6 Trump Cabinet members facing intense s
 [2026-11-30 16:01:36] Успешно, получено 825 символов
 [2026-11-30 16:01:39] Пауза 60 секунд...
@@ -2998,3 +2950,51 @@
 [2026-12-06 08:03:39] Пауза 60 секунд...
 [2026-12-06 08:04:40] sent_urls.txt обрезан: 304 -> 300
 [2026-12-06 08:04:40] === Блок ai_morning завершён ===
+[2026-12-06 11:01:04] Загружено 300 уже отправленных новостей
+[2026-12-06 11:01:04] === Запуск блока: midday (тест: False) ===
+[2026-12-06 11:01:04] Story memory: 104 headlines from the last 96 h
+[2026-12-06 11:01:04] Неизвестный источник (sltrib.com): Utah comes back from 19 points down to w
+[2026-12-06 11:01:04] Пропускаю уже отправленную: Russia: At least 5 killed in nuclear research cent
+[2026-12-06 11:01:04] Пропускаю уже отправленную: Russian ballistic missiles slam homes in Kyiv, kil
+[2026-12-06 11:01:04] Неизвестный источник (startribune.com): What we know about Friday’s shooting dea
+[2026-12-06 11:01:04] Same story already published: Supreme Court won’t halt firing squad execution of ~ Army prepares for firing squad execution of Nidal 
+[2026-12-06 11:01:04] Неизвестный источник (libertyballers.com): Sixers’ offense goes ice cold in second 
+[2026-12-06 11:01:04] Пропускаю уже отправленную: Fire breaks out in Chinese traffic tunnel, killing
+[2026-12-06 11:01:04] Неизвестный источник (cnycentral.com): Second child in New York State dies from
+[2026-12-06 11:01:04] Неизвестный источник (9to5google.com): Android 18 preps upgrades for Pixel lock
+[2026-12-06 11:01:04] Неизвестный источник (editorial.rottentomatoes.com): Michael Caine Movies Ranked by Tomatomet
+[2026-12-06 11:01:04] Same story already published: John Bolton, Trump's ex-national security adviser, ~ John Bolton, Trump’s former national security advi
+[2026-12-06 11:01:04] Неизвестный источник (macrumors.com): Apple Raises AppleCare+ Prices for Sever
+[2026-12-06 11:01:04] Неизвестный источник (thecut.com): Amanda Seyfried Heard Her Chapped Lips A
+[2026-12-06 11:01:04] Неизвестный источник (9to5google.com): Google Health 5.14 update rolling out wi
+[2026-12-06 11:01:04] Неизвестный источник (abcnews.com): Flu is surging across the US, fueled by 
+[2026-12-06 11:01:04] Неизвестный источник (mlbtraderumors.com): Rob Manfred Discusses Lockout, Salary Ca
+[2026-12-06 11:01:04] Неизвестный источник (kcci.com): Forrest Frank bringing 'Jesus Generation
+[2026-12-06 11:01:04] Неизвестный источник (mashable.com): Wordle today: The answer and hints for D
+[2026-12-06 11:01:04] Неизвестный источник (broadwayworld.com): Kevin McHale Out of THE ROCKY HORROR SHO
+[2026-12-06 11:01:04] Неизвестный источник (patch.com): Highly Mutated COVID Variant Gains Groun
+[2026-12-06 11:01:04] Неизвестный источник (wesh.com): SpaceX Falcon 9 rocket launches from Flo
+[2026-12-06 11:01:04] Старая новость (2026-12-04T11:00:00Z): The Geminid meteor shower has begun! Wha
+[2026-12-06 11:01:04] Старая новость (2026-12-04T00:52:00Z): CDC Director Schwartz lays out 5-point p
+[2026-12-06 11:01:04] Старая новость (2026-12-03T19:07:17Z): Cephalopod brain expansion is driven by 
+[2026-12-06 11:01:04] Мировые новости: найдено 6 после фильтрации
+[2026-12-06 11:01:06] Редакторский отбор: выбраны позиции [4, 3, 1, 6]
+[2026-12-06 11:01:06] Обрабатываю: Nvidia delays SEC filing after Jensen Huang probe uncovered  | https://www.businessinsider.com/nvidia-jensen-huang-investigation-sec-
+[2026-12-06 11:01:06] Полный текст получен (2646 символов)
+[2026-12-06 11:01:06] Попытка 1 для: Nvidia delays SEC filing after Jensen Hu
+[2026-12-06 11:01:07] Успешно, получено 1802 символов
+[2026-12-06 11:01:07] Обрабатываю: Fatal New York City subway platform attack on Chinese man hi | https://www.cbsnews.com/news/fatal-subway-attack-highlights-surge-nyc-
+[2026-12-06 11:01:08] Полный текст получен (3000 символов)
+[2026-12-06 11:01:08] Попытка 1 для: Fatal New York City subway platform atta
+[2026-12-06 11:01:10] Успешно, получено 1555 символов
+[2026-12-06 11:01:10] Обрабатываю: ICE officer shoots a man near a San Antonio strip mall | https://apnews.com/article/ice-shooting-san-antonio-0ad0d217ab8a70b8de
+[2026-12-06 11:01:10] Попытка 1 для: ICE officer shoots a man near a San Anto
+[2026-12-06 11:01:12] Успешно, получено 784 символов
+[2026-12-06 11:01:12] Обрабатываю: Trump can proceed with Kennedy Center closure — but not its  | https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure
+[2026-12-06 11:01:12] Попытка 1 для: Trump can proceed with Kennedy Center cl
+[2026-12-06 11:01:15] Успешно, получено 844 символов
+[2026-12-06 11:01:18] Пауза 60 секунд...
+[2026-12-06 11:02:18] Пауза 60 секунд...
+[2026-12-06 11:03:19] Пауза 60 секунд...
+[2026-12-06 11:04:19] sent_urls.txt обрезан: 304 -> 300
+[2026-12-06 11:04:19] === Блок midday завершён ===
