@@ -1,126 +1,3 @@
-[2026-11-30 06:01:05] Same story twice in candidates: Russian strike on Kharkiv injures 11, including tw
-[2026-11-30 06:01:05] Украинские новости: найдено 62 после фильтрации
-[2026-11-30 06:01:08] Редакторский отбор: выбраны позиции [3, 20]
-[2026-11-30 06:01:08] NewsAPI (Харьков, все издания): пришло 6 статей
-[2026-11-30 06:01:09] RSS Ukrinform: 30 записей
-[2026-11-30 06:01:10] RSS Ukrinform: 30 записей
-[2026-11-30 06:01:10] RSS Euromaidan Press: 29 записей
-[2026-11-30 06:01:10] Заблокированный источник (rt-english.com): Ukrainian drones attacked fleeing civili
-[2026-11-30 06:01:10] Заблокированный источник (dailymail.com): Putin spies pay girls as young as 11 jus
-[2026-11-30 06:01:10] Заблокированный источник (nypost.com): Meloni warns Zelensky after Ukrainian dr
-[2026-11-30 06:01:10] Заблокированный источник (thegatewaypundit.com): Ukraine Field Report: Russian Strike Wou
-[2026-11-30 06:01:10] Пропускаю уже отправленную: Russian forces strike Kharkiv again, casualties re
-[2026-11-30 06:01:10] Пропускаю уже отправленную: Russian forces strike Kharkiv again, casualties re
-[2026-11-30 06:01:10] Старая новость (2026-11-27T23:13:26Z): Russian troops love fog. So far this yea
-[2026-11-30 06:01:10] Старая новость (2026-11-27T22:37:55Z): The Soviets starved Ukraine, then erased
-[2026-11-30 06:01:10] Старая новость (2026-11-27T21:43:01Z): Germany locks in €11.6 billion for Ukrai
-[2026-11-30 06:01:10] Старая новость (2026-11-27T20:13:29Z): Lithuania was late to debunk Russia’s “N
-[2026-11-30 06:01:10] Старая новость (2026-11-27T17:16:01Z): Russia uses memes to hit Canadians where
-[2026-11-30 06:01:10] Старая новость (2026-11-27T16:44:05Z): Lifelong gamer gets real Ukraine’s Vampi
-[2026-11-30 06:01:10] Старая новость (2026-11-27T15:05:12Z): Ukrainian woman seeks love on Telegram a
-[2026-11-30 06:01:10] Старая новость (2026-11-27T13:30:00Z): A Ukrainian Christmas music playlist fro
-[2026-11-30 06:01:10] Старая новость (2026-11-27T13:20:59Z): Under its new prime minister, Hungary ju
-[2026-11-30 06:01:10] Старая новость (2026-11-27T12:55:47Z): EU leaders push Ukraine’s €45 billion lo
-[2026-11-30 06:01:10] Старая новость (2026-11-27T12:42:02Z): One Russian convoy reached Libya and los
-[2026-11-30 06:01:10] Старая новость (2026-11-27T12:04:41Z): Ukraine’s council of more than 360 arms 
-[2026-11-30 06:01:10] Старая новость (2026-11-27T11:55:05Z): Starshield is back over Ukrainian-held l
-[2026-11-30 06:01:10] Старая новость (2026-11-27T11:53:36Z): Russian strikes stop work at four Ukrain
-[2026-11-30 06:01:10] Same story twice in candidates: Russian invaders hit hospital in Kharkiv with dron
-[2026-11-30 06:01:10] Same story twice in candidates: Explosion of unidentified object injures elderly m
-[2026-11-30 06:01:10] Same story twice in candidates: Russian strike on Kharkiv injures 11, including tw
-[2026-11-30 06:01:10] Харьков: найдена новость: Russian invaders hit hospital in Kharkiv with dron
-[2026-11-30 06:01:10] Обрабатываю: Iran used SpaceX's Starlink to command its forces and overse | https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon
-[2026-11-30 06:01:10] Полный текст получен (3000 символов)
-[2026-11-30 06:01:10] Попытка 1 для: Iran used SpaceX's Starlink to command i
-[2026-11-30 06:01:12] Успешно, получено 1868 символов
-[2026-11-30 06:01:12] Обрабатываю: Uganda starts mRNA Ebola vaccine trial in first for Africa | https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vac
-[2026-11-30 06:01:12] Полный текст получен (2317 символов)
-[2026-11-30 06:01:12] Попытка 1 для: Uganda starts mRNA Ebola vaccine trial i
-[2026-11-30 06:01:20] Успешно, получено 1610 символов
-[2026-11-30 06:01:20] Обрабатываю: Israel’s Netanyahu offers to let Eisenkot lead first in powe | https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-off
-[2026-11-30 06:01:33] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/world/2026/11/28/benjamin-net
-[2026-11-30 06:01:33] Попытка 1 для: Israel’s Netanyahu offers to let Eisenko
-[2026-11-30 06:01:38] Успешно, получено 806 символов
-[2026-11-30 06:01:38] Обрабатываю: Cyberattack hits U.K. work and pensions department, some sys | https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-dep
-[2026-11-30 06:01:38] Полный текст получен (2670 символов)
-[2026-11-30 06:01:38] Попытка 1 для: Cyberattack hits U.K. work and pensions 
-[2026-11-30 06:01:54] Успешно, получено 1805 символов
-[2026-11-30 06:01:57] Пауза 60 секунд...
-[2026-11-30 06:02:57] Пауза 60 секунд...
-[2026-11-30 06:03:58] Пауза 60 секунд...
-[2026-11-30 06:04:58] Обрабатываю: Ukrainian forces neutralize 1,600 Russian drones in one week | https://www.ukrinform.net/rubric-ato/4189900-ukrainian-forces-neutrali
-[2026-11-30 06:04:59] Полный текст получен (1774 символов)
-[2026-11-30 06:04:59] Попытка 1 для: Ukrainian forces neutralize 1,600 Russia
-[2026-11-30 06:05:02] Успешно, получено 1459 символов
-[2026-11-30 06:05:02] Обрабатываю: Russian forces strike Vinnytsia, damage industrial facility, | https://www.ukrinform.net/rubric-ato/4189858-russian-forces-strike-vin
-[2026-11-30 06:05:03] Полный текст получен (480 символов)
-[2026-11-30 06:05:03] Попытка 1 для: Russian forces strike Vinnytsia, damage 
-[2026-11-30 06:05:06] Успешно, получено 1582 символов
-[2026-11-30 06:05:06] Обрабатываю: Russian invaders hit hospital in Kharkiv with drone | https://www.ukrinform.net/rubric-ato/4189859-russian-invaders-hit-hosp
-[2026-11-30 06:05:07] Полный текст получен (819 символов)
-[2026-11-30 06:05:07] Попытка 1 для: Russian invaders hit hospital in Kharkiv
-[2026-11-30 06:05:10] Успешно, получено 1256 символов
-[2026-11-30 06:05:13] Пауза 60 секунд...
-[2026-11-30 06:06:13] Пауза 60 секунд...
-[2026-11-30 06:07:14] sent_urls.txt обрезан: 307 -> 300
-[2026-11-30 06:07:14] === Блок morning завершён ===
-[2026-11-30 08:01:04] Загружено 300 уже отправленных новостей
-[2026-11-30 08:01:04] === Запуск блока: ai_morning (тест: False) ===
-[2026-11-30 08:01:04] Story memory: 100 headlines from the last 96 h
-[2026-11-30 08:01:04] RSS The Guardian: код 403
-[2026-11-30 08:01:04] RSS Wired: 10 записей
-[2026-11-30 08:01:04] RSS TechCrunch: код 403
-[2026-11-30 08:01:05] RSS Ars Technica: 20 записей
-[2026-11-30 08:01:05] RSS MIT Technology Review: 10 записей
-[2026-11-30 08:01:05] RSS BBC News: 21 записей
-[2026-11-30 08:01:05] RSS IEEE Spectrum: 30 записей
-[2026-11-30 08:01:05] AI feeds: 2 candidates from quality outlets
-[2026-11-30 08:01:05] NewsAPI (AI): пришло 37 статей
-[2026-11-30 08:01:05] Неизвестный источник (news4jax.com): Spaniards vote in an election dominated 
-[2026-11-30 08:01:05] Неизвестный источник (thehindubusinessline.com): What are AI chips, and what’s so special
-[2026-11-30 08:01:05] Неизвестный источник (timesofindia.indiatimes.com): Is David Fincher considering retirement?
-[2026-11-30 08:01:05] Неизвестный источник (thehindubusinessline.com): GAIL plans data centre foray, seeks 50:5
-[2026-11-30 08:01:05] Неизвестный источник (abcnews.com): Spaniards vote in an election dominated 
-[2026-11-30 08:01:05] Заблокированный источник (naturalnews.com): Microsoft declares “Code Red” after hist
-[2026-11-30 08:01:05] Заблокированный источник (naturalnews.com): Ohio hospital’s shift to AI monitoring s
-[2026-11-30 08:01:05] Неизвестный источник (business-standard.com): Gail plans data centre foray, seeks part
-[2026-11-30 08:01:05] Нет фото: dandy 3.0.0a8
-[2026-11-30 08:01:05] Неизвестный источник (business-standard.com): What are AI chips, and why does Nvidia d
-[2026-11-30 08:01:05] Неизвестный источник (m.economictimes.com): Spaniards vote in an election dominated 
-[2026-11-30 08:01:05] Нет фото: steuermaschine 0.5.0
-[2026-11-30 08:01:05] Нет фото: Self-supervised emergence of basic harmo
-[2026-11-30 08:01:05] Нет фото: Spiking neural networks make confident d
-[2026-11-30 08:01:05] Неизвестный источник (english.khabarhub.com): Ghost Airports: China’s Multi-Billion-Do
-[2026-11-30 08:01:05] Неизвестный источник (screenrant.com): 10 1980s Sitcoms That Were Ahead Of Thei
-[2026-11-30 08:01:05] Заблокированный источник (biztoc.com): CoreWeave Is Down 40% This Year. Is This
-[2026-11-30 08:01:05] Неизвестный источник (digitaljournal.com): AI revolution comes at a human cost as t
-[2026-11-30 08:01:05] Неизвестный источник (business-standard.com): Hackers breach US Air Force cloud system
-[2026-11-30 08:01:05] Неизвестный источник (timesofindia.indiatimes.com): Sunday Special: Gujarat’s big ideas face
-[2026-11-30 08:01:05] Неизвестный источник (siliconangle.com): Predictions 2027 and beyond: Amazon’s We
-[2026-11-30 08:01:05] Неизвестный источник (abcnews.com): Hackers got into the Air Force cloud com
-[2026-11-30 08:01:05] Неизвестный источник (abc.net.au): The inside story of how an ASIO shake-up
-[2026-11-30 08:01:05] Неизвестный источник (en.antaranews.com): Charting clean energy partnership opport
-[2026-11-30 08:01:05] Неизвестный источник (timesofindia.indiatimes.com): Google builds a synthetic version of int
-[2026-11-30 08:01:05] Неизвестный источник (goodmenproject.com): Waiting for Godot in the 21st Century: H
-[2026-11-30 08:01:05] Нет фото: frontface-flashy 1.2.2
-[2026-11-30 08:01:05] Неизвестный источник (torontosun.com): Better Wi-Fi? There’s a hack for that
-[2026-11-30 08:01:05] Неизвестный источник (hlth.com): Banner Health Invests in Layer Health to
-[2026-11-30 08:01:05] Пропускаю уже отправленную: AI data centers in space: Millions of satellites a
-[2026-11-30 08:01:05] Нет фото: The Nerd Reich: Are TESCREALists crazier
-[2026-11-30 08:01:05] Неизвестный источник (animenewsnetwork.com): Korea's EBS TV Network to Premiere 5 Gen
-[2026-11-30 08:01:05] Не про ИИ, пропускаю: We worked at the White House, and we’ve seen these
-[2026-11-30 08:01:05] Нет фото: steuermaschine 0.4.9
-[2026-11-30 08:01:05] Неизвестный источник (timesofindia.indiatimes.com): A million satellites in space: SpaceX’s 
-[2026-11-30 08:01:05] Нет фото: beecolpy 2.3.3
-[2026-11-30 08:01:05] Нет фото: steuermaschine 0.4.7
-[2026-11-30 08:01:05] AI news: 2 candidates from quality and trusted outlets
-[2026-11-30 08:01:05] Not enough quality AI candidates, adding second-tier outlets
-[2026-11-30 08:01:05] Не про ИИ, пропускаю: Spaniards vote in an election dominated by housing
-[2026-11-30 08:01:05] Не про ИИ, пропускаю: Is David Fincher considering retirement? Filmmaker
-[2026-11-30 08:01:05] Не про ИИ, пропускаю: GAIL plans data centre foray, seeks 50:50 JV partn
-[2026-11-30 08:01:05] Не про ИИ, пропускаю: Spaniards vote in an election dominated by housing
-[2026-11-30 08:01:05] Заблокированный источник (naturalnews.com): Microsoft declares “Code Red” after hist
-[2026-11-30 08:01:05] Заблокированный источник (naturalnews.com): Ohio hospital’s shift to AI monitoring s
 [2026-11-30 08:01:05] Не про ИИ, пропускаю: Gail plans data centre foray, seeks partner for 5 
 [2026-11-30 08:01:05] Нет фото: dandy 3.0.0a8
 [2026-11-30 08:01:05] Не про ИИ, пропускаю: Spaniards vote in an election dominated by housing
@@ -2998,3 +2875,126 @@
 [2026-12-05 18:03:35] Пауза 60 секунд...
 [2026-12-05 18:04:35] sent_urls.txt обрезан: 304 -> 300
 [2026-12-05 18:04:35] === Блок ai_evening завершён ===
+[2026-12-06 06:01:02] Загружено 300 уже отправленных новостей
+[2026-12-06 06:01:02] === Запуск блока: morning (тест: False) ===
+[2026-12-06 06:01:02] Story memory: 97 headlines from the last 96 h
+[2026-12-06 06:01:02] Заблокированный источник (sports.yahoo.com): No. 2 Utah completes 19-point comeback w
+[2026-12-06 06:01:02] Same story already published: Supreme Court won’t halt firing squad execution of ~ Army prepares for firing squad execution of Nidal 
+[2026-12-06 06:01:02] Лента обновлений, пропускаю: Huang transcript shows Nvidia CEO unawar
+[2026-12-06 06:01:02] Неизвестный источник (kstp.com): Arrests made in Minneapolis shooting tha
+[2026-12-06 06:01:02] Неизвестный источник (cnycentral.com): Second child in New York State dies from
+[2026-12-06 06:01:02] Неизвестный источник (9to5google.com): Android 18 preps upgrades for Pixel lock
+[2026-12-06 06:01:02] Неизвестный источник (editorial.rottentomatoes.com): Michael Caine Movies Ranked by Tomatomet
+[2026-12-06 06:01:02] Same story already published: John Bolton, Trump's ex-national security adviser, ~ John Bolton, Trump’s former national security advi
+[2026-12-06 06:01:02] Неизвестный источник (hollywoodreporter.com): How Disney Became Vexed by ‘Hexed’ - The
+[2026-12-06 06:01:02] Неизвестный источник (macrumors.com): Apple Raises AppleCare+ Prices for Sever
+[2026-12-06 06:01:02] Неизвестный источник (thecut.com): Amanda Seyfried Heard Her Chapped Lips A
+[2026-12-06 06:01:02] Неизвестный источник (barrons.com): OpenAI Finances Under Pressure Ahead Of 
+[2026-12-06 06:01:02] Неизвестный источник (espn.com): Ohio State opts against bowl game after 
+[2026-12-06 06:01:02] Неизвестный источник (abcnews.com): Flu is surging across the US, fueled by 
+[2026-12-06 06:01:02] Неизвестный источник (inforum.com): McFeely: If Mountain West expands, Bison
+[2026-12-06 06:01:02] Same story already published: New COVID-19 variant Perijove is spreading in US:  ~ This new COVID variant is spreading fast. What to 
+[2026-12-06 06:01:02] Неизвестный источник (wesh.com): SpaceX Falcon 9 rocket launches from Flo
+[2026-12-06 06:01:02] Старая новость (2026-12-03T19:07:17Z): Cephalopod brain expansion is driven by 
+[2026-12-06 06:01:02] Мировые новости: найдено 8 после фильтрации
+[2026-12-06 06:01:04] Редакторский отбор: выбраны позиции [2, 1, 6, 3]
+[2026-12-06 06:01:05] RSS Ukrinform: 30 записей
+[2026-12-06 06:01:05] Пропускаю уже отправленную: Russian attacks hit 13 regions of Ukraine overnigh
+[2026-12-06 06:01:06] RSS Ukrinform: 30 записей
+[2026-12-06 06:01:06] Пропускаю уже отправленную: Russian attacks hit 13 regions of Ukraine overnigh
+[2026-12-06 06:01:06] Пропускаю уже отправленную: Russian drone strike on Merefa in Kharkiv region k
+[2026-12-06 06:01:07] RSS Euromaidan Press: 29 записей
+[2026-12-06 06:01:07] Старая новость (2026-12-03T22:15:59Z): Democrats’ win in Congress won’t quickly
+[2026-12-06 06:01:07] Старая новость (2026-12-03T21:43:00Z): Ukraine’s army admits many officers lear
+[2026-12-06 06:01:07] Старая новость (2026-12-03T17:51:47Z): Can Ukraine’s electronic warfare make Ru
+[2026-12-06 06:01:07] Старая новость (2026-12-03T17:30:05Z): Ukraine built its own HIMARS. Its rocket
+[2026-12-06 06:01:07] Старая новость (2026-12-03T17:28:46Z): Rome and Berlin ask Ukraine not to expan
+[2026-12-06 06:01:07] Старая новость (2026-12-03T17:14:54Z): Estonian drone maker for Ukraine is targ
+[2026-12-06 06:01:07] NewsAPI (мировые про Украину): пришло 49 статей
+[2026-12-06 06:01:07] Спорт, пропускаю: As the dead are pulled from the rubble i
+[2026-12-06 06:01:07] Спорт, пропускаю: Euro 2028: Republic of Ireland have four
+[2026-12-06 06:01:07] Заблокированный источник (naturalnews.com): Leaked Macron-Burnham Call Risks Global 
+[2026-12-06 06:01:07] Заблокированный источник (naturalnews.com): Europe’s continued war funding fuels the
+[2026-12-06 06:01:07] Нет фото: Drone Strike Kills Kyiv Opera Bassist Af
+[2026-12-06 06:01:07] Заблокированный источник (biztoc.com): Red air danger alert activated in Kyiv
+[2026-12-06 06:01:07] Нет фото: UK and French leaders slam 'disinformati
+[2026-12-06 06:01:07] Спорт, пропускаю: Every player from California to play for
+[2026-12-06 06:01:07] Заблокированный источник (dailymail.com): Defence Secretary Wes Streeting signals 
+[2026-12-06 06:01:07] Заблокированный источник (dailymail.com): Revealed: The words and names people hav
+[2026-12-06 06:01:07] Заблокированный источник (dailymail.com): Graveyards of the superyachts: After a £
+[2026-12-06 06:01:07] Заблокированный источник (dailymail.com): Costa Rican frontrunner for UN chief fac
+[2026-12-06 06:01:07] Заблокированный источник (biztoc.com): US Takes Lead in Race With Iran and Russ
+[2026-12-06 06:01:07] Нет фото: France, U.K. call Russia's claim of anne
+[2026-12-06 06:01:07] Нет фото: Russia Suffers Record Military Losses as
+[2026-12-06 06:01:07] Заблокированный источник (rt-english.com): EU using Nazi-style tactics to punish di
+[2026-12-06 06:01:07] Заблокированный источник (nypost.com): Russia loses nearly 70,000 troops for 8 
+[2026-12-06 06:01:07] Заблокированный источник (thegatewaypundit.com): Burma’s Junta Asks Thailand to Stop Dron
+[2026-12-06 06:01:07] Нет фото: Britain, France accuse Russia of ‘new lo
+[2026-12-06 06:01:07] Нет фото: A fake transcript had Macron and Burnham
+[2026-12-06 06:01:07] Same story twice in candidates: Russian strike on Zaporizhzhia injures 23, includi
+[2026-12-06 06:01:07] Same story twice in candidates: Russian forces destroyed or damaged nearly 130,000
+[2026-12-06 06:01:07] Same story twice in candidates: Military personnel to earn points for hitting and 
+[2026-12-06 06:01:07] Same story twice in candidates: Medical staff shortage in Donetsk region stands at
+[2026-12-06 06:01:07] Same story twice in candidates: Two people injured in Russian artillery attack in 
+[2026-12-06 06:01:07] Same story twice in candidates: Two people injured in Russian attack on Izium comm
+[2026-12-06 06:01:07] Same story twice in candidates: Alpha special forces hit 1,164 Russian troops over
+[2026-12-06 06:01:07] Same story twice in candidates: Russian forces attack infrastructure facility in I
+[2026-12-06 06:01:07] Same story twice in candidates: Russian drone strike sets residential building abl
+[2026-12-06 06:01:07] Same story twice in candidates: Death toll from Russian attacks in Rivne region ri
+[2026-12-06 06:01:07] Same story twice in candidates: Russian drone strikes evacuation vehicle in Donets
+[2026-12-06 06:01:07] Same story twice in candidates: Russian forces strike Nova Poshta terminal in Cher
+[2026-12-06 06:01:07] Same story twice in candidates: Civilian killed, another injured in Russian attack
+[2026-12-06 06:01:07] Same story twice in candidates: Fire at critical infrastructure facility in Kaniv 
+[2026-12-06 06:01:07] Same story twice in candidates: Ukrainian forces strike Russian Rubicon unit’s bas
+[2026-12-06 06:01:07] Same story twice in candidates: Russian forces strike residential area in Zaporizh
+[2026-12-06 06:01:07] Украинские новости: найдено 68 после фильтрации
+[2026-12-06 06:01:09] Редакторский отбор: выбраны позиции [9, 1]
+[2026-12-06 06:01:09] NewsAPI (Харьков, все издания): пришло 5 статей
+[2026-12-06 06:01:11] RSS Ukrinform: 30 записей
+[2026-12-06 06:01:12] RSS Ukrinform: 30 записей
+[2026-12-06 06:01:12] RSS Euromaidan Press: 29 записей
+[2026-12-06 06:01:12] Спорт, пропускаю: As the dead are pulled from the rubble i
+[2026-12-06 06:01:12] Заблокированный источник (nypost.com): Russia loses nearly 70,000 troops for 8 
+[2026-12-06 06:01:12] Пропускаю уже отправленную: Russian drone strike on Merefa in Kharkiv region k
+[2026-12-06 06:01:12] Старая новость (2026-12-03T22:15:59Z): Democrats’ win in Congress won’t quickly
+[2026-12-06 06:01:12] Старая новость (2026-12-03T21:43:00Z): Ukraine’s army admits many officers lear
+[2026-12-06 06:01:12] Старая новость (2026-12-03T17:51:47Z): Can Ukraine’s electronic warfare make Ru
+[2026-12-06 06:01:12] Старая новость (2026-12-03T17:30:05Z): Ukraine built its own HIMARS. Its rocket
+[2026-12-06 06:01:12] Старая новость (2026-12-03T17:28:46Z): Rome and Berlin ask Ukraine not to expan
+[2026-12-06 06:01:12] Старая новость (2026-12-03T17:14:54Z): Estonian drone maker for Ukraine is targ
+[2026-12-06 06:01:12] Same story twice in candidates: Two people injured in Russian attack on Izium comm
+[2026-12-06 06:01:12] Харьков: найдена новость: Two people injured in Russian attack on Izium comm
+[2026-12-06 06:01:12] Обрабатываю: Russian ballistic missiles slam homes in Kyiv, killing at le | https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-rai
+[2026-12-06 06:01:12] Полный текст получен (3000 символов)
+[2026-12-06 06:01:12] Попытка 1 для: Russian ballistic missiles slam homes in
+[2026-12-06 06:01:16] Успешно, получено 1513 символов
+[2026-12-06 06:01:16] Обрабатываю: Russia: At least 5 killed in nuclear research center blast.  | https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-resea
+[2026-12-06 06:01:16] Полный текст получен (3000 символов)
+[2026-12-06 06:01:16] Попытка 1 для: Russia: At least 5 killed in nuclear res
+[2026-12-06 06:01:21] Успешно, получено 1646 символов
+[2026-12-06 06:01:21] Обрабатываю: France, U.K. call Russia's claim of annexation discussion a  | https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcrip
+[2026-12-06 06:01:21] Полный текст получен (3000 символов)
+[2026-12-06 06:01:21] Попытка 1 для: France, U.K. call Russia's claim of anne
+[2026-12-06 06:01:41] Успешно, получено 1861 символов
+[2026-12-06 06:01:41] Обрабатываю: Fire breaks out in Chinese traffic tunnel, killing 22 | https://apnews.com/article/china-tunnel-fire-fujian-087df308d73958eceb
+[2026-12-06 06:01:41] Попытка 1 для: Fire breaks out in Chinese traffic tunne
+[2026-12-06 06:01:58] Успешно, получено 1127 символов
+[2026-12-06 06:02:01] Пауза 60 секунд...
+[2026-12-06 06:03:02] Пауза 60 секунд...
+[2026-12-06 06:04:03] Пауза 60 секунд...
+[2026-12-06 06:05:03] Обрабатываю: Ukraine completes accession to OECD Anti-Bribery Convention | https://www.ukrinform.net/rubric-polytics/4191929-ukraine-completes-ac
+[2026-12-06 06:05:04] Полный текст получен (1020 символов)
+[2026-12-06 06:05:04] Попытка 1 для: Ukraine completes accession to OECD Anti
+[2026-12-06 06:05:06] Успешно, получено 1455 символов
+[2026-12-06 06:05:06] Обрабатываю: Russian strike on Zaporizhzhia injures 23, including four ch | https://www.ukrinform.net/rubric-ato/4192145-russian-strike-on-zaporiz
+[2026-12-06 06:05:08] Полный текст получен (710 символов)
+[2026-12-06 06:05:08] Попытка 1 для: Russian strike on Zaporizhzhia injures 2
+[2026-12-06 06:05:10] Успешно, получено 1382 символов
+[2026-12-06 06:05:10] Обрабатываю: Two people injured in Russian attack on Izium community | https://www.ukrinform.net/rubric-ato/4192106-two-people-injured-in-rus
+[2026-12-06 06:05:12] Полный текст получен (728 символов)
+[2026-12-06 06:05:12] Попытка 1 для: Two people injured in Russian attack on 
+[2026-12-06 06:05:14] Успешно, получено 1273 символов
+[2026-12-06 06:05:17] Пауза 60 секунд...
+[2026-12-06 06:06:18] Пауза 60 секунд...
+[2026-12-06 06:07:19] sent_urls.txt обрезан: 307 -> 300
+[2026-12-06 06:07:19] === Блок morning завершён ===
