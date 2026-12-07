@@ -1,43 +1,3 @@
-[2026-12-01 16:01:21] Харьков: найдена новость: Russia and Ukraine trade massive drone barrages, k
-[2026-12-01 16:01:21] Обрабатываю: Deaths in Congo’s Ebola outbreak reach 6,000 as health worke | https://apnews.com/article/ebola-congo-beni-attack-deaths-disease-outb
-[2026-12-01 16:01:21] Попытка 1 для: Deaths in Congo’s Ebola outbreak reach 6
-[2026-12-01 16:01:23] Успешно, получено 914 символов
-[2026-12-01 16:01:23] Обрабатываю: 6.8-magnitude earthquake strikes southern Mexico | https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl
-[2026-12-01 16:01:23] Полный текст получен (1393 символов)
-[2026-12-01 16:01:23] Попытка 1 для: 6.8-magnitude earthquake strikes souther
-[2026-12-01 16:01:26] Успешно, получено 1287 символов
-[2026-12-01 16:01:26] Обрабатываю: Under pressure from U.S., Israel approves Gaza peace force d | https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-inter
-[2026-12-01 16:01:26] Попытка 1 для: Under pressure from U.S., Israel approve
-[2026-12-01 16:01:30] Успешно, получено 684 символов
-[2026-12-01 16:01:30] Обрабатываю: Supreme Court to weigh in on AR-15s: Constitutionally protec | https://www.nbcnews.com/politics/supreme-court/supreme-court-weigh-ar-
-[2026-12-01 16:01:30] Текст не совпадает с заголовком, беру описание: https://www.nbcnews.com/politics/supreme-court/supreme-court
-[2026-12-01 16:01:30] Попытка 1 для: Supreme Court to weigh in on AR-15s: Con
-[2026-12-01 16:01:42] Успешно, получено 1025 символов
-[2026-12-01 16:01:46] Пауза 60 секунд...
-[2026-12-01 16:02:48] Пауза 60 секунд...
-[2026-12-01 16:03:51] Пауза 60 секунд...
-[2026-12-01 16:04:52] Обрабатываю: Zelensky submits bill to establish Ukraine’s long-range stri | https://www.ukrinform.net/rubric-polytics/4190343-zelensky-submits-bil
-[2026-12-01 16:04:53] Полный текст получен (2099 символов)
-[2026-12-01 16:04:53] Попытка 1 для: Zelensky submits bill to establish Ukrai
-[2026-12-01 16:04:55] Успешно, получено 1352 символов
-[2026-12-01 16:04:55] Обрабатываю: Ukraine strikes three Russian drone command posts, drone dep | https://www.ukrinform.net/rubric-ato/4190533-ukraine-strikes-three-rus
-[2026-12-01 16:04:56] Полный текст получен (1027 символов)
-[2026-12-01 16:04:56] Попытка 1 для: Ukraine strikes three Russian drone comm
-[2026-12-01 16:05:00] Успешно, получено 1670 символов
-[2026-12-01 16:05:00] Обрабатываю: Russia and Ukraine trade massive drone barrages, killing 4 a | https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barra
-[2026-12-01 16:05:01] Полный текст получен (3000 символов)
-[2026-12-01 16:05:01] Попытка 1 для: Russia and Ukraine trade massive drone b
-[2026-12-01 16:05:05] Успешно, получено 1542 символов
-[2026-12-01 16:05:08] Пауза 60 секунд...
-[2026-12-01 16:06:09] Пауза 60 секунд...
-[2026-12-01 16:07:09] sent_urls.txt обрезан: 307 -> 300
-[2026-12-01 16:07:09] === Блок evening завершён ===
-[2026-12-01 18:01:03] Загружено 300 уже отправленных новостей
-[2026-12-01 18:01:03] === Запуск блока: ai_evening (тест: False) ===
-[2026-12-01 18:01:03] Story memory: 104 headlines from the last 96 h
-[2026-12-01 18:01:03] RSS The Guardian: код 403
-[2026-12-01 18:01:03] RSS Wired: 10 записей
-[2026-12-01 18:01:03] RSS TechCrunch: код 403
 [2026-12-01 18:01:04] RSS Ars Technica: 20 записей
 [2026-12-01 18:01:04] RSS MIT Technology Review: 10 записей
 [2026-12-01 18:01:04] RSS BBC News: 21 записей
@@ -2998,3 +2958,43 @@
 [2026-12-07 08:01:16] Пауза 60 секунд...
 [2026-12-07 08:02:17] sent_urls.txt обрезан: 302 -> 300
 [2026-12-07 08:02:17] === Блок ai_morning завершён ===
+[2026-12-07 11:01:06] Загружено 300 уже отправленных новостей
+[2026-12-07 11:01:06] === Запуск блока: midday (тест: False) ===
+[2026-12-07 11:01:06] Story memory: 102 headlines from the last 96 h
+[2026-12-07 11:01:06] Заблокированный источник (sports.yahoo.com): No. 6 Miami's fourth-quarter fake field 
+[2026-12-07 11:01:06] Пропускаю уже отправленную: Iran's Revolutionary Guards say they hit 5 tankers
+[2026-12-07 11:01:06] Неизвестный источник (usatoday.com): CDC issues measles alert as US outbreak 
+[2026-12-07 11:01:06] Неизвестный источник (variety.com): Amanda Seyfried Says She Turned Down Hos
+[2026-12-07 11:01:06] Неизвестный источник (pushsquare.com): Fortnite Live Event Breaks Concurrent Pl
+[2026-12-07 11:01:06] Same story already published: Man shot by ICE officer in San Antonio in critical ~ ICE officer shoots a man near a San Antonio strip 
+[2026-12-07 11:01:06] Неизвестный источник (ew.com): Glenn Close reveals iconic movie scene w
+[2026-12-07 11:01:06] Неизвестный источник (thescore.com): Kopylov beats Adesanya in UFC Saudi Arab
+[2026-12-07 11:01:06] Неизвестный источник (futura-sciences.com): Engineers at Texas A&M built light-drive
+[2026-12-07 11:01:06] Неизвестный источник (spaceflightnow.com): SpaceX launches intelligence-gathering s
+[2026-12-07 11:01:06] Неизвестный источник (servethehome.com): Intel Launches Arc Pro B65 Super: 32GB A
+[2026-12-07 11:01:06] Неизвестный источник (warhammer-community.com): Saturday Pre-orders – Head behind enemy 
+[2026-12-07 11:01:06] Старая новость (2026-12-05T09:01:23Z): A Chernobyl Fungus Appears to Have Evolv
+[2026-12-07 11:01:06] Старая новость (2026-12-05T05:23:12Z): Geminids could bring 150 meteors an hour
+[2026-12-07 11:01:06] Старая новость (2026-12-04T20:48:51Z): Flu is surging across the US, fueled by 
+[2026-12-07 11:01:06] Мировые новости: найдено 11 после фильтрации
+[2026-12-07 11:01:09] Редакторский отбор: выбраны позиции [5, 8, 1, 2]
+[2026-12-07 11:01:09] Обрабатываю: Pakistan: Militant attack on mine leaves 8 killed including  | https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-m
+[2026-12-07 11:01:09] Полный текст получен (3000 символов)
+[2026-12-07 11:01:09] Попытка 1 для: Pakistan: Militant attack on mine leaves
+[2026-12-07 11:01:14] Успешно, получено 1930 символов
+[2026-12-07 11:01:14] Обрабатываю: Fire breaks out in Chinese traffic tunnel, killing 26 | https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel
+[2026-12-07 11:01:14] Текст не совпадает с заголовком, беру описание: https://www.nbcnews.com/world/china/fire-breaks-chinese-traf
+[2026-12-07 11:01:14] Попытка 1 для: Fire breaks out in Chinese traffic tunne
+[2026-12-07 11:01:16] Успешно, получено 792 символов
+[2026-12-07 11:01:16] Обрабатываю: Fort Hood shooting survivors describe finding closure, justi | https://www.washingtonpost.com/nation/2026/12/05/fort-hood-shooting-su
+[2026-12-07 11:01:28] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/nation/2026/12/05/fort-hood-s
+[2026-12-07 11:01:28] Попытка 1 для: Fort Hood shooting survivors describe fi
+[2026-12-07 11:01:30] Успешно, получено 730 символов
+[2026-12-07 11:01:30] Обрабатываю: Wall Street prepares to pull an all-nighter on stock trading | https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25
+[2026-12-07 11:01:30] Попытка 1 для: Wall Street prepares to pull an all-nigh
+[2026-12-07 11:01:32] Успешно, получено 737 символов
+[2026-12-07 11:01:37] Пауза 60 секунд...
+[2026-12-07 11:02:40] Пауза 60 секунд...
+[2026-12-07 11:03:41] Пауза 60 секунд...
+[2026-12-07 11:04:41] sent_urls.txt обрезан: 304 -> 300
+[2026-12-07 11:04:41] === Блок midday завершён ===
