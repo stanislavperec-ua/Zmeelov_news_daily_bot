@@ -1,51 +1,3 @@
-[2026-12-02 16:01:09] Same story twice in candidates: Drone attack hits two high-rise buildings in Kyiv 
-[2026-12-02 16:01:09] Same story twice in candidates: Russian strike on Samar in Dnipropetrovsk region h
-[2026-12-02 16:01:09] Same story twice in candidates: Debris hits nine-story apartment building in Kyiv’
-[2026-12-02 16:01:09] Same story twice in candidates: Russian drone strike hits Nizhyn oil and fat plant
-[2026-12-02 16:01:09] Same story twice in candidates: Russian FAB-500 bomb destroys Kramatorsk clinic, d
-[2026-12-02 16:01:09] Same story twice in candidates: Zelensky: Russia deliberately struck Kharkiv bus s
-[2026-12-02 16:01:09] Same story twice in candidates: Russia attacks eight regions overnight, hitting ra
-[2026-12-02 16:01:09] Same story twice in candidates: Russia’s December 1 attack on Ukraine cost as much
-[2026-12-02 16:01:09] Same story twice in candidates: Drones attack Tambov Powder Plant in Russia
-[2026-12-02 16:01:09] Same story twice in candidates: Russian strikes damage boiler houses, homes and sc
-[2026-12-02 16:01:09] Same story twice in candidates: Russian forces strike bus station in Kharkiv, leav
-[2026-12-02 16:01:09] Same story twice in candidates: Russian forces strike enterprise in Chernihiv regi
-[2026-12-02 16:01:09] Same story twice in candidates: Air defenses down 57 of 77 drones launched by Russ
-[2026-12-02 16:01:09] Украинские новости: найдено 78 после фильтрации
-[2026-12-02 16:01:13] Редакторский отбор: выбраны позиции [16, 7]
-[2026-12-02 16:01:13] NewsAPI (Харьков, все издания): пришло 13 статей
-[2026-12-02 16:01:14] RSS Ukrinform: 30 записей
-[2026-12-02 16:01:15] RSS Ukrinform: 30 записей
-[2026-12-02 16:01:15] RSS Euromaidan Press: 29 записей
-[2026-12-02 16:01:15] Заблокированный источник (nypost.com): Russian drone and missile attack on Kyiv
-[2026-12-02 16:01:15] Спорт, пропускаю: 'I have team-mates whose families are on
-[2026-12-02 16:01:15] Заблокированный источник (biztoc.com): Ukraine: At least 15 people injured in K
-[2026-12-02 16:01:15] Заблокированный источник (naturalnews.com): Russia’s self-aiming gun vs. Ukraine’s b
-[2026-12-02 16:01:15] Заблокированный источник (thegatewaypundit.com): Ukraine Field Report: Russian Strike Kil
-[2026-12-02 16:01:15] Старая новость (2026-11-30T14:43:37Z): Ukraine listed a Chinese Telefly jet eng
-[2026-12-02 16:01:15] Same story twice in candidates: Zelensky: Russia deliberately struck Kharkiv bus s
-[2026-12-02 16:01:15] Same story twice in candidates: Russian forces strike bus station in Kharkiv, leav
-[2026-12-02 16:01:15] Харьков: найдена новость: Zelensky: Russia deliberately struck Kharkiv bus s
-[2026-12-02 16:01:15] Обрабатываю: U.N. says it believes Israel may have committed crimes again | https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon
-[2026-12-02 16:01:17] Полный текст получен (3000 символов)
-[2026-12-02 16:01:17] Попытка 1 для: U.N. says it believes Israel may have co
-[2026-12-02 16:01:19] Успешно, получено 1786 символов
-[2026-12-02 16:01:19] Обрабатываю: Israel’s Eisenkot reaches coalition deal with Naftali Bennet | https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coal
-[2026-12-02 16:01:19] Полный текст получен (3000 символов)
-[2026-12-02 16:01:19] Попытка 1 для: Israel’s Eisenkot reaches coalition deal
-[2026-12-02 16:01:31] Успешно, получено 1859 символов
-[2026-12-02 16:01:31] Обрабатываю: HIV infections rise in several countries as prevention fundi | https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-severa
-[2026-12-02 16:01:31] Полный текст получен (3000 символов)
-[2026-12-02 16:01:31] Попытка 1 для: HIV infections rise in several countries
-[2026-12-02 16:01:53] Успешно, получено 1817 символов
-[2026-12-02 16:01:53] Обрабатываю: Israeli extremists set fire to West Bank churches as US envo | https://www.bbc.com/news/articles/cmn907005893o
-[2026-12-02 16:01:54] Полный текст получен (3000 символов)
-[2026-12-02 16:01:54] Попытка 1 для: Israeli extremists set fire to West Bank
-[2026-12-02 16:02:17] Успешно, получено 1543 символов
-[2026-12-02 16:02:20] Пауза 60 секунд...
-[2026-12-02 16:03:21] Пауза 60 секунд...
-[2026-12-02 16:04:21] Пауза 60 секунд...
-[2026-12-02 16:05:22] Обрабатываю: Russia attacks eight regions overnight, hitting railways, po | https://www.ukrinform.net/rubric-ato/4190852-russia-attacks-eight-regi
 [2026-12-02 16:05:23] Полный текст получен (1321 символов)
 [2026-12-02 16:05:23] Попытка 1 для: Russia attacks eight regions overnight, 
 [2026-12-02 16:05:27] Успешно, получено 1415 символов
@@ -2998,3 +2950,51 @@
 [2026-12-08 08:03:34] Пауза 60 секунд...
 [2026-12-08 08:04:34] sent_urls.txt обрезан: 304 -> 300
 [2026-12-08 08:04:34] === Блок ai_morning завершён ===
+[2026-12-08 11:01:11] Загружено 300 уже отправленных новостей
+[2026-12-08 11:01:11] === Запуск блока: midday (тест: False) ===
+[2026-12-08 11:01:11] Story memory: 98 headlines from the last 96 h
+[2026-12-08 11:01:11] Нет фото: US F-16 jet downed near Iran was due to 
+[2026-12-08 11:01:11] Неизвестный источник (deadline.com): Roscoe’s House Of Chicken And Waffles Sh
+[2026-12-08 11:01:11] Неизвестный источник (espn.com): Steelers now in first in AFC North after
+[2026-12-08 11:01:11] Неизвестный источник (sciencealert.com): NASA Is About to Reveal The First-Ever I
+[2026-12-08 11:01:11] Неизвестный источник (wsbtv.com): Georgia school districts change schedule
+[2026-12-08 11:01:12] Неизвестный источник (deadline.com): British Film Independent Awards Red Carp
+[2026-12-08 11:01:12] Неизвестный источник (pagesix.com): ‘Mormon Wives’ star Jen Affleck gives bi
+[2026-12-08 11:01:12] Неизвестный источник (macrumors.com): Craig Federighi Has 'Pushed Back' on 'Fu
+[2026-12-08 11:01:12] Неизвестный источник (foxnews.com): Trump offers immediate federal intervent
+[2026-12-08 11:01:12] Неизвестный источник (foxnews.com): CDC issues urgent warning over 4 superbu
+[2026-12-08 11:01:12] Спорт, пропускаю: Shedeur Sanders helps keep the Cleveland
+[2026-12-08 11:01:12] Неизвестный источник (si.com): 2026 College Football Playoff Expert Pre
+[2026-12-08 11:01:12] Неизвестный источник (hollywoodreporter.com): ‘Chicago Med’ Stars Pay Tribute to Marly
+[2026-12-08 11:01:12] Неизвестный источник (warhammer-community.com): Sunday Preview – Get ready for Christmas
+[2026-12-08 11:01:12] Неизвестный источник (variety.com): L.A. Film Critics Awards 2026 Winners: ‘
+[2026-12-08 11:01:12] Пропускаю уже отправленную: Chuck Schumer's decision to retire prompts praise:
+[2026-12-08 11:01:12] Неизвестный источник (wral.com): Seasonal visitor restriction at Triangle
+[2026-12-08 11:01:12] Старая новость (2026-12-06T11:00:00Z): Closest black hole to Earth uncovered in
+[2026-12-08 11:01:12] Старая новость (2026-12-06T01:58:00Z): CDC issues measles alert as US outbreak 
+[2026-12-08 11:01:12] Старая новость (2026-12-06T01:16:00Z): Indiana DOH announces first measles deat
+[2026-12-08 11:01:12] Старая новость (2026-12-05T18:44:12Z): SpaceX launches intelligence-gathering s
+[2026-12-08 11:01:12] Старая новость (2026-12-04T12:34:15Z): ‘This is just crazy’: A plan to light up
+[2026-12-08 11:01:12] Мировые новости: найдено 7 после фильтрации
+[2026-12-08 11:01:13] Редакторский отбор: выбраны позиции [1, 2, 3, 5]
+[2026-12-08 11:01:13] Обрабатываю: Search for missing Malaysia Airlines Flight MH370 resumes | https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-a
+[2026-12-08 11:01:13] Полный текст получен (2575 символов)
+[2026-12-08 11:01:13] Попытка 1 для: Search for missing Malaysia Airlines Fli
+[2026-12-08 11:01:17] Успешно, получено 1591 символов
+[2026-12-08 11:01:17] Обрабатываю: Trump administration using $300M TikTok settlement to fund a | https://thehill.com/homenews/administration/6262717-trump-tiktok-settl
+[2026-12-08 11:01:17] Попытка 1 для: Trump administration using $300M TikTok 
+[2026-12-08 11:01:20] Успешно, получено 1227 символов
+[2026-12-08 11:01:20] Обрабатываю: Asia Stocks May Track US Peers Lower on AI Worries: Markets  | https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-tra
+[2026-12-08 11:01:20] Попытка 1 для: Asia Stocks May Track US Peers Lower on 
+[2026-12-08 11:01:22] Успешно, получено 786 символов
+[2026-12-08 11:01:22] Обрабатываю: Why the GOP presidential primary is a "jump ball" | https://www.axios.com/2026/12/06/gop-2028-presidential-election-jump-b
+[2026-12-08 11:01:22] Попытка 1 для: Why the GOP presidential primary is a "j
+[2026-12-08 11:01:24] Успешно, получено 831 символов
+[2026-12-08 11:01:27] Ошибка отправки текста: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-08 11:01:29] Пауза 60 секунд...
+[2026-12-08 11:02:30] Ошибка отправки сообщения с превью: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-08 11:02:30] Пауза 60 секунд...
+[2026-12-08 11:03:33] Ошибка отправки сообщения с превью: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-08 11:03:33] Пауза 60 секунд...
+[2026-12-08 11:04:35] sent_urls.txt обрезан: 304 -> 300
+[2026-12-08 11:04:35] === Блок midday завершён ===
