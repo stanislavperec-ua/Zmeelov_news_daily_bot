@@ -1,42 +1,3 @@
-[2026-12-03 16:01:12] Same story twice in candidates: Russian strikes on Kyiv region kill one, injure te
-[2026-12-03 16:01:12] Same story twice in candidates: Ukrainian drones hit oil refinery in Russia's Nizh
-[2026-12-03 16:01:12] Same story twice in candidates: Russian forces damage unfinished 25-story building
-[2026-12-03 16:01:12] Same story twice in candidates: Death toll from Russian attack on Kyiv rises to fi
-[2026-12-03 16:01:12] Same story twice in candidates: Russian drone strikes apartment block in Chabany, 
-[2026-12-03 16:01:12] Same story twice in candidates: Another shopping mall damaged in Russian attack on
-[2026-12-03 16:01:12] Same story twice in candidates: Russian forces strike Sumy with drone in morning a
-[2026-12-03 16:01:12] Same story twice in candidates: Novoshakhtinsk oil refinery's tank farm almost com
-[2026-12-03 16:01:12] Same story twice in candidates: Russian attack damages Kyiv shopping centre, killi
-[2026-12-03 16:01:12] Same story twice in candidates: Air defences down 76 of 88 Russian drones launched
-[2026-12-03 16:01:12] Same story twice in candidates: 113 clashes reported between Ukrainian and Russian
-[2026-12-03 16:01:12] Same story twice in candidates: Russian night-time attack injures nine in Kharkiv’
-[2026-12-03 16:01:12] Same story twice in candidates: Russian army loses 2,367 troops in past 24 hours, 
-[2026-12-03 16:01:12] Same story twice in candidates: Military releases footage of drone strike on Russi
-[2026-12-03 16:01:12] Same story twice in candidates: Russia allocates $1.85B to information warfare thi
-[2026-12-03 16:01:12] Same story twice in candidates: Ukraine’s Sapsan ballistic missile nears the end o
-[2026-12-03 16:01:13] Same story twice in candidates: Ukraine: Drone strike sparks fire near German Emba
-[2026-12-03 16:01:13] Same story twice in candidates: Six killed in Russian strike on Ukrainian bus stat
-[2026-12-03 16:01:13] Украинские новости: найдено 73 после фильтрации
-[2026-12-03 16:01:15] Редакторский отбор: выбраны позиции [5, 13]
-[2026-12-03 16:01:15] NewsAPI (Харьков, все издания): пришло 23 статей
-[2026-12-03 16:01:16] RSS Ukrinform: 30 записей
-[2026-12-03 16:01:16] RSS Ukrinform: 30 записей
-[2026-12-03 16:01:17] RSS Euromaidan Press: 29 записей
-[2026-12-03 16:01:17] Заблокированный источник (nypost.com): Russian strike on Kharkiv, Ukraine, bus 
-[2026-12-03 16:01:17] Заблокированный источник (dailymail.com): Ukraine war is showing 'very dangerous' 
-[2026-12-03 16:01:17] Заблокированный источник (dailymail.com): Zelensky lashes out at Trump 'friendship
-[2026-12-03 16:01:17] Заблокированный источник (yahoo.com): Marco Rubio warns Ukraine war could spre
-[2026-12-03 16:01:17] Заблокированный источник (biztoc.com): Russian attack on Kharkiv leaves six kil
-[2026-12-03 16:01:17] Заблокированный источник (breitbart.com): ‘War of the Machines’: Ukraine’s Technol
-[2026-12-03 16:01:17] Заблокированный источник (breitbart.com): UK Ambassador Residence in Kyiv Damaged 
-[2026-12-03 16:01:17] Пропускаю уже отправленную: Russian drone strike on Kharkiv injures four, sets
-[2026-12-03 16:01:17] Same story twice in candidates: Ukraine: Downed drone sparks fires near German Emb
-[2026-12-03 16:01:17] Same story twice in candidates: Ukraine: Several killed at Kharkiv bus station aft
-[2026-12-03 16:01:17] Same story twice in candidates: Russian strike on Kharkiv bus station kills 6, wou
-[2026-12-03 16:01:17] Same story twice in candidates: Russia strikes bus station in Ukraine: At least 6 
-[2026-12-03 16:01:17] Same story twice in candidates: Russian strike on Kharkiv bus station kills 6, inj
-[2026-12-03 16:01:17] Same story twice in candidates: A Russian strike on Kharkiv bus station kills 6 an
-[2026-12-03 16:01:17] Same story twice in candidates: Russian night-time attack injures nine in Kharkiv’
 [2026-12-03 16:01:17] Харьков: найдена новость: Russian attack in Ukraine's Kharkiv kills six, may
 [2026-12-03 16:01:17] Обрабатываю: India’s lower house passes bill to expand Parliament and res | https://apnews.com/article/india-parliament-reform-modi-expand-lok-sab
 [2026-12-03 16:01:17] Попытка 1 для: India’s lower house passes bill to expan
@@ -2998,3 +2959,42 @@
 [2026-12-09 08:04:03] Пауза 60 секунд...
 [2026-12-09 08:05:04] sent_urls.txt обрезан: 304 -> 300
 [2026-12-09 08:05:04] === Блок ai_morning завершён ===
+[2026-12-09 11:01:10] Загружено 300 уже отправленных новостей
+[2026-12-09 11:01:10] === Запуск блока: midday (тест: False) ===
+[2026-12-09 11:01:10] Story memory: 98 headlines from the last 96 h
+[2026-12-09 11:01:10] Неизвестный источник (espn.com): Sam Darnold, Seahawks' offense have impr
+[2026-12-09 11:01:10] Неизвестный источник (espn.com): Mariah Carey, John Legend, Lainey Wilson
+[2026-12-09 11:01:10] Неизвестный источник (mashable.com): Wordle today: The answer and hints for D
+[2026-12-09 11:01:10] Неизвестный источник (cbssports.com): Michigan coaching candidates: 7 names Wo
+[2026-12-09 11:01:10] Неизвестный источник (nbcsportsbayarea.com): Jenna and Brock Purdy share adorable pho
+[2026-12-09 11:01:10] Неизвестный источник (phys.org): Gobi Desert fossils reveal multiple velo
+[2026-12-09 11:01:10] Неизвестный источник (deadline.com): ‘Beach Boys’ Mike Love Cause Of Death Re
+[2026-12-09 11:01:10] Неизвестный источник (avclub.com): New pilot-blinding scary space mirror na
+[2026-12-09 11:01:10] Неизвестный источник (pbs.org): Golden Globes snubs and surprises from T
+[2026-12-09 11:01:10] Неизвестный источник (meduza.io): Forbes Ukraine profiles Warren Buffett’s
+[2026-12-09 11:01:10] Неизвестный источник (phys.org): Gravity maps of the moon hint at four hi
+[2026-12-09 11:01:10] Неизвестный источник (9to5google.com): Google rolling out big Fitbit Edge Decem
+[2026-12-09 11:01:10] Неизвестный источник (9to5google.com): Google Photos Recap 2026 rolling out on 
+[2026-12-09 11:01:10] Старая новость (2026-12-07T09:34:58Z): Six governors: ‘The federal government h
+[2026-12-09 11:01:10] Старая новость (2026-12-06T15:35:26Z): Seasonal visitor restriction at Triangle
+[2026-12-09 11:01:10] Мировые новости: найдено 12 после фильтрации
+[2026-12-09 11:01:12] Редакторский отбор: выбраны позиции [2, 6, 11, 3]
+[2026-12-09 11:01:12] Обрабатываю: A far-right party could govern a German state for the first  | https://apnews.com/article/germany-far-right-alternative-for-germany-a
+[2026-12-09 11:01:12] Попытка 1 для: A far-right party could govern a German 
+[2026-12-09 11:01:13] Успешно, получено 937 символов
+[2026-12-09 11:01:13] Обрабатываю: U.S. State Department payment system hacked, shut down: NBC | https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.ht
+[2026-12-09 11:01:13] Полный текст получен (2946 символов)
+[2026-12-09 11:01:13] Попытка 1 для: U.S. State Department payment system hac
+[2026-12-09 11:01:17] Успешно, получено 2141 символов
+[2026-12-09 11:01:17] Обрабатываю: Congress is running out of time for a deal to avoid a govern | https://www.washingtonpost.com/business/2026/12/07/government-shutdown
+[2026-12-09 11:01:29] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/business/2026/12/07/governmen
+[2026-12-09 11:01:29] Попытка 1 для: Congress is running out of time for a de
+[2026-12-09 11:01:32] Успешно, получено 892 символов
+[2026-12-09 11:01:32] Обрабатываю: New COVID variant? Mystery cold? Here's why you're sick righ | https://www.axios.com/2026/12/07/covid-perijove-variant-flu-wave-sick
+[2026-12-09 11:01:32] Попытка 1 для: New COVID variant? Mystery cold? Here's 
+[2026-12-09 11:01:34] Успешно, получено 822 символов
+[2026-12-09 11:01:37] Пауза 60 секунд...
+[2026-12-09 11:02:38] Пауза 60 секунд...
+[2026-12-09 11:03:39] Пауза 60 секунд...
+[2026-12-09 11:04:39] sent_urls.txt обрезан: 304 -> 300
+[2026-12-09 11:04:39] === Блок midday завершён ===
