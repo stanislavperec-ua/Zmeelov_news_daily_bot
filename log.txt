@@ -1,94 +1,3 @@
-[2026-12-04 18:01:00] Неизвестный источник (winnipegfreepress.com): Energy developers, lawmakers find common
-[2026-12-04 18:01:00] Неизвестный источник (newyorker.com): Keeping the Best and the Brightest Out o
-[2026-12-04 18:01:00] Неизвестный источник (thehindubusinessline.com): Veolia bets on India's AI, chip boom; ta
-[2026-12-04 18:01:00] Не про ИИ, пропускаю: Can a SpaceX-Tesla merger help Elon Musk achieve t
-[2026-12-04 18:01:00] Неизвестный источник (rawstory.com): A scrawled asterisk turns this Supreme C
-[2026-12-04 18:01:00] Неизвестный источник (cryptoslate.com): Bitcoin crashes to two-year low as quant
-[2026-12-04 18:01:00] Неизвестный источник (openchannels.fm): Open Channels FM: The Ongoing Challenge 
-[2026-12-04 18:01:00] Неизвестный источник (brobible.com): Delta Pilot Says Something You Never Wan
-[2026-12-04 18:01:00] Нет фото: obdeect-sources 0.11.2
-[2026-12-04 18:01:00] Нет фото: obdeect-propagation 0.11.2
-[2026-12-04 18:01:00] Неизвестный источник (newsbtc.com): Bitcoin Breaks Below $57,000: Quantum Fe
-[2026-12-04 18:01:00] Неизвестный источник (foxnews.com): Cyber Monday shipping rush kicks off hol
-[2026-12-04 18:01:00] Неизвестный источник (adweek.com): Soon, No Two People Will See the Same We
-[2026-12-04 18:01:00] Неизвестный источник (en.antaranews.com): T�V S�D opens its International Technolo
-[2026-12-04 18:01:00] Не про ИИ, пропускаю: iPhone Duo Fold-a-Phone Recap and Q&A: How Has the
-[2026-12-04 18:01:00] Неизвестный источник (channelnewsasia.com): How a Singapore-backed industrial park s
-[2026-12-04 18:01:00] Неизвестный источник (thejournal.ie): Revealed: The real climate and water foo
-[2026-12-04 18:01:00] Заблокированный источник (naturalnews.com): Report: Nearly Half of Britons Use AI Ch
-[2026-12-04 18:01:00] AI news: 9 candidates from quality and trusted outlets
-[2026-12-04 18:01:00] AI news: 9 candidates after filtering
-[2026-12-04 18:01:03] Редакторский отбор: выбраны позиции [5, 7, 1, 6]
-[2026-12-04 18:01:03] Обрабатываю: Nvidia’s chips helped train a Chinese satellite’s AI. Then I | https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.htm
-[2026-12-04 18:01:04] Полный текст получен (3000 символов)
-[2026-12-04 18:01:04] Попытка 1 для: Nvidia’s chips helped train a Chinese sa
-[2026-12-04 18:01:06] Успешно, получено 1792 символов
-[2026-12-04 18:01:06] Обрабатываю: Tech giants agree to 10 rules for AI development after meeti | https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&amp;at
-[2026-12-04 18:01:06] Полный текст получен (3000 символов)
-[2026-12-04 18:01:06] Попытка 1 для: Tech giants agree to 10 rules for AI dev
-[2026-12-04 18:01:08] Успешно, получено 1874 символов
-[2026-12-04 18:01:08] Обрабатываю: AI Kids Toys Are Close to Extinction This Christmas | https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-
-[2026-12-04 18:01:08] Текст не совпадает с заголовком, беру описание: https://www.wired.com/story/ai-kids-toys-are-close-to-extinc
-[2026-12-04 18:01:08] Попытка 1 для: AI Kids Toys Are Close to Extinction Thi
-[2026-12-04 18:01:14] Успешно, получено 794 символов
-[2026-12-04 18:01:14] Обрабатываю: AI-Generated Math Is Littered With Problems. Humans Are Tryi | https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/
-[2026-12-04 18:01:14] Полный текст получен (3000 символов)
-[2026-12-04 18:01:14] Попытка 1 для: AI-Generated Math Is Littered With Probl
-[2026-12-04 18:01:25] Успешно, получено 1906 символов
-[2026-12-04 18:01:28] Пауза 60 секунд...
-[2026-12-04 18:02:29] Пауза 60 секунд...
-[2026-12-04 18:03:30] Пауза 60 секунд...
-[2026-12-04 18:04:31] sent_urls.txt обрезан: 304 -> 300
-[2026-12-04 18:04:31] === Блок ai_evening завершён ===
-[2026-12-05 06:01:05] Загружено 300 уже отправленных новостей
-[2026-12-05 06:01:05] === Запуск блока: morning (тест: False) ===
-[2026-12-05 06:01:05] Story memory: 104 headlines from the last 96 h
-[2026-12-05 06:01:05] Неизвестный источник (seattletimes.com): King County judge blocks WA Initiative 6
-[2026-12-05 06:01:05] Заблокированный источник (nypost.com): Taylor Swift in attendance as husband Tr
-[2026-12-05 06:01:05] Неизвестный источник (foxnews.com): DOJ accuses Obama-appointed judge in Oma
-[2026-12-05 06:01:05] Неизвестный источник (nfl.com): Chiefs-Rams on 'Thursday Night Football'
-[2026-12-05 06:01:05] Неизвестный источник (pagesix.com): Meghan Markle reveals sweet family photo
-[2026-12-05 06:01:05] Заблокированный источник (sports.yahoo.com): Troy Aikman to leave ESPN following Supe
-[2026-12-05 06:01:05] Неизвестный источник (ibtimes.com): Trump's 'Ironclad' Blockade Has Cost Ira
-[2026-12-05 06:01:05] Неизвестный источник (accuweather.com): Wisconsin newborn dies of measles after 
-[2026-12-05 06:01:05] Неизвестный источник (hollywoodreporter.com): TCM to Honor Michael Caine With Eight-Fi
-[2026-12-05 06:01:05] Неизвестный источник (variety.com): ‘Iron Man’ Video Game Trailer: Marvel, E
-[2026-12-05 06:01:05] Неизвестный источник (espn.com): What the MLB lockout means for the free 
-[2026-12-05 06:01:05] Старая новость (2026-12-03T02:16:45Z): Most detailed Milky Way map yet reveals 
-[2026-12-05 06:01:05] Старая новость (2026-12-02T19:38:23Z): El Nino 2026: NASA satellite data record
-[2026-12-05 06:01:05] Мировые новости: найдено 18 после фильтрации
-[2026-12-05 06:01:08] Редакторский отбор: выбраны позиции [18, 1, 6, 11]
-[2026-12-05 06:01:09] RSS Ukrinform: 30 записей
-[2026-12-05 06:01:09] Пропускаю уже отправленную: Paris conference adopts statement on tougher sanct
-[2026-12-05 06:01:09] Пропускаю уже отправленную: Ukraine receives new EUR 1.8 bln tranche from EU
-[2026-12-05 06:01:11] RSS Ukrinform: 30 записей
-[2026-12-05 06:01:11] RSS Euromaidan Press: 29 записей
-[2026-12-05 06:01:11] NewsAPI (мировые про Украину): пришло 46 статей
-[2026-12-05 06:01:11] Заблокированный источник (naturalnews.com): New USAID files show tax dollars bought 
-[2026-12-05 06:01:11] Заблокированный источник (naturalnews.com): Le Pen vows to stop writing Ukraine chec
-[2026-12-05 06:01:11] Заблокированный источник (naturalnews.com): Purported Macron-Burnham Call Transcript
-[2026-12-05 06:01:11] Заблокированный источник (naturalnews.com): BBC agrees to an audit, because its cove
-[2026-12-05 06:01:11] Заблокированный источник (naturalnews.com): Half-empty tanks and social chaos: Germa
-[2026-12-05 06:01:11] Заблокированный источник (naturalnews.com): Poland’s PM Donald Tusk Says Israeli Fir
-[2026-12-05 06:01:11] Нет фото: Drupal AI Initiative: Context Control Ce
-[2026-12-05 06:01:11] Нет фото: Russia summons British, French ambassado
-[2026-12-05 06:01:11] Спорт, пропускаю: Every player from California to play for
-[2026-12-05 06:01:11] Заблокированный источник (dailymail.com): Moment cargo ship crew are pulled to saf
-[2026-12-05 06:01:11] Заблокированный источник (rt-english.com): Lavrov questions talks with UK, France a
-[2026-12-05 06:01:11] Нет фото: Rubio tells Nato allies Russia not serio
-[2026-12-05 06:01:11] Заблокированный источник (biztoc.com): Ukrainian ballerina says she will contin
-[2026-12-05 06:01:11] Заблокированный источник (dailymail.com): Satellite images show Russia 'expanding 
-[2026-12-05 06:01:11] Нет фото: Fake call between Macron and Burnham fee
-[2026-12-05 06:01:11] Заблокированный источник (biztoc.com): Rubio tells European diplomats Russia no
-[2026-12-05 06:01:11] Заблокированный источник (biztoc.com): Russia destroys 6 drones over Sevastopol
-[2026-12-05 06:01:11] Same story twice in candidates: Kyiv attacked with missiles, five injured
-[2026-12-05 06:01:11] Same story twice in candidates: FM Sybiha meets Ukrainian community in Milan
-[2026-12-05 06:01:11] Same story twice in candidates: Russian strike damages Suspilne central office in 
-[2026-12-05 06:01:11] Same story twice in candidates: Injuries from Russian attack in Kyiv’s Shevchenkiv
-[2026-12-05 06:01:11] Same story twice in candidates: Russian forces deliberately kill cyclist with dron
-[2026-12-05 06:01:11] Same story twice in candidates: Drone debris falls in open area in Kyiv’s Shevchen
-[2026-12-05 06:01:11] Same story twice in candidates: Russian offensive capabilities gradually declining
-[2026-12-05 06:01:11] Same story twice in candidates: Russian drone strikes roadway in Kremenchuk, killi
 [2026-12-05 06:01:11] Same story twice in candidates: Ukraine's military intelligence reports damage to 
 [2026-12-05 06:01:11] Same story twice in candidates: Russian drone strikes municipal workers' vehicle i
 [2026-12-05 06:01:11] Same story twice in candidates: Zelensky approves Sukharevskyi’s appointment as Ma
@@ -2998,3 +2907,94 @@
 [2026-12-10 16:07:19] Пауза 60 секунд...
 [2026-12-10 16:08:19] sent_urls.txt обрезан: 307 -> 300
 [2026-12-10 16:08:19] === Блок evening завершён ===
+[2026-12-10 18:01:12] Загружено 300 уже отправленных новостей
+[2026-12-10 18:01:12] === Запуск блока: ai_evening (тест: False) ===
+[2026-12-10 18:01:12] Story memory: 97 headlines from the last 96 h
+[2026-12-10 18:01:12] RSS The Guardian: код 403
+[2026-12-10 18:01:12] RSS Wired: 10 записей
+[2026-12-10 18:01:12] RSS TechCrunch: код 403
+[2026-12-10 18:01:12] RSS Ars Technica: 20 записей
+[2026-12-10 18:01:12] RSS MIT Technology Review: 10 записей
+[2026-12-10 18:01:13] RSS BBC News: 21 записей
+[2026-12-10 18:01:13] RSS IEEE Spectrum: 30 записей
+[2026-12-10 18:01:13] AI feeds: 5 candidates from quality outlets
+[2026-12-10 18:01:13] NewsAPI (AI): пришло 59 статей
+[2026-12-10 18:01:13] Неизвестный источник (siliconangle.com): World Mechanics debuts with $30M to open
+[2026-12-10 18:01:13] Неизвестный источник (oilprice.com): Washington’s G20 Guest List Reveals Its 
+[2026-12-10 18:01:13] Неизвестный источник (siliconangle.com): LiteLLM raises $24.7M to help companies 
+[2026-12-10 18:01:13] Неизвестный источник (foxnews.com): ASRA NOMANI: Behind the $1.8B tax-exempt
+[2026-12-10 18:01:13] Неизвестный источник (siliconangle.com): Enclave launches bot that connects cyber
+[2026-12-10 18:01:13] Неизвестный источник (ibtimes.com.au): Is Pinterest Down? Users Report App and 
+[2026-12-10 18:01:13] Неизвестный источник (business-standard.com): AI may create jobs but transition could 
+[2026-12-10 18:01:13] Неизвестный источник (siliconangle.com): Startup AgentPhone raises $4.5M to fix u
+[2026-12-10 18:01:13] Заблокированный источник (dailymail.com): Say goodbye to wrinkles! Scientists have
+[2026-12-10 18:01:13] Неизвестный источник (abcnews.com): EU rolls out economic defenses aimed at 
+[2026-12-10 18:01:13] Неизвестный источник (netcarshow.com): 2027 Mercedes-Benz GLE 450d [UK]
+[2026-12-10 18:01:13] Not a news item (listing, forum post), skipping: Show HN: Opsllama – a local SRE agent fo
+[2026-12-10 18:01:13] Неизвестный источник (sourcesofinsight.com): How to Become an Exceptional Learner
+[2026-12-10 18:01:13] Неизвестный источник (siliconangle.com): Iru launches Agent Loops to run agentic 
+[2026-12-10 18:01:13] Неизвестный источник (ibtimes.com.au): Top 50 Most Valuable Global Brands Headi
+[2026-12-10 18:01:13] Неизвестный источник (siliconangle.com): Google unleashes Gemini agent to transfo
+[2026-12-10 18:01:13] Неизвестный источник (timesofindia.indiatimes.com): 'Shao never worked for us': Megaspeed de
+[2026-12-10 18:01:13] Неизвестный источник (hollywoodreporter.com): Best Movies of 2026
+[2026-12-10 18:01:13] Неизвестный источник (siliconangle.com): Nitro brings no-code document workflow a
+[2026-12-10 18:01:13] Неизвестный источник (commercialobserver.com): Perimeter Compute Launches With Eye-Popp
+[2026-12-10 18:01:13] Заблокированный источник (journals.plos.org): Before you build: Seven misconceptions h
+[2026-12-10 18:01:13] Заблокированный источник (journals.plos.org): Intracellular niche specialisation drive
+[2026-12-10 18:01:13] Неизвестный источник (cryptoslate.com): Ethereum Foundation enters ‘war mode’ to
+[2026-12-10 18:01:13] Неизвестный источник (timesofindia.indiatimes.com): Madhya Pradesh startup signs proposed Rs
+[2026-12-10 18:01:13] Неизвестный источник (thewrap.com): CNBC Bets on Investing Tools to Grow Its
+[2026-12-10 18:01:13] Неизвестный источник (siliconangle.com): Lensing brings AI agents to ERP with a s
+[2026-12-10 18:01:13] Неизвестный источник (siliconangle.com): AI sales agent startup Gojiberry raises 
+[2026-12-10 18:01:13] Неизвестный источник (mcsweeneys.net): Lest We Forget the Horrors: An Unending 
+[2026-12-10 18:01:13] Неизвестный источник (telecomtv.com): What’s up with… Samsung, SK Telecom, Nok
+[2026-12-10 18:01:13] Не про ИИ, пропускаю: The Ex-Bot Saved Me From Hitting Up My Ex—and Anno
+[2026-12-10 18:01:13] Неизвестный источник (timesofindia.indiatimes.com): Fiscal discipline takes Yogi government 
+[2026-12-10 18:01:13] Неизвестный источник (bleedingcool.com): Frank Miller In The Daily LITG, 9th Dece
+[2026-12-10 18:01:13] Неизвестный источник (soldiersystems.net): Ultralife Unveils New Body-Worn Edge Com
+[2026-12-10 18:01:13] Неизвестный источник (robohub.org): Can you lend me a hand? Researchers are 
+[2026-12-10 18:01:13] Неизвестный источник (thehindubusinessline.com): There are no market barriers in India fo
+[2026-12-10 18:01:13] Неизвестный источник (livefromalounge.com): Airbus forecasts fivefold growth in Indi
+[2026-12-10 18:01:13] Неизвестный источник (foxnews.com): China parked a weapon in orbit, and Amer
+[2026-12-10 18:01:13] Неизвестный источник (openpr.com): Growth in the Mental Health Market Drive
+[2026-12-10 18:01:13] Неизвестный источник (en.protothema.gr): Press Conference on Thursday on the Cybe
+[2026-12-10 18:01:13] Неизвестный источник (pymnts.com): Local Governments Look to Simplify the B
+[2026-12-10 18:01:13] Неизвестный источник (lithub.com): Lit Hub’s 42 Favorite Books of 2026
+[2026-12-10 18:01:13] Неизвестный источник (cbc.ca): Moisson Laurentides finds new ways to se
+[2026-12-10 18:01:13] Неизвестный источник (cbc.ca): Worried about your data? Here are some t
+[2026-12-10 18:01:13] Неизвестный источник (cbc.ca): Security officials simulated a catastrop
+[2026-12-10 18:01:13] Неизвестный источник (cointelegraph.com): Ethereum Foundation declares ‘war mode’ 
+[2026-12-10 18:01:13] Неизвестный источник (en.antaranews.com): HKSTP and HKTDC to lead a record 66 loca
+[2026-12-10 18:01:13] Неизвестный источник (newsbtc.com): Ethereum Foundation Makes Quantum Its No
+[2026-12-10 18:01:13] Неизвестный источник (newsbtc.com): Ethereum Foundation Makes Quantum and AI
+[2026-12-10 18:01:13] Неизвестный источник (en.protothema.gr): The School of the Future: No teachers, t
+[2026-12-10 18:01:13] Неизвестный источник (timesofoman.com): Oman opens women’s health centre for ear
+[2026-12-10 18:01:13] Неизвестный источник (siliconangle.com): AI agents have identities. Zscaler wants
+[2026-12-10 18:01:13] Неизвестный источник (en.antaranews.com): 2026 Xinwei Education Forum Brings Toget
+[2026-12-10 18:01:13] Неизвестный источник (en.protothema.gr): The Gloaters, the first polls after TEXA
+[2026-12-10 18:01:13] Неизвестный источник (livemint.com): Suryakumar Yadav buys stake in The Sweet
+[2026-12-10 18:01:13] Нет фото: What is not a character of living beings
+[2026-12-10 18:01:13] AI news: 9 candidates from quality and trusted outlets
+[2026-12-10 18:01:13] AI news: 9 candidates after filtering
+[2026-12-10 18:01:15] Редакторский отбор: выбраны позиции [8, 2, 4, 1]
+[2026-12-10 18:01:15] Обрабатываю: An AI Startup Is Enlisting Robots to Break China’s Grip on M | https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/
+[2026-12-10 18:01:15] Полный текст получен (3000 символов)
+[2026-12-10 18:01:15] Попытка 1 для: An AI Startup Is Enlisting Robots to Bre
+[2026-12-10 18:01:17] Успешно, получено 1790 символов
+[2026-12-10 18:01:17] Обрабатываю: ChatGPT spots man is having stroke in chat about tech suppor | https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&amp;at
+[2026-12-10 18:01:17] Полный текст получен (2673 символов)
+[2026-12-10 18:01:17] Попытка 1 для: ChatGPT spots man is having stroke in ch
+[2026-12-10 18:01:20] Успешно, получено 1629 символов
+[2026-12-10 18:01:20] Обрабатываю: Kodak bringing back 100-year-old microfilm to preserve recor | https://www.tomshardware.com/tech-industry/cyber-security/kodak-brings
+[2026-12-10 18:01:21] Полный текст получен (3000 символов)
+[2026-12-10 18:01:21] Попытка 1 для: Kodak bringing back 100-year-old microfi
+[2026-12-10 18:01:23] Успешно, получено 1474 символов
+[2026-12-10 18:01:23] Обрабатываю: AI Startups Are Racing to Build a ‘Harness’ for Your Creativ | https://www.wired.com/story/flora-ai-ivy-agent/
+[2026-12-10 18:01:23] Полный текст получен (3000 символов)
+[2026-12-10 18:01:23] Попытка 1 для: AI Startups Are Racing to Build a ‘Harne
+[2026-12-10 18:01:43] Успешно, получено 1651 символов
+[2026-12-10 18:01:46] Пауза 60 секунд...
+[2026-12-10 18:02:47] Пауза 60 секунд...
+[2026-12-10 18:03:47] Пауза 60 секунд...
+[2026-12-10 18:04:48] sent_urls.txt обрезан: 304 -> 300
+[2026-12-10 18:04:48] === Блок ai_evening завершён ===
