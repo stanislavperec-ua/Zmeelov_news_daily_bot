@@ -1,41 +1,3 @@
-[2026-12-04 16:01:09] Неизвестный источник (space.com): NASA's Europa Clipper slingshots around 
-[2026-12-04 16:01:09] Неизвестный источник (bostonglobe.com): Three Globe arts staffers debate ‘Pride 
-[2026-12-04 16:01:09] Неизвестный источник (variety.com): ‘Dune 3’ First Reactions: Denis Villeneu
-[2026-12-04 16:01:09] Неизвестный источник (thefp.com): How Warren Buffett Changed My Life - The
-[2026-12-04 16:01:09] Same story already published: Appeals court clears way for Fort Hood shooter’s e ~ Judge halts Fort Hood shooter’s execution three da
-[2026-12-04 16:01:09] Старая новость (2026-12-02T10:24:23Z): Humans have destroyed Earth's biosphere 
-[2026-12-04 16:01:09] Старая новость (2026-12-01T20:52:50Z): ‘Holiday gift from the cosmos’: Colorado
-[2026-12-04 16:01:09] Старая новость (2026-12-01T19:46:49Z): Meta beats OpenAI to market with $299 Mu
-[2026-12-04 16:01:09] Мировые новости: найдено 12 после фильтрации
-[2026-12-04 16:01:12] Редакторский отбор: выбраны позиции [8, 1, 3, 11]
-[2026-12-04 16:01:13] RSS Ukrinform: 30 записей
-[2026-12-04 16:01:13] Пропускаю уже отправленную: Ukraine has repatriated 2,881 children from Russia
-[2026-12-04 16:01:15] RSS Ukrinform: 30 записей
-[2026-12-04 16:01:15] RSS Euromaidan Press: 29 записей
-[2026-12-04 16:01:15] NewsAPI (мировые про Украину): пришло 47 статей
-[2026-12-04 16:01:15] Заблокированный источник (biztoc.com): Russia strikes Ukraine’s cities because 
-[2026-12-04 16:01:15] Заблокированный источник (breitbart.com): Report: Nvidia Chips Used to Train Chine
-[2026-12-04 16:01:15] Заблокированный источник (dailymail.com): Three British men charged under National
-[2026-12-04 16:01:15] Нет фото: Armata ucraineană a lovit, în timpul nop
-[2026-12-04 16:01:15] Заблокированный источник (biztoc.com): WARNING: GRAPHIC CONTENT Russian strike 
-[2026-12-04 16:01:15] Заблокированный источник (sports.yahoo.com): David Benavidez confirms talks to fight 
-[2026-12-04 16:01:15] Заблокированный источник (rt-english.com): 2026 marked by ‘collective madness’ – ex
-[2026-12-04 16:01:15] Заблокированный источник (biztoc.com): Sybiha, Kallas discuss further EU aid fo
-[2026-12-04 16:01:15] Заблокированный источник (biztoc.com): Crypto corruption has had a free hand in
-[2026-12-04 16:01:15] Заблокированный источник (biztoc.com): Lockheed unveils cheaper long-range stri
-[2026-12-04 16:01:15] Заблокированный источник (biztoc.com): Is NATO Sure It Wants a Stronger Ukraine
-[2026-12-04 16:01:15] Заблокированный источник (dailymail.com): Founder of Browns Brasserie and his sist
-[2026-12-04 16:01:15] Заблокированный источник (dailymail.com): Is there really a secret plot to bring H
-[2026-12-04 16:01:15] Нет фото: Why Black Americans Are Leaving the U.S.
-[2026-12-04 16:01:15] Нет фото: Russian diesel tankers blocked from New 
-[2026-12-04 16:01:15] Заблокированный источник (nypost.com): Jared Kushner files multi-million dollar
-[2026-12-04 16:01:15] Заблокированный источник (rt-english.com): Russia launches new ‘Starlink rival’ sat
-[2026-12-04 16:01:15] Заблокированный источник (nypost.com): Elina Svitolina smirks at Aryna Sabalenk
-[2026-12-04 16:01:15] Нет фото: Ukraine: Germany summons Russian ambassa
-[2026-12-04 16:01:15] Заблокированный источник (dailymail.com): Trump faces first lame-duck crisis as Re
-[2026-12-04 16:01:15] Заблокированный источник (dailymail.com): Emmanuel Macron's second term as preside
-[2026-12-04 16:01:15] Заблокированный источник (biztoc.com): Pistorius slams Putin over strike near G
-[2026-12-04 16:01:15] Same story twice in candidates: Zelensky approves Sukharevskyi’s appointment as Ma
 [2026-12-04 16:01:15] Same story twice in candidates: Drone strikes hospital in Chernihiv region, injuri
 [2026-12-04 16:01:15] Same story twice in candidates: General Staff reports strikes on explosives factor
 [2026-12-04 16:01:15] Same story twice in candidates: Zelensky confirms strikes on military factories in
@@ -2998,3 +2960,41 @@
 [2026-12-10 08:04:01] Пауза 60 секунд...
 [2026-12-10 08:05:02] sent_urls.txt обрезан: 304 -> 300
 [2026-12-10 08:05:02] === Блок ai_morning завершён ===
+[2026-12-10 11:01:12] Загружено 300 уже отправленных новостей
+[2026-12-10 11:01:12] === Запуск блока: midday (тест: False) ===
+[2026-12-10 11:01:12] Story memory: 97 headlines from the last 96 h
+[2026-12-10 11:01:12] Неизвестный источник (tmz.com): PnB Rock's Mom Slams His Baby Mama For B
+[2026-12-10 11:01:12] Неизвестный источник (mashable.com): Wordle today: The answer and hints for D
+[2026-12-10 11:01:12] Неизвестный источник (bleacherreport.com): Updated NBA Cup Bracket for Championship
+[2026-12-10 11:01:12] Лента обновлений, пропускаю: Senate GOP debuts funding patch to scutt
+[2026-12-10 11:01:12] Неизвестный источник (eonline.com): Dustin Rhodes and Terri Runnels’ Daughte
+[2026-12-10 11:01:12] Неизвестный источник (rollingstone.com): Dana White Says Obama ‘Gave It to Me’ Af
+[2026-12-10 11:01:12] Неизвестный источник (hackaday.com): The Mars Odyssey Orbiter Mission Ends Wh
+[2026-12-10 11:01:12] Неизвестный источник (hollywoodreporter.com): ‘The Batman’ Filmmaker Matt Reeves Signs
+[2026-12-10 11:01:12] Неизвестный источник (9to5mac.com): Firefox expands its free built-in VPN to
+[2026-12-10 11:01:12] Лента обновлений, пропускаю: Stock futures slip as traders await Fed 
+[2026-12-10 11:01:12] Неизвестный источник (space.com): 'Zoom in!' Scientists urge you to explor
+[2026-12-10 11:01:12] Неизвестный источник (channel3000.com): Wisconsin health officials report over 1
+[2026-12-10 11:01:12] Пропускаю уже отправленную: Syrians celebrate two years since ouster of Assad 
+[2026-12-10 11:01:12] Пропускаю уже отправленную: RFK Jr. says US ‘committed to regaining measles el
+[2026-12-10 11:01:12] Старая новость (2026-12-07T15:20:01Z): Sound waves may give solar wind its firs
+[2026-12-10 11:01:12] Мировые новости: найдено 15 после фильтрации
+[2026-12-10 11:01:15] Редакторский отбор: выбраны позиции [2, 7, 5, 1]
+[2026-12-10 11:01:15] Обрабатываю: GOP in disarray as defense bill deal unravels | https://www.politico.com/news/2026/12/09/defense-bill-unravels-as-hous
+[2026-12-10 11:01:15] Попытка 1 для: GOP in disarray as defense bill deal unr
+[2026-12-10 11:01:17] Успешно, получено 796 символов
+[2026-12-10 11:01:17] Обрабатываю: Bessent: "Powerful sequencing" has Iran on run | https://www.axios.com/2026/12/09/bessent-iran-oil-blockade
+[2026-12-10 11:01:17] Попытка 1 для: Bessent: "Powerful sequencing" has Iran 
+[2026-12-10 11:01:21] Успешно, получено 904 символов
+[2026-12-10 11:01:21] Обрабатываю: Trump aide Natalie Harp emailed Fed officials to demand rate | https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25
+[2026-12-10 11:01:21] Попытка 1 для: Trump aide Natalie Harp emailed Fed offi
+[2026-12-10 11:01:23] Успешно, получено 903 символов
+[2026-12-10 11:01:23] Обрабатываю: House panel says CIA interfered with findings about 'Havana  | https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-
+[2026-12-10 11:01:23] Полный текст получен (3000 символов)
+[2026-12-10 11:01:23] Попытка 1 для: House panel says CIA interfered with fin
+[2026-12-10 11:01:33] Успешно, получено 2143 символов
+[2026-12-10 11:01:36] Пауза 60 секунд...
+[2026-12-10 11:02:37] Пауза 60 секунд...
+[2026-12-10 11:03:38] Пауза 60 секунд...
+[2026-12-10 11:04:38] sent_urls.txt обрезан: 304 -> 300
+[2026-12-10 11:04:38] === Блок midday завершён ===
