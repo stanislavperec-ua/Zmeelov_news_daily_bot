@@ -1,43 +1,3 @@
-[2026-12-05 16:01:01] Заблокированный источник (finance.yahoo.com): Stock market today: Dow, S&P 500, Nasdaq
-[2026-12-05 16:01:01] Неизвестный источник (pagesix.com): ‘Selling Sunset’ star Christine Quinn en
-[2026-12-05 16:01:01] Неизвестный источник (pcmag.com): Hackers Hit the NSA, FIFA, and 1Password
-[2026-12-05 16:01:01] Неизвестный источник (abc7chicago.com): Missouri man's death after eating cheese
-[2026-12-05 16:01:01] Неизвестный источник (variety.com): Chris Hemsworth Charged at by Man During
-[2026-12-05 16:01:01] Неизвестный источник (espn.com): Connelly: Breaking down all 10 conferenc
-[2026-12-05 16:01:01] Неизвестный источник (huffpost.com): Lawrence O’Donnell Stunned By Something 
-[2026-12-05 16:01:01] Неизвестный источник (ksl.com): New COVID-19 variant found in Utah; offi
-[2026-12-05 16:01:01] Неизвестный источник (scmp.com): Ex-husband, 2 former in-laws convicted o
-[2026-12-05 16:01:01] Неизвестный источник (9to5mac.com): WhatsApp will make it harder for strange
-[2026-12-05 16:01:01] Пропускаю уже отправленную: CDC director says U.S. may need years to regain me
-[2026-12-05 16:01:01] Неизвестный источник (opb.org): Oregon Supreme Court upholds most of Mea
-[2026-12-05 16:01:01] Неизвестный источник (usatoday.com): As measles surges, doctors in 'new terri
-[2026-12-05 16:01:01] Неизвестный источник (9to5mac.com): Apple accuses Jon Prosser of withholding
-[2026-12-05 16:01:01] Пропускаю уже отправленную: NASA’s Europa Clipper buzzes Earth on its way to J
-[2026-12-05 16:01:01] Неизвестный источник (9to5mac.com): iPhone 18: Three new upgrades coming soo
-[2026-12-05 16:01:01] Старая новость (2026-12-03T13:40:00Z): Russia threatens Poland over proposal to
-[2026-12-05 16:01:01] Старая новость (2026-12-02T19:38:23Z): El Nino 2026: NASA satellite data record
-[2026-12-05 16:01:01] Старая новость (2026-12-02T16:15:13Z): Evidence of abiotic phosphorylation in s
-[2026-12-05 16:01:01] Мировые новости: найдено 7 после фильтрации
-[2026-12-05 16:01:02] Редакторский отбор: выбраны позиции [1, 2, 4, 5]
-[2026-12-05 16:01:03] RSS Ukrinform: 30 записей
-[2026-12-05 16:01:04] RSS Ukrinform: 30 записей
-[2026-12-05 16:01:04] Пропускаю уже отправленную: Russian offensive capabilities gradually declining
-[2026-12-05 16:01:04] RSS Euromaidan Press: 29 записей
-[2026-12-05 16:01:04] Старая новость (2026-12-03T15:51:37Z): Russia accuses Britain and France of pla
-[2026-12-05 16:01:04] Старая новость (2026-12-03T13:49:01Z): Taneco refines fuel for Russia’s tanks a
-[2026-12-05 16:01:04] Старая новость (2026-12-03T13:41:36Z): Russian-occupied Oleshky’s evacuation wa
-[2026-12-05 16:01:04] Старая новость (2026-12-03T13:19:46Z): Allies fund them, Hegseth hasn’t signed:
-[2026-12-05 16:01:04] Старая новость (2026-12-03T13:17:19Z): Russia uses 8,836 kamikaze drones agains
-[2026-12-05 16:01:04] Старая новость (2026-12-03T12:57:08Z): Ukraine’s Sapsan ballistic missile nears
-[2026-12-05 16:01:04] Старая новость (2026-12-03T11:21:53Z): Russian “tourists” fly a drone over Napo
-[2026-12-05 16:01:04] Старая новость (2026-12-03T11:16:39Z): 37 settlements, 875 square kilometers, a
-[2026-12-05 16:01:04] NewsAPI (мировые про Украину): пришло 49 статей
-[2026-12-05 16:01:04] Заблокированный источник (biztoc.com): Von der Leyen talks Black Sea safety wit
-[2026-12-05 16:01:04] Спорт, пропускаю: UFC Fight Night predictions -- Israel Ad
-[2026-12-05 16:01:04] Заблокированный источник (biztoc.com): Ukrainian soldiers are eyeing a new earl
-[2026-12-05 16:01:04] Нет фото: Russia strikes Ukraine’s cities because 
-[2026-12-05 16:01:04] Спорт, пропускаю: NI 'heading in the right direction' - Mc
-[2026-12-05 16:01:04] Заблокированный источник (rt-english.com): NATO industry shifting to war footing – 
 [2026-12-05 16:01:04] Заблокированный источник (dailymail.com): Shirley Ballas, 66, addresses romance ru
 [2026-12-05 16:01:04] Заблокированный источник (dailymail.com): UK and Norway to form 'joint navy' to fe
 [2026-12-05 16:01:04] Заблокированный источник (dailymail.com): UK and Norway to form 'joint navy' to fe
@@ -2998,3 +2958,43 @@
 [2026-12-11 08:04:45] Пауза 60 секунд...
 [2026-12-11 08:05:45] sent_urls.txt обрезан: 304 -> 300
 [2026-12-11 08:05:45] === Блок ai_morning завершён ===
+[2026-12-11 11:01:20] Загружено 300 уже отправленных новостей
+[2026-12-11 11:01:20] === Запуск блока: midday (тест: False) ===
+[2026-12-11 11:01:20] Story memory: 98 headlines from the last 96 h
+[2026-12-11 11:01:20] Неизвестный источник (tmz.com): Princess Love Tells Ray J She Wants a Di
+[2026-12-11 11:01:20] Неизвестный источник (foxnews.com): Rand Paul releases 1,000 pages of Fauci 
+[2026-12-11 11:01:20] Неизвестный источник (macrumors.com): iOS 27.3 Launches Next Week: Here's What
+[2026-12-11 11:01:20] Пропускаю уже отправленную: With measles spreading, US pediatricians advise va
+[2026-12-11 11:01:20] Пропускаю уже отправленную: NASA's Mars Odyssey orbiter ends record-setting mi
+[2026-12-11 11:01:20] Спорт, пропускаю: Mbappe breaks Messi’s Champions League r
+[2026-12-11 11:01:20] Заблокированный источник (finance.yahoo.com): Nvidia files delayed 10-Q revealing 'mul
+[2026-12-11 11:01:20] Неизвестный источник (mprnews.org): Measles exposure confirmed at Mall of Am
+[2026-12-11 11:01:20] Неизвестный источник (fbschedules.com): ESPN reveals commentators for 2026-27 co
+[2026-12-11 11:01:20] Неизвестный источник (phonearena.com): The iPhone Duo 2 should be nothing like 
+[2026-12-11 11:01:20] Неизвестный источник (nfl.com): Vikings vs. Patriots: Three must-know st
+[2026-12-11 11:01:20] Неизвестный источник (cbssports.com): MLB players united against salary cap, b
+[2026-12-11 11:01:20] Неизвестный источник (space.com): The James Webb Space Telescope may have 
+[2026-12-11 11:01:20] Неизвестный источник (forbes.com): ‘Marathon’ Sees 10x Playercount Jump Wit
+[2026-12-11 11:01:20] Старая новость (2026-12-08T23:20:44Z): Nearly 8% of the world has lower-back pa
+[2026-12-11 11:01:20] Старая новость (2026-12-08T19:20:24Z): Astronomers find a galaxy that stopped m
+[2026-12-11 11:01:20] Мировые новости: найдено 9 после фильтрации
+[2026-12-11 11:01:21] Редакторский отбор: выбраны позиции [3, 2, 8, 9]
+[2026-12-11 11:01:21] Обрабатываю: Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi At | https://www.wsj.com/world/middle-east/saudi-arabias-powerful-prince-st
+[2026-12-11 11:01:22] Попытка 1 для: Saudi Arabia’s Powerful Prince Stays in 
+[2026-12-11 11:01:24] Успешно, получено 955 символов
+[2026-12-11 11:01:24] Обрабатываю: Shutdown looms as Senate plan stalls, even as House passes f | https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-s
+[2026-12-11 11:01:36] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/business/2026/12/09/house-vot
+[2026-12-11 11:01:36] Попытка 1 для: Shutdown looms as Senate plan stalls, ev
+[2026-12-11 11:01:38] Успешно, получено 944 символов
+[2026-12-11 11:01:38] Обрабатываю: Supreme Court wrestles with Trump’s 3rd-country deportations | https://www.politico.com/news/2026/12/09/supreme-court-arguments-third
+[2026-12-11 11:01:39] Попытка 1 для: Supreme Court wrestles with Trump’s 3rd-
+[2026-12-11 11:01:41] Успешно, получено 980 символов
+[2026-12-11 11:01:41] Обрабатываю: Ancient human relatives butchered a giant elephant 2.6 milli | https://theconversation.com/ancient-human-relatives-butchered-a-giant-
+[2026-12-11 11:01:41] Полный текст получен (3000 символов)
+[2026-12-11 11:01:41] Попытка 1 для: Ancient human relatives butchered a gian
+[2026-12-11 11:01:44] Успешно, получено 1512 символов
+[2026-12-11 11:01:47] Пауза 60 секунд...
+[2026-12-11 11:02:48] Пауза 60 секунд...
+[2026-12-11 11:03:49] Пауза 60 секунд...
+[2026-12-11 11:04:49] sent_urls.txt обрезан: 304 -> 300
+[2026-12-11 11:04:49] === Блок midday завершён ===
