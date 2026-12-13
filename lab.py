@@ -35,6 +35,8 @@ if __name__ == "__main__":
     if TASK == "info":
         channel_info()
         groq_models()
+    elif TASK == "compare":
+        import lab_compare  # noqa: F401  (runs the comparison on import)
     else:
         print("unknown task", TASK)
         sys.exit(1)
