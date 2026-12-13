@@ -1,43 +1,3 @@
-[2026-12-07 16:01:04] Старая новость (2026-12-05T12:00:09Z): ‘Warren Buffett’s town’: Omaha grieves f
-[2026-12-07 16:01:04] Старая новость (2026-12-05T05:23:12Z): Geminids could bring 150 meteors an hour
-[2026-12-07 16:01:04] Старая новость (2026-12-04T20:48:51Z): Flu is surging across the US, fueled by 
-[2026-12-07 16:01:04] Мировые новости: найдено 9 после фильтрации
-[2026-12-07 16:01:08] Редакторский отбор: выбраны позиции [4, 1, 9, 3]
-[2026-12-07 16:01:09] RSS Ukrinform: 30 записей
-[2026-12-07 16:01:10] RSS Ukrinform: 30 записей
-[2026-12-07 16:01:11] Пропускаю уже отправленную: Ukraine stepping up efforts to isolate Crimea, Dra
-[2026-12-07 16:01:11] Пропускаю уже отправленную: Russian forces attack Kharkiv, injuring 10, includ
-[2026-12-07 16:01:11] RSS Euromaidan Press: 29 записей
-[2026-12-07 16:01:11] Старая новость (2026-12-04T14:19:51Z): Poland’s top general calls NATO air defe
-[2026-12-07 16:01:11] Старая новость (2026-12-04T14:12:53Z): Russia’s new defense tech council mirror
-[2026-12-07 16:01:11] Старая новость (2026-12-04T13:46:05Z): Russia’s Rosatom claims no radiation fal
-[2026-12-07 16:01:11] NewsAPI (мировые про Украину): пришло 47 статей
-[2026-12-07 16:01:11] Лента обновлений, пропускаю: Liveblog: Euro 2028 qualifying draw – It
-[2026-12-07 16:01:11] Заблокированный источник (nypost.com): Nine former UK defense secretaries deman
-[2026-12-07 16:01:11] Заблокированный источник (dailymail.com): Ukraine's Zelensky makes surprise visit 
-[2026-12-07 16:01:11] Заблокированный источник (nypost.com): Ukranian soldier’s wife aims to shine sp
-[2026-12-07 16:01:11] Заблокированный источник (biztoc.com): Russia claims strike on cargo ship in Od
-[2026-12-07 16:01:11] Нет фото: Ian Machado Garry expected Yaroslav Amos
-[2026-12-07 16:01:11] Спорт, пропускаю: The Cristiano Ronaldo effect: UFC star l
-[2026-12-07 16:01:11] Заблокированный источник (sports.yahoo.com): Ian Garry’s Fourth-Round TKO of Yaroslav
-[2026-12-07 16:01:11] Заблокированный источник (dailymail.com): If looks could kill you: Russian militar
-[2026-12-07 16:01:11] Нет фото: The Unlikely Answer to Russia’s Jet-Powe
-[2026-12-07 16:01:11] Спорт, пропускаю: 'I'd love Brazil' - What next for the Gi
-[2026-12-07 16:01:11] Заблокированный источник (dailymail.com): MI6 chief warns 'flood' of Russian AI-en
-[2026-12-07 16:01:11] Заблокированный источник (biztoc.com): Zelensky reports Russian attacks on ener
-[2026-12-07 16:01:11] Заблокированный источник (biztoc.com): Northrop Grumman's New Space Rocket Stil
-[2026-12-07 16:01:11] Заблокированный источник (biztoc.com): Russia claims advances on two fronts in 
-[2026-12-07 16:01:11] Заблокированный источник (biztoc.com): He opened coffee shops across Africa and
-[2026-12-07 16:01:11] Заблокированный источник (rt-english.com): NATO state halts military reinforcements
-[2026-12-07 16:01:11] Same story twice in candidates: Russian strike on central Dnipro injures three
-[2026-12-07 16:01:11] Same story twice in candidates: Russian forces strike Sumy: Drones hit near shoppi
-[2026-12-07 16:01:11] Same story twice in candidates: Ukraine’s Defense Forces strike Russian Buk-M3 air
-[2026-12-07 16:01:11] Same story twice in candidates: UK to deliver major Storm Shadow missile package t
-[2026-12-07 16:01:11] Same story twice in candidates: Russian forces attack residential area in Sumy thi
-[2026-12-07 16:01:11] Same story twice in candidates: Syrskyi says front line was on verge of collapse b
-[2026-12-07 16:01:11] Same story twice in candidates: Russian shelling damages residential buildings in 
-[2026-12-07 16:01:11] Same story twice in candidates: Russia unable to repair Crimean Bridge for some ti
-[2026-12-07 16:01:11] Same story twice in candidates: Pletenchuk: Russia still has five ships, two subma
 [2026-12-07 16:01:11] Same story twice in candidates: Russian airstrike on Izium kills two
 [2026-12-07 16:01:11] Same story twice in candidates: Foreign components, manufacturers, modifications: 
 [2026-12-07 16:01:11] Same story twice in candidates: Russian forces strike administrative building in K
@@ -2998,3 +2958,43 @@
 [2026-12-13 08:03:32] Пауза 60 секунд...
 [2026-12-13 08:04:33] sent_urls.txt обрезан: 304 -> 300
 [2026-12-13 08:04:33] === Блок ai_morning завершён ===
+[2026-12-13 11:01:05] Загружено 300 уже отправленных новостей
+[2026-12-13 11:01:05] === Запуск блока: midday (тест: False) ===
+[2026-12-13 11:01:05] Story memory: 101 headlines from the last 96 h
+[2026-12-13 11:01:05] Лента обновлений, пропускаю: Live updates: Shooter kills 1 person and
+[2026-12-13 11:01:05] Неизвестный источник (rollingstone.com): Britney Spears Isn’t Crying a River Over
+[2026-12-13 11:01:05] Неизвестный источник (cbssports.com): NFL Week 14 injury report: Lions' Jahmyr
+[2026-12-13 11:01:05] Неизвестный источник (nbcsports.com): Hakeem Jeffries highlights the hypocrisy
+[2026-12-13 11:01:05] Неизвестный источник (azfamily.com): Geminids meteor shower peaks soon: Where
+[2026-12-13 11:01:05] Неизвестный источник (komonews.com): Ron Howard testifies in Congress why 'An
+[2026-12-13 11:01:05] Неизвестный источник (pagesix.com): RJ Mitte’s mom shares devastating final 
+[2026-12-13 11:01:05] Лента обновлений, пропускаю: GOP senators don’t expect WH to assert e
+[2026-12-13 11:01:05] Неизвестный источник (responsiblestatecraft.org): Defying voters, Congress fails to block 
+[2026-12-13 11:01:05] Неизвестный источник (pbs.org): Live Results: Louisiana runoff election 
+[2026-12-13 11:01:05] Пропускаю уже отправленную: Voyager 1 stopped communicating, so NASA tried tur
+[2026-12-13 11:01:05] Пропускаю уже отправленную: CDC acknowledges all 17 measles deaths reported by
+[2026-12-13 11:01:05] Неизвестный источник (9to5google.com): YouTube Music Now Playing redesign adds 
+[2026-12-13 11:01:05] Неизвестный источник (newser.com): New Heart Guidelines Reject Booze Benefi
+[2026-12-13 11:01:05] Старая новость (2026-12-11T11:00:00Z): Processing a 10-billion-pixel picture: H
+[2026-12-13 11:01:05] Старая новость (2026-12-11T06:30:02Z): After 8-year journey, a pair of probes c
+[2026-12-13 11:01:05] Мировые новости: найдено 11 после фильтрации
+[2026-12-13 11:01:08] Редакторский отбор: выбраны позиции [4, 2, 6, 9]
+[2026-12-13 11:01:08] Обрабатываю: Senate passes funding bill to avert US government shutdown | https://www.bbc.com/news/articles/cwj0538ngd21o
+[2026-12-13 11:01:08] Полный текст получен (3000 символов)
+[2026-12-13 11:01:08] Попытка 1 для: Senate passes funding bill to avert US g
+[2026-12-13 11:01:10] Успешно, получено 1674 символов
+[2026-12-13 11:01:10] Обрабатываю: A pro-business mayor is shaking up France’s presidential rac | https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-elec
+[2026-12-13 11:01:10] Полный текст получен (3000 символов)
+[2026-12-13 11:01:10] Попытка 1 для: A pro-business mayor is shaking up Franc
+[2026-12-13 11:01:13] Успешно, получено 1939 символов
+[2026-12-13 11:01:13] Обрабатываю: Appeals court rules Pentagon can’t punish Mark Kelly for urg | https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25
+[2026-12-13 11:01:13] Попытка 1 для: Appeals court rules Pentagon can’t punis
+[2026-12-13 11:01:14] Успешно, получено 1050 символов
+[2026-12-13 11:01:14] Обрабатываю: Florida’s dengue outbreak is waning, but experts worry the d | https://apnews.com/article/dengue-virus-tampa-florida-mosquito-9113895
+[2026-12-13 11:01:14] Попытка 1 для: Florida’s dengue outbreak is waning, but
+[2026-12-13 11:01:20] Успешно, получено 1000 символов
+[2026-12-13 11:01:23] Пауза 60 секунд...
+[2026-12-13 11:02:24] Пауза 60 секунд...
+[2026-12-13 11:03:24] Пауза 60 секунд...
+[2026-12-13 11:04:24] sent_urls.txt обрезан: 304 -> 300
+[2026-12-13 11:04:24] === Блок midday завершён ===
