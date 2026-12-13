@@ -8,7 +8,7 @@ on:
         required: false
         default: info
         type: choice
-        options: [info, compare]
+        options: [info, compare, compare2]
 
 permissions:
   contents: read

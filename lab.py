@@ -37,6 +37,8 @@ if __name__ == "__main__":
         groq_models()
     elif TASK == "compare":
         import lab_compare  # noqa: F401  (runs the comparison on import)
+    elif TASK == "compare2":
+        import lab_compare2  # noqa: F401
     else:
         print("unknown task", TASK)
         sys.exit(1)
