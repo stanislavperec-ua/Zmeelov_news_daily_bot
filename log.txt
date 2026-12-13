@@ -3149,3 +3149,132 @@
 [2026-12-13 16:38:54] Пауза 3 секунд...
 [2026-12-13 16:38:57] Пауза 3 секунд...
 [2026-12-13 16:39:01] === Блок morning завершён ===
+[2026-12-13 16:40:26] Загружено 300 уже отправленных новостей
+[2026-12-13 16:40:26] === Запуск блока: ai_evening (тест: True) ===
+[2026-12-13 16:40:26] Story memory: 101 headlines from the last 96 h
+[2026-12-13 16:40:26] RSS The Guardian: код 403
+[2026-12-13 16:40:26] RSS Wired: 10 записей
+[2026-12-13 16:40:26] RSS TechCrunch: код 403
+[2026-12-13 16:40:26] RSS Ars Technica: 20 записей
+[2026-12-13 16:40:26] RSS MIT Technology Review: 10 записей
+[2026-12-13 16:40:26] RSS BBC News: 21 записей
+[2026-12-13 16:40:26] RSS IEEE Spectrum: 30 записей
+[2026-12-13 16:40:26] AI feeds: 0 candidates from quality outlets
+[2026-12-13 16:40:27] NewsAPI (AI): пришло 50 статей
+[2026-12-13 16:40:27] Неизвестный источник (punchng.com): Mshel Homes Wins Africa Housing Award as
+[2026-12-13 16:40:27] Not a news item (listing, forum post), skipping: Show HN: Email writing assistant that ru
+[2026-12-13 16:40:27] Неизвестный источник (newatlas.com): Spiderweb designs make robotic touch sen
+[2026-12-13 16:40:27] Неизвестный источник (decrypt.co): How AI Is Hunting Bugs in Crypto Code an
+[2026-12-13 16:40:27] Неизвестный источник (zycrypto.com): Bill Gates Warns AI Could Crack Bitcoin’
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.31.1
+[2026-12-13 16:40:27] Неизвестный источник (timesofindia.indiatimes.com): Is your bank password safe? Understandin
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.31.0
+[2026-12-13 16:40:27] Неизвестный источник (foxnews.com): How AI could affect your holiday return 
+[2026-12-13 16:40:27] Неизвестный источник (timesofindia.indiatimes.com): Nvidia chip smuggling row: Alice Huang r
+[2026-12-13 16:40:27] Неизвестный источник (newatlas.com): Robotic pitstop cleans out busy driverle
+[2026-12-13 16:40:27] Неизвестный источник (timesofindia.indiatimes.com): Indian-origin teen wins $7,000 for AI ap
+[2026-12-13 16:40:27] Неизвестный источник (plainmeaning.com): What the Old Internet Was and Why It Was
+[2026-12-13 16:40:27] Неизвестный источник (landezine.com): Schloss Dyck Foundation and EGHN open no
+[2026-12-13 16:40:27] Неизвестный источник (hoopshype.com): Social media reacts to Celtics winning t
+[2026-12-13 16:40:27] Неизвестный источник (thehindubusinessline.com): Alice 'Boss Huang' ran a Megaspeed-linke
+[2026-12-13 16:40:27] Неизвестный источник (m.economictimes.com): Alice Huang stayed involved in Megaspeed
+[2026-12-13 16:40:27] Заблокированный источник (ca.finance.yahoo.com): Alice Huang reportedly continued running
+[2026-12-13 16:40:27] Нет фото: India Hosts 2,500 GCCs With 30.25 Lakh S
+[2026-12-13 16:40:27] Неизвестный источник (timesofindia.indiatimes.com): Scientists used AI to compare the faces 
+[2026-12-13 16:40:27] Нет фото: briefcase-ai 7.6.0
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.29.0
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.3
+[2026-12-13 16:40:27] Неизвестный источник (en.antaranews.com): Indonesia, Singapore deepen higher educa
+[2026-12-13 16:40:27] Неизвестный источник (timesofindia.indiatimes.com): Blast or bluff? MP outpost probe links o
+[2026-12-13 16:40:27] Not a news item (listing, forum post), skipping: Show HN: AI Era: an open timeline of art
+[2026-12-13 16:40:27] Нет фото: Recurrent neural network-based efficient
+[2026-12-13 16:40:27] Нет фото: epanet-ident added to PyPI
+[2026-12-13 16:40:27] Неизвестный источник (siliconangle.com): Anthropic shares AI risk update based on
+[2026-12-13 16:40:27] Неизвестный источник (punchng.com): Passport scandal: UK, Sri Lanka launch p
+[2026-12-13 16:40:27] Неизвестный источник (digitaljournal.com): AI networking enters a new era as Ethern
+[2026-12-13 16:40:27] Неизвестный источник (nextgov.com): Pentagon has approved classified version
+[2026-12-13 16:40:27] Неизвестный источник (siliconangle.com): Enterprise AI spend pushes FinOps beyond
+[2026-12-13 16:40:27] Заблокированный источник (rt-english.com): AfD breaks through, Putin’s four-hour ma
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Here Comes a ‘Dr. Strangelove’ for AI
+[2026-12-13 16:40:27] Неизвестный источник (securityaffairs.com): Operation Checkmate Disrupts Chaos Ranso
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.2
+[2026-12-13 16:40:27] Нет фото: artpop-rust 0.0.6
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.1
+[2026-12-13 16:40:27] Неизвестный источник (punchng.com): FG takes over NIS data, visa systems aft
+[2026-12-13 16:40:27] Неизвестный источник (bleepingcomputer.com): Czech government shuts down IT systems t
+[2026-12-13 16:40:27] Неизвестный источник (ipwatchdog.com): Other Barks & Bites for Friday, December
+[2026-12-13 16:40:27] Заблокированный источник (nypost.com): How high-tech medical devices could be t
+[2026-12-13 16:40:27] Нет фото: MindBlog's curiosities and unexpected co
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.0
+[2026-12-13 16:40:27] Заблокированный источник (finance.yahoo.com): Weight Loss and Weight Management Diet M
+[2026-12-13 16:40:27] Неизвестный источник (psychologicalscience.org): How Do Infants Develop Aesthetic Prefere
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.26.0
+[2026-12-13 16:40:27] AI news: 2 candidates from quality and trusted outlets
+[2026-12-13 16:40:27] Not enough quality AI candidates, adding second-tier outlets
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Mshel Homes Wins Africa Housing Award as Mshel Hut
+[2026-12-13 16:40:27] Not a news item (listing, forum post), skipping: Show HN: Email writing assistant that ru
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Spiderweb designs make robotic touch sensors 22% m
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.31.1
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Is your bank password safe? Understanding quantum 
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.31.0
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Nvidia chip smuggling row: Alice Huang ran Megaspe
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Robotic pitstop cleans out busy driverless taxis b
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Indian-origin teen wins $7,000 for AI app that det
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: What the Old Internet Was and Why It Was Better
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Schloss Dyck Foundation and EGHN open nominations 
+[2026-12-13 16:40:27] Спорт, пропускаю: Social media reacts to Celtics winning t
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Alice 'Boss Huang' ran a Megaspeed-linked Chinese 
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Alice Huang stayed involved in Megaspeed-linked Ch
+[2026-12-13 16:40:27] Заблокированный источник (ca.finance.yahoo.com): Alice Huang reportedly continued running
+[2026-12-13 16:40:27] Нет фото: India Hosts 2,500 GCCs With 30.25 Lakh S
+[2026-12-13 16:40:27] Нет фото: briefcase-ai 7.6.0
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.29.0
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.3
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Indonesia, Singapore deepen higher education, tech
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Blast or bluff? MP outpost probe links online atta
+[2026-12-13 16:40:27] Not a news item (listing, forum post), skipping: Show HN: AI Era: an open timeline of art
+[2026-12-13 16:40:27] Нет фото: Recurrent neural network-based efficient
+[2026-12-13 16:40:27] Нет фото: epanet-ident added to PyPI
+[2026-12-13 16:40:27] Пропускаю уже отправленную: Anthropic shares AI risk update based on data from
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Passport scandal: UK, Sri Lanka launch probes
+[2026-12-13 16:40:27] Пропускаю уже отправленную: AI networking enters a new era as Ethernet switch 
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Pentagon has approved classified version of long-a
+[2026-12-13 16:40:27] Заблокированный источник (rt-english.com): AfD breaks through, Putin’s four-hour ma
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Here Comes a ‘Dr. Strangelove’ for AI
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Operation Checkmate Disrupts Chaos Ransomware Netw
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.2
+[2026-12-13 16:40:27] Нет фото: artpop-rust 0.0.6
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.1
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: FG takes over NIS data, visa systems after breach
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Czech government shuts down IT systems to contain 
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: Other Barks & Bites for Friday, December 11: Judge
+[2026-12-13 16:40:27] Заблокированный источник (nypost.com): How high-tech medical devices could be t
+[2026-12-13 16:40:27] Нет фото: MindBlog's curiosities and unexpected co
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.0
+[2026-12-13 16:40:27] Заблокированный источник (finance.yahoo.com): Weight Loss and Weight Management Diet M
+[2026-12-13 16:40:27] Не про ИИ, пропускаю: How Do Infants Develop Aesthetic Preferences? And 
+[2026-12-13 16:40:27] Нет фото: steuermaschine 0.26.0
+[2026-12-13 16:40:27] AI news: 6 candidates after filtering
+[2026-12-13 16:40:29] Редакторский отбор: выбраны позиции [2, 3, 6, 1]
+[2026-12-13 16:40:29] Обрабатываю: The Authoritarian AI Paradox | https://foreignpolicy.com/2026/12/11/artificial-intelligence-ai-author
+[2026-12-13 16:40:29] Полный текст получен (3000 символов)
+[2026-12-13 16:40:29] Попытка 1 (qwen/qwen3.8-27b) для: The Authoritarian AI Paradox
+[2026-12-13 16:40:30] English words left in the text: nondemocratic, rewriting
+[2026-12-13 16:40:35] Попытка 2 (qwen/qwen3.8-27b) для: The Authoritarian AI Paradox
+[2026-12-13 16:40:36] Успешно, получено 1347 символов. Заголовок: ИИ может превратить авторитарные режимы в идеальные диктатуры
+[2026-12-13 16:40:36] Обрабатываю: How AI Is Hunting Bugs in Crypto Code and Cryptography | https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and
+[2026-12-13 16:40:36] Полный текст получен (3000 символов)
+[2026-12-13 16:40:36] Попытка 1 (qwen/qwen3.8-27b) для: How AI Is Hunting Bugs in Crypto Code an
+[2026-12-13 16:41:32] Успешно, получено 923 символов. Заголовок: ИИ нашел уязвимость в Zcash, позволявшую бесконечно печатать монеты
+[2026-12-13 16:41:32] Обрабатываю: Enterprise AI spend pushes FinOps beyond cloud bills toward  | https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-
+[2026-12-13 16:41:33] Полный текст получен (3000 символов)
+[2026-12-13 16:41:33] Попытка 1 (qwen/qwen3.8-27b) для: Enterprise AI spend pushes FinOps beyond
+[2026-12-13 16:41:40] Успешно, получено 1400 символов. Заголовок: Рост расходов на ИИ вынуждает FinOps перейти к автоматическим механизмам контроля
+[2026-12-13 16:41:40] Обрабатываю: Crypto’s next reckoning: artificial intelligence, quantum co | https://fortune.com/2026/12/12/crypto-reckoning-ai-quantum-computing-w
+[2026-12-13 16:41:40] Полный текст получен (3000 символов)
+[2026-12-13 16:41:40] Попытка 1 (qwen/qwen3.8-27b) для: Crypto’s next reckoning: artificial inte
+[2026-12-13 16:42:36] Успешно, получено 1448 символов. Заголовок: Крипторынок под давлением угроз ИИ и квантовых вычислений
+[2026-12-13 16:42:39] Пауза 3 секунд...
+[2026-12-13 16:42:43] Пауза 3 секунд...
+[2026-12-13 16:42:46] Пауза 3 секунд...
+[2026-12-13 16:42:49] === Блок ai_evening завершён ===
