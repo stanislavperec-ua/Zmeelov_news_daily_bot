@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'Experiment: info, compare, compare2, regen or dedup. Nothing is published to the channel'
+        description: 'Experiment: info, compare, compare2, regen, dedup or proof. Nothing is published to the channel'
         required: false
         default: info
         type: choice
-        options: [info, compare, compare2, regen, dedup]
+        options: [info, compare, compare2, regen, dedup, proof]
 
 permissions:
   contents: read

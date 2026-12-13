@@ -2,6 +2,7 @@ import os
 import re
 import html
 import math
+import difflib
 import time
 import requests
 import trafilatura
@@ -1427,6 +1428,121 @@ def text_problems(title_ru, body, georgia=""):
     return hard, soft
 
 
+# ── Proofreading pass: the writer model checks its own finished text ──
+# Mistakes of government and agreement ("пригласил в свой курорт",
+# "о применении противника различных видов вооружения", 13.12.2026) are each
+# unique, so no rule list or code replacement covers them. A second request
+# asks only for grammar fixes as "wrong => right" pairs; code applies a pair
+# only when the fragment is found in the text word for word and the fix keeps
+# its numbers, Latin words and names, so facts cannot be rewritten.
+PROOF_MAX_TOKENS = 600
+
+
+def build_proof_prompt(text):
+    return f"""Ты корректор русскоязычного новостного издания. Ниже готовая новость. Найди в ней только языковые ошибки:
+- неверный предлог или падеж после слова: «прибыл в вокзал» вместо «прибыл на вокзал», «согласно приказа» вместо «согласно приказу», «сообщил о захвате противника села» вместо «сообщил о захвате противником села», «оплатил за проезд» вместо «оплатил проезд»;
+- несогласованные род, число или падеж: «новая закон», «правительство заявили», «в двух крупных городах страны, пострадавший от удара»;
+- неверно построенные причастные и деепричастные обороты;
+- дословный перевод с английского, если исправление укладывается в несколько слов: «атака попала в здание» вместо «удар пришёлся по зданию», «дрон убил человека» вместо «при ударе дрона погиб человек».
+
+Не исправляй факты, имена, названия, числа, даты. Не меняй стиль и порядок слов там, где ошибки нет. Ничего не добавляй и не убирай. Если сомневаешься, не исправляй.
+
+Ответ: каждая правка на отдельной строке в виде
+ошибочный фрагмент => исправленный фрагмент
+Ошибочный фрагмент копируй из текста дословно, от 2 до 8 слов, исправленный фрагмент заменяет его целиком. Если ошибок нет, ответь одним словом: нет.
+
+Новость:
+{text}"""
+
+
+def _capital_stems(fragment):
+    return sorted(w[:4].lower() for w in re.findall(r"(?<![.!?]\s)(?<!^)\b[А-ЯЁA-Z][а-яёa-z]+", fragment))
+
+
+def proof_fix_problem(text, old, new):
+    """Why a "wrong => right" pair must not be applied, or "" when it may"""
+    if not old or not new or old == new:
+        return "empty or unchanged"
+    if "\n" in old or "\n" in new or "\u2014" in new:
+        return "line break or dash"
+    if len(old) > 150 or len(old.split()) > 12:
+        return "fragment too long"
+    if text.count(old) != 1:
+        return "not found once in the text"
+    if re.findall(r"\d+", old) != re.findall(r"\d+", new):
+        return "numbers changed"
+    if re.findall(r"[A-Za-z]+", old) != re.findall(r"[A-Za-z]+", new):
+        return "Latin words changed"
+    if _capital_stems(old) != _capital_stems(new):
+        return "names changed"
+    if difflib.SequenceMatcher(None, old.lower(), new.lower()).ratio() < 0.5:
+        return "rewritten, not corrected"
+    if abs(len(new) - len(old)) > max(15, len(old) // 2):
+        return "length changed too much"
+    return ""
+
+
+def apply_proof_fixes(text, raw):
+    """Apply the acceptable pairs of a proofreading answer to the text.
+    Returns the text, the applied pairs and the rejected ones with reasons."""
+    applied, rejected = [], []
+    for line in raw.splitlines():
+        if "=>" not in line:
+            continue
+        old, _, new = line.partition("=>")
+        old = re.sub(r"^\s*(?:[-*•]|\d+[.)])\s*", "", old).strip()
+        new = new.strip()
+        # Quotes around a pair are the model's, not the text's
+        if old not in text:
+            old = old.strip("«»\"'“”„ ")
+            new = new.strip("«»\"'“”„ ")
+        problem = proof_fix_problem(text, old, new)
+        if problem:
+            rejected.append((old, new, problem))
+            continue
+        text = text.replace(old, new, 1)
+        applied.append((old, new))
+    return text, applied, rejected
+
+
+def proofread_news(title_ru, body, georgia=""):
+    """Grammar fixes for a finished text. Any failure keeps the text as it is."""
+    text = f"{title_ru}\n\n{body}"
+    try:
+        pace_writer()
+        response = client.chat.completions.create(
+            model=WRITER_MODEL,
+            messages=[{"role": "user", "content": build_proof_prompt(text)}],
+            max_completion_tokens=PROOF_MAX_TOKENS,
+            temperature=0.1,
+            extra_body={"reasoning_effort": "none"},
+        )
+        used = getattr(response.usage, "completion_tokens", None) or WRITER_TOKENS_PER_CALL
+        _writer_usage.append((time.time(), used))
+        raw = re.sub(r"<think>.*?</think>", "", response.choices[0].message.content or "", flags=re.S).strip()
+    except Exception as e:
+        log(f"Proofreading skipped: {str(e)[:200]}")
+        return title_ru, body
+    if not raw or re.match(r"(?i)\s*нет\b", raw):
+        return title_ru, body
+
+    fixed, applied, rejected = apply_proof_fixes(text, raw)
+    for old, new, problem in rejected:
+        log(f"Proofreading fix rejected ({problem}): {old[:60]} => {new[:60]}")
+    if not applied:
+        return title_ru, body
+    new_title, _, new_body = fixed.partition("\n\n")
+    new_title, new_body = polish_russian(new_title).rstrip(". "), polish_russian(new_body)
+    hard_before, _ = text_problems(title_ru, body, georgia)
+    hard, _ = text_problems(new_title, new_body, georgia)
+    new_hard = [h for h in hard if h not in hard_before]
+    if new_hard or len(new_title) < 10 or not new_body.startswith("Суть:"):
+        log(f"Proofreading undone, the result broke the text: {new_hard}")
+        return title_ru, body
+    log("Proofreading: " + "; ".join(f"{o} => {n}" for o, n in applied))
+    return new_title, new_body
+
+
 def analyze(title, description, source_name, published_at=None, article_url=None):
     """Returns (Russian headline, text) or None when writing failed.
     On None the article is skipped and not marked as used."""
@@ -1508,6 +1624,7 @@ def analyze(title, description, source_name, published_at=None, article_url=None
     problems, title_ru, body = min(candidates, key=lambda c: c[0])
     if problems:
         log(f"Best version taken, soft problems left: {problems}")
+    title_ru, body = proofread_news(title_ru, body, georgia)
     body = finish_paragraphs(body)
     log(f"Успешно, получено {len(body)} символов. Заголовок: {title_ru}")
     if TEST_MODE:
