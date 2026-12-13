@@ -1432,24 +1432,23 @@ def text_problems(title_ru, body, georgia=""):
 # Mistakes of government and agreement ("пригласил в свой курорт",
 # "о применении противника различных видов вооружения", 13.12.2026) are each
 # unique, so no rule list or code replacement covers them. A second request
-# asks only for grammar fixes as "wrong => right" pairs; code applies a pair
-# only when the fragment is found in the text word for word and the fix keeps
-# its numbers, Latin words and names, so facts cannot be rewritten.
-PROOF_MAX_TOKENS = 600
+# asks the writer model to return the text with only language mistakes fixed.
+# Code compares the two texts word by word and applies each change only when
+# it keeps its numbers, Latin words and names and stays small, so facts cannot
+# be rewritten. (Asking for a list of mistakes instead caught one in five in
+# the lab of 13.12.2026 and echoed the prompt's own examples.)
+PROOF_MAX_TOKENS = 1000
 
 
 def build_proof_prompt(text):
-    return f"""Ты корректор русскоязычного новостного издания. Ниже готовая новость. Найди в ней только языковые ошибки:
-- неверный предлог или падеж после слова: «прибыл в вокзал» вместо «прибыл на вокзал», «согласно приказа» вместо «согласно приказу», «сообщил о захвате противника села» вместо «сообщил о захвате противником села», «оплатил за проезд» вместо «оплатил проезд»;
-- несогласованные род, число или падеж: «новая закон», «правительство заявили», «в двух крупных городах страны, пострадавший от удара»;
+    return f"""Ты корректор русскоязычного новостного издания. Исправь в новости ниже только языковые ошибки:
+- неверный предлог или падеж после слова: «прибыл в вокзал» вместо «прибыл на вокзал», «согласно приказа» вместо «согласно приказу», «сообщил о захвате противника села» вместо «сообщил о захвате противником села»;
+- несогласованные род, число или падеж: «новая закон», «правительство заявили»;
 - неверно построенные причастные и деепричастные обороты;
-- дословный перевод с английского, если исправление укладывается в несколько слов: «атака попала в здание» вместо «удар пришёлся по зданию», «дрон убил человека» вместо «при ударе дрона погиб человек».
+- дословный перевод с английского, если его можно исправить заменой нескольких слов: «атака попала в здание» вместо «удар пришёлся по зданию».
 
-Не исправляй факты, имена, названия, числа, даты. Не меняй стиль и порядок слов там, где ошибки нет. Ничего не добавляй и не убирай. Если сомневаешься, не исправляй.
-
-Ответ: каждая правка на отдельной строке в виде
-ошибочный фрагмент => исправленный фрагмент
-Ошибочный фрагмент копируй из текста дословно, от 2 до 8 слов, исправленный фрагмент заменяет его целиком. Если ошибок нет, ответь одним словом: нет.
+Не исправляй факты, имена, названия, числа и даты. Не меняй стиль и порядок слов там, где ошибки нет. Ничего не добавляй и не убирай.
+Верни всю новость целиком, с теми же строками и абзацами, без пояснений и пометок. Если ошибок нет, верни текст без изменений.
 
 Новость:
 {text}"""
@@ -1460,7 +1459,7 @@ def _capital_stems(fragment):
 
 
 def proof_fix_problem(text, old, new):
-    """Why a "wrong => right" pair must not be applied, or "" when it may"""
+    """Why a change must not be applied, or "" when it may"""
     if not old or not new or old == new:
         return "empty or unchanged"
     if "\n" in old or "\n" in new or "\u2014" in new:
@@ -1482,20 +1481,47 @@ def proof_fix_problem(text, old, new):
     return ""
 
 
-def apply_proof_fixes(text, raw):
-    """Apply the acceptable pairs of a proofreading answer to the text.
-    Returns the text, the applied pairs and the rejected ones with reasons."""
+_TOKEN = re.compile(r"\w+(?:[-\u2011]\w+)*|\s+|[^\w\s]")
+
+
+def rewrite_pairs(text, corrected):
+    """The changes between a text and its corrected copy as (old, new) pairs.
+    Each pair carries a word of context on both sides so it is found once;
+    changes one word apart are joined into one pair."""
+    a, b = _TOKEN.findall(text), _TOKEN.findall(corrected)
+    ops = [op for op in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes()
+           if op[0] != "equal"]
+    groups = []
+    for op in ops:
+        if groups:
+            prev = groups[-1]
+            gap = a[prev[2]:op[1]]
+            if sum(1 for t in gap if not t.isspace()) <= 1:
+                groups[-1] = (prev[0], prev[1], op[2], prev[3], op[4])
+                continue
+        groups.append(op)
+    pairs = []
+    for _, i1, i2, j1, j2 in groups:
+        left = i1
+        steps = 0
+        while left > 0 and steps < 2:
+            left -= 1
+            steps += not a[left].isspace()
+        right = i2
+        steps = 0
+        while right < len(a) and steps < 2:
+            steps += not a[right].isspace()
+            right += 1
+        old = "".join(a[left:right]).strip()
+        new = ("".join(a[left:i1]) + "".join(b[j1:j2]) + "".join(a[i2:right])).strip()
+        pairs.append((old, new))
+    return pairs
+
+
+def apply_proof_pairs(text, pairs):
+    """Apply the acceptable pairs. Returns the text, applied and rejected pairs."""
     applied, rejected = [], []
-    for line in raw.splitlines():
-        if "=>" not in line:
-            continue
-        old, _, new = line.partition("=>")
-        old = re.sub(r"^\s*(?:[-*•]|\d+[.)])\s*", "", old).strip()
-        new = new.strip()
-        # Quotes around a pair are the model's, not the text's
-        if old not in text:
-            old = old.strip("«»\"'“”„ ")
-            new = new.strip("«»\"'“”„ ")
+    for old, new in pairs:
         problem = proof_fix_problem(text, old, new)
         if problem:
             rejected.append((old, new, problem))
@@ -1519,14 +1545,14 @@ def proofread_news(title_ru, body, georgia=""):
         )
         used = getattr(response.usage, "completion_tokens", None) or WRITER_TOKENS_PER_CALL
         _writer_usage.append((time.time(), used))
-        raw = re.sub(r"<think>.*?</think>", "", response.choices[0].message.content or "", flags=re.S).strip()
+        corrected = re.sub(r"<think>.*?</think>", "", response.choices[0].message.content or "", flags=re.S).strip()
     except Exception as e:
         log(f"Proofreading skipped: {str(e)[:200]}")
         return title_ru, body
-    if not raw or re.match(r"(?i)\s*нет\b", raw):
+    if not corrected or corrected == text:
         return title_ru, body
 
-    fixed, applied, rejected = apply_proof_fixes(text, raw)
+    fixed, applied, rejected = apply_proof_pairs(text, rewrite_pairs(text, corrected))
     for old, new, problem in rejected:
         log(f"Proofreading fix rejected ({problem}): {old[:60]} => {new[:60]}")
     if not applied:
