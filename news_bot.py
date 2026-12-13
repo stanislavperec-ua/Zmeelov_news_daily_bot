@@ -386,17 +386,24 @@ def word_weight(word):
     return math.log((len(_title_seen) + 1) / (_title_df.get(word, 0) + 1)) + 1
 
 
-def is_same_story(title_a, title_b):
+def different_events(title_a, title_b):
+    """Headline signs of two different events: different numbers ("kills two"
+    and "three injured"), different Ukrainian cities, different countries"""
     ta, tb = title_tokens(title_a), title_tokens(title_b)
     na, nb = title_numbers(title_a), title_numbers(title_b)
     if na and nb and na != nb:
-        return False
+        return True
     pa, pb = ta & UA_PLACES, tb & UA_PLACES
     if pa and pb and pa.isdisjoint(pb):
-        return False
+        return True
     ca, cb = ta & COUNTRY_WORDS, tb & COUNTRY_WORDS
-    if ca and cb and ca.isdisjoint(cb):
+    return bool(ca and cb and ca.isdisjoint(cb))
+
+
+def is_same_story(title_a, title_b):
+    if different_events(title_a, title_b):
         return False
+    ta, tb = title_tokens(title_a), title_tokens(title_b)
     # Compare only the words that tell events apart
     ka, kb = ta - GENERIC_STORY_WORDS, tb - GENERIC_STORY_WORDS
     if len(ka) < 2 or len(kb) < 2:
@@ -492,12 +499,15 @@ REPEAT_CHECK_LIMIT = 45
 
 
 def build_repeat_prompt(published, candidates):
-    """published: [(title, description)], candidates: [(title, source, description)]"""
-    old = "\n".join(f"P{i}. {t}" + (f". {d}" if d else "")
-                    for i, (t, d) in enumerate(published, 1))
-    new = "\n".join(f"N{i}. {t} ({src})" + (f". {d}" if d else "")
-                    for i, (t, src, d) in enumerate(candidates, 1))
-    return f"""Ты выпускающий редактор новостного канала. Канал уже опубликовал эти новости:
+    """published: [(when, title, description)],
+    candidates: [(when, title, source, description)]; when is "dd.mm HH:MM" or "" """
+    old = "\n".join(f"P{i}. [{w}] {t}" + (f". {d}" if d else "")
+                    for i, (w, t, d) in enumerate(published, 1))
+    new = "\n".join(f"N{i}. [{w}] {t} ({src})" + (f". {d}" if d else "")
+                    for i, (w, t, src, d) in enumerate(candidates, 1))
+    return f"""Ты выпускающий редактор новостного канала. В квадратных скобках время по UTC: когда новость вышла в канале (P) или в издании (N).
+
+Канал уже опубликовал эти новости:
 
 {old}
 
@@ -508,7 +518,7 @@ def build_repeat_prompt(published, candidates):
 Найди кандидатов, которые повторяют уже опубликованное событие (P) или кандидата с меньшим номером (N).
 
 Повтор: то же самое событие, даже если о нём пишет другое издание, другими словами, с другой стороны, с новыми подробностями, реакциями, мнениями или анализом.
-Не повтор: другое событие того же типа (другой удар, в другой день или в другом месте; другие выборы; другое решение суда). Не повтор и решающий новый поворот уже опубликованной истории: итог голосования или выборов, приговор, отставка, гибель или освобождение людей, о которых уже писали, число жертв выросло в разы.
+Не повтор: другое событие того же типа (другие выборы, другое решение суда, другая авария). Удары и обстрелы: удар в другой день, по другому населённому пункту или с другим числом погибших и раненых это другое событие, даже если город тот же. Не повтор и решающий новый поворот уже опубликованной истории: итог голосования или выборов, приговор, отставка, гибель или освобождение людей, о которых уже писали, число жертв выросло в разы.
 
 Ответ: по одной строке на каждый повтор, в виде «N3 = P12» или «N5 = N2». Если повторов нет, ответь словом «нет». Больше ничего не пиши."""
 
@@ -519,9 +529,12 @@ def drop_repeats(articles):
     if not articles:
         return articles
     cutoff = now_utc - timedelta(hours=REPEAT_CHECK_HOURS)
-    published = [(t, story_details.get(t, "")) for when, t in story_memory
+    def stamp(moment):
+        return moment.strftime("%d.%m %H:%M") if moment else ""
+    published = [(stamp(when), t, story_details.get(t, "")) for when, t in story_memory
                  if when >= cutoff][-REPEAT_CHECK_LIMIT:]
-    candidates = [(one_line(a.get("title", ""), 200),
+    candidates = [(stamp(parse_published(a.get("publishedAt"))),
+                   one_line(a.get("title", ""), 200),
                    a.get("source", {}).get("name", ""),
                    one_line(a.get("description", ""), 200)) for a in articles]
     if not published and len(candidates) < 2:
@@ -544,17 +557,27 @@ def drop_repeats(articles):
             time.sleep(60 if "429" in str(e) or "rate" in str(e).lower() else 10)
 
     repeats = {}
-    for n, kind, m in re.findall(r"N\s*(\d+)\s*[=:\-]+\s*([PN])\s*(\d+)", raw):
+    pairs = re.findall(r"N\s*(\d+)\s*[=:\-]+\s*([PN])\s*(\d+)", raw)
+    for n, kind, m in pairs:
         n, m = int(n), int(m)
         if not 1 <= n <= len(candidates):
             continue
         if kind == "P" and 1 <= m <= len(published):
-            repeats[n] = published[m - 1][0]
+            original = published[m - 1][1]
         elif kind == "N" and 1 <= m < n:
-            repeats[n] = candidates[m - 1][0]
+            original = candidates[m - 1][1]
+        else:
+            continue
+        title = candidates[n - 1][1]
+        # The model merged different strikes on one town days apart (Merefa,
+        # 5 and 6.12.2026); different numbers or places in the headlines win
+        if different_events(title, original):
+            log(f"Repeat check overruled, different events: {title[:60]} ~ {original[:60]}")
+            continue
+        repeats[n] = original
     for n, original in sorted(repeats.items()):
-        log(f"Repeat dropped: {candidates[n - 1][0][:70]} ~ {original[:70]}")
-    if not repeats and not re.match(r"(?i)\s*нет", raw):
+        log(f"Repeat dropped: {candidates[n - 1][1][:70]} ~ {original[:70]}")
+    if not pairs and not re.match(r"(?i)\s*нет", raw):
         log(f"Repeat check answer not understood: {' '.join(raw.split())[:150]}")
     return [a for i, a in enumerate(articles, 1) if i not in repeats]
 
