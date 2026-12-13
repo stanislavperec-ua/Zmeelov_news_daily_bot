@@ -495,7 +495,10 @@ def recent_story_titles(hours=48, limit=40):
 # The editorial selection had this as one of ten instructions and missed them,
 # so a separate question goes to the model with headlines and descriptions.
 REPEAT_CHECK_HOURS = 48
-REPEAT_CHECK_LIMIT = 45
+REPEAT_CHECK_LIMIT = 40
+# Groq counts the requested answer limit into the per-minute token quota
+# (8000 for gpt-oss-120b), so the list and the answer limit stay modest
+REPEAT_ANSWER_TOKENS = 3500
 
 
 def build_repeat_prompt(published, candidates):
@@ -531,30 +534,39 @@ def drop_repeats(articles):
     cutoff = now_utc - timedelta(hours=REPEAT_CHECK_HOURS)
     def stamp(moment):
         return moment.strftime("%d.%m %H:%M") if moment else ""
-    published = [(stamp(when), t, story_details.get(t, "")) for when, t in story_memory
+    published = [(stamp(when), t, story_details.get(t, "")[:150]) for when, t in story_memory
                  if when >= cutoff][-REPEAT_CHECK_LIMIT:]
     candidates = [(stamp(parse_published(a.get("publishedAt"))),
                    one_line(a.get("title", ""), 200),
                    a.get("source", {}).get("name", ""),
-                   one_line(a.get("description", ""), 200)) for a in articles]
+                   one_line(a.get("description", ""), 150)) for a in articles]
     if not published and len(candidates) < 2:
         return articles
     prompt = build_repeat_prompt(published, candidates)
-    for attempt in (1, 2):
+    raw = ""
+    # The model reasons before answering and the reasoning shares the token
+    # limit: in the test block of 13.12.2026 the Ukrainian list left an empty
+    # answer at 2500 tokens. A second try reasons briefly.
+    for attempt, effort in ((1, "medium"), (2, "low")):
         try:
             response = client.chat.completions.create(
                 model=GROQ_MODEL,
                 messages=[{"role": "user", "content": prompt}],
-                max_completion_tokens=2500,
+                max_completion_tokens=REPEAT_ANSWER_TOKENS,
+                reasoning_effort=effort,
                 temperature=0.1,
             )
             raw = (response.choices[0].message.content or "").strip()
-            break
+            if raw:
+                break
+            log(f"Repeat check gave an empty answer (try {attempt}, "
+                f"finish: {response.choices[0].finish_reason})")
         except Exception as e:
             log(f"Repeat check failed (try {attempt}): {str(e)[:200]}")
-            if attempt == 2:
-                return articles
-            time.sleep(60 if "429" in str(e) or "rate" in str(e).lower() else 10)
+            if attempt == 1:
+                time.sleep(60 if "429" in str(e) or "rate" in str(e).lower() else 10)
+    if not raw:
+        return articles
 
     repeats = {}
     pairs = re.findall(r"N\s*(\d+)\s*[=:\-]+\s*([PN])\s*(\d+)", raw)
