@@ -2998,3 +2998,154 @@
 [2026-12-13 16:06:24] Пауза 60 секунд...
 [2026-12-13 16:07:24] sent_urls.txt обрезан: 307 -> 300
 [2026-12-13 16:07:24] === Блок evening завершён ===
+[2026-12-13 16:36:16] Загружено 300 уже отправленных новостей
+[2026-12-13 16:36:16] === Запуск блока: morning (тест: True) ===
+[2026-12-13 16:36:16] Story memory: 101 headlines from the last 96 h
+[2026-12-13 16:36:16] Лента обновлений, пропускаю: Live updates: 11 killed and more than 1,
+[2026-12-13 16:36:16] Пропускаю уже отправленную: Pregnant woman and husband among six killed in Isr
+[2026-12-13 16:36:16] Пропускаю уже отправленную: Carney sees predecessor’s diplomacy as ‘preachy,’ 
+[2026-12-13 16:36:16] Неизвестный источник (thehackernews.com): NemesIIS Hackers Use ARTEX AI to Hunt fo
+[2026-12-13 16:36:16] Неизвестный источник (bostonglobe.com): Celtics take Spurs to school, hang on to
+[2026-12-13 16:36:16] Пропускаю уже отправленную: Data breaches hit European budget airlines includi
+[2026-12-13 16:36:16] Неизвестный источник (sciencealert.com): Major New US Guidelines For Heart Health
+[2026-12-13 16:36:16] Неизвестный источник (rollingstone.com): Britney Spears Isn’t Crying a River Over
+[2026-12-13 16:36:16] Неизвестный источник (azfamily.com): Geminids meteor shower peaks soon: Where
+[2026-12-13 16:36:16] Пропускаю уже отправленную: Google’s SynthID Detector is checking for C2PA met
+[2026-12-13 16:36:16] Неизвестный источник (responsiblestatecraft.org): Defying voters, Congress fails to block 
+[2026-12-13 16:36:16] Неизвестный источник (eonline.com): Taylor Swift Lights Up Chiefs WAGs Chris
+[2026-12-13 16:36:16] Неизвестный источник (ufc.com): Prelim Results | UFC 335: Oliveira vs Lo
+[2026-12-13 16:36:16] Пропускаю уже отправленную: Voyager 1 stopped communicating, so NASA tried tur
+[2026-12-13 16:36:16] Неизвестный источник (medicalxpress.com): Protein made with trace dietary mineral 
+[2026-12-13 16:36:16] Неизвестный источник (today.com): What Was the Cause of Death for Punch, t
+[2026-12-13 16:36:16] Старая новость (2026-12-11T16:13:47Z): Nvidia-Backed Data Center Player Nscale 
+[2026-12-13 16:36:16] Старая новость (2026-12-11T15:59:27Z): Jensen Huang had another bad day in Cong
+[2026-12-13 16:36:16] Старая новость (2026-12-11T15:31:35Z): “We Really Fought And Fought”: How the C
+[2026-12-13 16:36:16] Старая новость (2026-12-11T11:00:00Z): Processing a 10-billion-pixel picture: H
+[2026-12-13 16:36:16] Старая новость (2026-12-11T09:13:00Z): Don McLean’s partner Paris Dylan mourns 
+[2026-12-13 16:36:16] Старая новость (2026-12-11T06:30:02Z): After 8-year journey, a pair of probes c
+[2026-12-13 16:36:16] Мировые новости: найдено 7 после фильтрации
+[2026-12-13 16:36:18] Редакторский отбор: выбраны позиции [5, 4, 2, 6]
+[2026-12-13 16:36:19] RSS Ukrinform: 30 записей
+[2026-12-13 16:36:19] Пропускаю уже отправленную: Russian strike on Kherson CHP plant leaves around 
+[2026-12-13 16:36:19] Пропускаю уже отправленную: NGU Commander visits units carrying out combat mis
+[2026-12-13 16:36:19] Пропускаю уже отправленную: Zelensky says Russia fired over 80 missiles, 1,700
+[2026-12-13 16:36:19] Пропускаю уже отправленную: Power outage schedules to be in effect in most Ukr
+[2026-12-13 16:36:20] RSS Ukrinform: 30 записей
+[2026-12-13 16:36:20] Пропускаю уже отправленную: Russian strike on Kherson CHP plant leaves around 
+[2026-12-13 16:36:20] Пропускаю уже отправленную: NGU Commander visits units carrying out combat mis
+[2026-12-13 16:36:20] Пропускаю уже отправленную: Zelensky says Russia fired over 80 missiles, 1,700
+[2026-12-13 16:36:20] Пропускаю уже отправленную: Russian drone hits car in Kharkiv region, killing 
+[2026-12-13 16:36:20] Пропускаю уже отправленную: Ukrainian air defenses neutralize over 8,000 Shahe
+[2026-12-13 16:36:21] RSS Euromaidan Press: 29 записей
+[2026-12-13 16:36:21] Старая новость (2026-12-11T16:25:28Z): New Russian strikes leave Kherson unable
+[2026-12-13 16:36:21] Старая новость (2026-12-11T16:20:55Z): Russian strike on a Zaporizhzhia city bu
+[2026-12-13 16:36:21] Старая новость (2026-12-11T14:52:51Z): Putin’s war math: 8,100 km² claimed, abo
+[2026-12-13 16:36:21] Старая новость (2026-12-11T14:47:09Z): Putin calls signed guarantees worthless,
+[2026-12-13 16:36:21] Старая новость (2026-12-11T14:32:55Z): Car blast in central Kyiv kills four, re
+[2026-12-13 16:36:21] Старая новость (2026-12-11T14:10:18Z): Ukraine passes 2027 budget, putting $108
+[2026-12-13 16:36:21] Старая новость (2026-12-11T14:05:43Z): Day after Russia’s top general lists bri
+[2026-12-13 16:36:21] Старая новость (2026-12-11T13:46:29Z): EU still can’t agree to open last two bl
+[2026-12-13 16:36:21] Старая новость (2026-12-11T13:41:36Z): The EU let this tanker go on a promise. 
+[2026-12-13 16:36:21] Старая новость (2026-12-11T10:50:59Z): Ukraine got 46% of its wounded soldiers 
+[2026-12-13 16:36:21] Старая новость (2026-12-11T09:20:54Z): Ukraine’s army medics want ground robots
+[2026-12-13 16:36:21] Старая новость (2026-12-11T09:15:42Z): Missile and Danish radar ready: what sti
+[2026-12-13 16:36:21] Старая новость (2026-12-10T16:45:01Z): Russia is preparing to significantly str
+[2026-12-13 16:36:21] Старая новость (2026-12-10T16:21:47Z): As drones threaten armies worldwide, US 
+[2026-12-13 16:36:21] Старая новость (2026-12-10T16:02:06Z): Russia is turning Stalin back into hero:
+[2026-12-13 16:36:21] NewsAPI (мировые про Украину): пришло 49 статей
+[2026-12-13 16:36:21] Нет фото: Russian Drone Hits Zaporizhzhia Bus, Kil
+[2026-12-13 16:36:21] Нет фото: Il G20 di Miami, Zelensky: “Il mancato i
+[2026-12-13 16:36:21] Нет фото: Russians attack public transport in Zapo
+[2026-12-13 16:36:21] Нет фото: Zelensky a Trump: 'Putin non vuole finir
+[2026-12-13 16:36:21] Нет фото: Conte ad Atreju: "Zelensky ci sta trasci
+[2026-12-13 16:36:21] Нет фото: 'Like a horror film': Ukrainian teacher 
+[2026-12-13 16:36:21] Нет фото: Conte ad Atreju: 'Da patrioti dire basta
+[2026-12-13 16:36:21] Нет фото: Belgium government collapses, PM resigns
+[2026-12-13 16:36:21] Заблокированный источник (biztoc.com): Trump says Putin agreed to a holiday cea
+[2026-12-13 16:36:21] Заблокированный источник (nypost.com): Why Putin’s greatest fear is his own tro
+[2026-12-13 16:36:21] Нет фото: „Sie produzierte Waffen für Kiew“: Sorge
+[2026-12-13 16:36:21] Заблокированный источник (biztoc.com): Zelensky: Ukraine should be at G20
+[2026-12-13 16:36:21] Заблокированный источник (biztoc.com): Zelensky: I don't know why Trump trusts 
+[2026-12-13 16:36:21] Заблокированный источник (biztoc.com): Zelensky: Putin's priority is to occupy 
+[2026-12-13 16:36:21] Заблокированный источник (biztoc.com): Costa welcomes possible holiday truce in
+[2026-12-13 16:36:21] Заблокированный источник (rt-english.com): Trump shouted at Zelensky during phone c
+[2026-12-13 16:36:21] Заблокированный источник (biztoc.com): Zelensky, EU's Costa talks US ceasefire 
+[2026-12-13 16:36:21] Заблокированный источник (yahoo.com): At least 7 dead and 1,300 injured after 
+[2026-12-13 16:36:21] Заблокированный источник (biztoc.com): Trump got his Yalta moment in Shenzhen. 
+[2026-12-13 16:36:21] Нет фото: Ukraine-Krieg: Selenskyj lädt Trump erne
+[2026-12-13 16:36:21] Нет фото: Il sindaco di Mosca: "Colpiti da oltre 6
+[2026-12-13 16:36:21] Same story twice in candidates: Russian strike on medical facility in Zaporizhzhia
+[2026-12-13 16:36:21] Same story twice in candidates: Rally held in Cherkasy in support of Ukrainian POW
+[2026-12-13 16:36:21] Same story twice in candidates: Russian attacks damage petrol stations and private
+[2026-12-13 16:36:21] Same story twice in candidates: Russian drone strikes energy facility in Ternopil 
+[2026-12-13 16:36:21] Same story twice in candidates: Russian forces seeking to expand ‘gray zone’ in Kh
+[2026-12-13 16:36:21] Same story twice in candidates: Russian attack sets warehouse ablaze in Ivano-Fran
+[2026-12-13 16:36:21] Same story twice in candidates: War update: 132 clashes on front line over past da
+[2026-12-13 16:36:21] Same story twice in candidates: Drone attacks damage heating facility in Mykolaiv 
+[2026-12-13 16:36:21] Same story twice in candidates: Russia’s war casualty toll in Ukraine up by 1,552 
+[2026-12-13 16:36:21] Same story twice in candidates: Air defenses down 80 drones as Russia attacks Ukra
+[2026-12-13 16:36:21] Same story twice in candidates: Russian forces attack Dnipropetrovsk region overni
+[2026-12-13 16:36:21] Same story twice in candidates: Russian attack damages residential buildings in Po
+[2026-12-13 16:36:21] Same story twice in candidates: Ukraine is monitoring Russian troop levels for 202
+[2026-12-13 16:36:21] Same story twice in candidates: Russian attacks on Dnipropetrovsk region leave one
+[2026-12-13 16:36:21] Украинские новости: найдено 55 после фильтрации
+[2026-12-13 16:36:24] Редакторский отбор: выбраны позиции [13, 15]
+[2026-12-13 16:36:24] NewsAPI (Харьков, все издания): пришло 1 статей
+[2026-12-13 16:36:26] RSS Ukrinform: 30 записей
+[2026-12-13 16:36:26] RSS Ukrinform: 30 записей
+[2026-12-13 16:36:26] RSS Euromaidan Press: 29 записей
+[2026-12-13 16:36:26] Заблокированный источник (biztoc.com): Russia hits 3 electrical substations in 
+[2026-12-13 16:36:26] Пропускаю уже отправленную: NGU Commander visits units carrying out combat mis
+[2026-12-13 16:36:26] Пропускаю уже отправленную: NGU Commander visits units carrying out combat mis
+[2026-12-13 16:36:26] Пропускаю уже отправленную: Russian drone hits car in Kharkiv region, killing 
+[2026-12-13 16:36:26] Старая новость (2026-12-11T16:25:28Z): New Russian strikes leave Kherson unable
+[2026-12-13 16:36:26] Старая новость (2026-12-11T16:20:55Z): Russian strike on a Zaporizhzhia city bu
+[2026-12-13 16:36:26] Старая новость (2026-12-11T14:52:51Z): Putin’s war math: 8,100 km² claimed, abo
+[2026-12-13 16:36:26] Старая новость (2026-12-11T14:47:09Z): Putin calls signed guarantees worthless,
+[2026-12-13 16:36:26] Старая новость (2026-12-11T14:32:55Z): Car blast in central Kyiv kills four, re
+[2026-12-13 16:36:26] Старая новость (2026-12-11T14:10:18Z): Ukraine passes 2027 budget, putting $108
+[2026-12-13 16:36:26] Старая новость (2026-12-11T14:05:43Z): Day after Russia’s top general lists bri
+[2026-12-13 16:36:26] Старая новость (2026-12-11T13:46:29Z): EU still can’t agree to open last two bl
+[2026-12-13 16:36:26] Старая новость (2026-12-11T13:41:36Z): The EU let this tanker go on a promise. 
+[2026-12-13 16:36:26] Старая новость (2026-12-11T10:50:59Z): Ukraine got 46% of its wounded soldiers 
+[2026-12-13 16:36:26] Старая новость (2026-12-11T09:20:54Z): Ukraine’s army medics want ground robots
+[2026-12-13 16:36:26] Старая новость (2026-12-11T09:15:42Z): Missile and Danish radar ready: what sti
+[2026-12-13 16:36:26] Старая новость (2026-12-10T16:45:01Z): Russia is preparing to significantly str
+[2026-12-13 16:36:26] Старая новость (2026-12-10T16:21:47Z): As drones threaten armies worldwide, US 
+[2026-12-13 16:36:26] Старая новость (2026-12-10T16:02:06Z): Russia is turning Stalin back into hero:
+[2026-12-13 16:36:26] Same story twice in candidates: Russian attacks damage petrol stations and private
+[2026-12-13 16:36:26] Same story twice in candidates: Russian forces seeking to expand ‘gray zone’ in Kh
+[2026-12-13 16:36:26] Харьков: найдена новость: Russian attacks damage petrol stations and private
+[2026-12-13 16:36:26] Обрабатываю: Louisiana to decide final 2 midterm House seats in Saturday  | https://apnews.com/article/louisiana-runoff-elections-house-b9fba71a11
+[2026-12-13 16:36:26] Попытка 1 (qwen/qwen3.8-27b) для: Louisiana to decide final 2 midterm Hous
+[2026-12-13 16:36:27] Успешно, получено 633 символов. Заголовок: Луизиана определит победителей в двух оставшихся округах Палаты представителей
+[2026-12-13 16:36:27] Обрабатываю: Man killed in Islamic center shooting was a volunteer at the | https://www.nbcnews.com/news/us-news/man-killed-islamic-center-shootin
+[2026-12-13 16:36:27] Полный текст получен (3000 символов)
+[2026-12-13 16:36:27] Попытка 1 (qwen/qwen3.8-27b) для: Man killed in Islamic center shooting wa
+[2026-12-13 16:36:29] Успешно, получено 940 символов. Заголовок: Погибший при стрельбе в мечети Милуоки был волонтером службы безопасности
+[2026-12-13 16:36:29] Обрабатываю: Federal prosecutors seek life sentence for Luigi Mangione, l | https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united
+[2026-12-13 16:36:29] Полный текст получен (2499 символов)
+[2026-12-13 16:36:29] Попытка 1 (qwen/qwen3.8-27b) для: Federal prosecutors seek life sentence f
+[2026-12-13 16:36:31] Успешно, получено 918 символов. Заголовок: Федеральные прокуроры требуют пожизненного срока для Луиджи Маньоне
+[2026-12-13 16:36:31] Обрабатываю: 'Just terrifying': Customers are furious about cyber inciden | https://www.businessinsider.com/principal-customers-furious-outage-loc
+[2026-12-13 16:36:31] Полный текст получен (3000 символов)
+[2026-12-13 16:36:31] Попытка 1 (qwen/qwen3.8-27b) для: 'Just terrifying': Customers are furious
+[2026-12-13 16:37:32] Успешно, получено 736 символов. Заголовок: Клиенты Principal Financial лишились доступа к пенсионным счетам из-за кибератаки
+[2026-12-13 16:37:35] Пауза 3 секунд...
+[2026-12-13 16:37:38] Пауза 3 секунд...
+[2026-12-13 16:37:42] Пауза 3 секунд...
+[2026-12-13 16:37:45] Обрабатываю: Russian attacks cause power outages in nine Ukrainian region | https://www.ukrinform.net/rubric-economy/4194735-russian-attacks-cause
+[2026-12-13 16:37:46] Полный текст получен (1043 символов)
+[2026-12-13 16:37:46] Попытка 1 (qwen/qwen3.8-27b) для: Russian attacks cause power outages in n
+[2026-12-13 16:37:47] Успешно, получено 660 символов. Заголовок: Удары России оставили без света девять регионов Украины
+[2026-12-13 16:37:47] Обрабатываю: Transit of Ukrainian agricultural products through Poland se | https://www.ukrinform.net/rubric-economy/4194714-transit-of-ukrainian-
+[2026-12-13 16:37:48] Полный текст получен (3000 символов)
+[2026-12-13 16:37:48] Попытка 1 (qwen/qwen3.8-27b) для: Transit of Ukrainian agricultural produc
+[2026-12-13 16:37:49] Успешно, получено 1260 символов. Заголовок: Транзит украинской аграрной продукции через Польшу выгоден обеим странам
+[2026-12-13 16:37:49] Обрабатываю: Russian attacks damage petrol stations and private homes in  | https://www.ukrinform.net/rubric-ato/4194741-russian-attacks-damage-pe
+[2026-12-13 16:37:50] Полный текст получен (1126 символов)
+[2026-12-13 16:37:50] Попытка 1 (qwen/qwen3.8-27b) для: Russian attacks damage petrol stations a
+[2026-12-13 16:38:51] Успешно, получено 597 символов. Заголовок: Взрывы от ударов по Харьковской области повредили АЗС и частные дома
+[2026-12-13 16:38:54] Пауза 3 секунд...
+[2026-12-13 16:38:57] Пауза 3 секунд...
+[2026-12-13 16:39:01] === Блок morning завершён ===
