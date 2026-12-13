@@ -4,6 +4,8 @@ Results go only to the Actions log.
 Tasks (env LAB_TASK):
   info     - channel title and public username, Groq models available now
   compare  - translate sample articles with several prompt/model variants
+  compare2 - prompt v3, Qwen vs gpt-oss
+  regen    - rewrite published articles with the bot's current pipeline
 """
 import os
 import sys
@@ -39,6 +41,8 @@ if __name__ == "__main__":
         import lab_compare  # noqa: F401  (runs the comparison on import)
     elif TASK == "compare2":
         import lab_compare2  # noqa: F401
+    elif TASK == "regen":
+        import lab_regen  # noqa: F401
     else:
         print("unknown task", TASK)
         sys.exit(1)

@@ -134,7 +134,7 @@ PR_URL_PARTS = ["/press-release", "/pressrelease", "/earnings-call", "/press_rel
 # фото относятся только к верхнему обновлению.
 LIVE_URL_PARTS = [
     "/liveblog/", "/newsblogs/", "/live-updates/", "/live-news/",
-    "/live-blog/", "/liveupdates/", "/live/",
+    "/live-blog/", "/liveupdates/", "/live/", "/livecoverage/",
 ]
 
 LIVE_TITLE_PARTS = [
@@ -149,8 +149,12 @@ BLOCKED_NAME_PARTS = ["sputnik", "tass", "ria novosti", "russia today"]
 BLOCKED_TLDS = (".ru", ".su", ".by")
 BLOCKED_EXACT_NAMES = {"rt", "rt.com", "rt english", "rt news"}
 
-# Not news: job ads, event calendars, scientific papers, forum posts
-LISTING_URL_PARTS = ["/vacancies/", "/vacancy/", "/careers/", "/calendar/"]
+# Not news: job ads, event calendars, scientific papers, forum posts.
+# Video pages give only a caption and player text: "включите JavaScript" from
+# a BBC video page got into the channel in December 2026. Nature research
+# papers have /articles/s4..., Nature news stories have /articles/d4...
+LISTING_URL_PARTS = ["/vacancies/", "/vacancy/", "/careers/", "/calendar/",
+                     "/video/", "/videos/", "/av/", "nature.com/articles/s"]
 NON_NEWS_TITLE_PREFIXES = ("show hn", "ask hn", "tell hn")
 
 # Украинские издания читаются напрямую через RSS. Через NewsAPI их не достать:
@@ -761,6 +765,39 @@ def text_matches_title(text, title):
     return hits / len(words) >= 0.4
 
 
+# Page lines that are not part of the story: photo credits, "read also" links,
+# subscription prompts. "Фотографии можно приобрести у Ukrinform" and
+# "Иллюстрацию предоставила ГСЧС" got into published texts from such lines.
+SOURCE_CREDIT = re.compile(
+    r"\b(photo|photos|image|illustration|video)\b.{0,40}\b(by|credit|courtesy|getty|"
+    r"reuters|ap|afp|epa|shutterstock|ukrinform|purchased?)\b|getty images|ap photo|"
+    r"reuters/|afp via|can be purchased|available for purchase|all rights reserved|"
+    r"©|^(photo|video|image)\s*:",
+    re.IGNORECASE)
+SOURCE_SERVICE = re.compile(
+    r"^(read (more|also)|also read|related|see also)\b|subscribe|sign up|newsletter|"
+    r"advertisement|to play this video|javascript|click here|follow us|share this|"
+    r"copy link",
+    re.IGNORECASE)
+
+
+def clean_source_text(text):
+    """Drop service lines of the page and keep the story itself"""
+    kept = []
+    for para in text.split("\n"):
+        p = para.strip()
+        if not p:
+            continue
+        if len(p) < 300 and SOURCE_CREDIT.search(p):
+            continue
+        if len(p) < 120 and SOURCE_SERVICE.search(p):
+            continue
+        if re.match(r"(?i)(read (more|also)|also read)\b", p):
+            continue
+        kept.append(p)
+    return "\n".join(kept)
+
+
 def fetch_article_text(url, title=""):
     """Скачиваем полный текст статьи. Если не получилось или текст не про эту
     новость, вернём None и анализ пойдёт по краткому описанию из NewsAPI."""
@@ -777,6 +814,8 @@ def fetch_article_text(url, title=""):
         if resp.status_code != 200:
             return None
         text = trafilatura.extract(resp.text, include_comments=False, include_tables=False)
+        if text:
+            text = clean_source_text(text)
         if not text or len(text) <= 300:
             return None
         text = text[:3000]
@@ -958,28 +997,37 @@ def build_news_prompt(title, description, full_text, source_name, date_str, plac
         material = f"Описание статьи: {description}"
         size = "2 или 3 предложения"
 
-    return f"""Ты опытный редактор русскоязычного новостного издания. По материалам англоязычной статьи напиши новость на русском языке так, как её с самого начала написал бы носитель языка: естественный порядок слов, живые русские обороты, никаких калек с английского.
+    # Prompt v4 (13.12.2026): the glossary, editorial rules and mistakes below
+    # come from proofreading all 329 posts of 01-13.12.2026 (1968 mistakes)
+    return f"""Ты опытный редактор русскоязычного новостного издания для украинской аудитории. По материалам англоязычной статьи напиши новость на русском языке так, как её с самого начала написал бы носитель языка: естественный порядок слов, живые русские обороты, никаких калек с английского.
 
 Заголовок статьи: {title}
 {material}
 Источник: {source_name}
+Сегодня {today_str}.
 
-Главное правило: только факты из статьи. Ничего не добавляй от себя: ни мер помощи, ни сроков, ни последствий, ни оценок, которых в статье нет. Если фактов мало, пиши коротко.
+Главное правило: только факты из статьи. Ничего не добавляй от себя: ни мер помощи, ни сроков, ни последствий, ни оценок, ни цифр, которых в статье нет. Если фактов мало, пиши коротко. Должности, партии и звания людей бери только из статьи и по памяти их не дописывай (Дональд Трамп сейчас действующий президент США). Подписи к фото, ссылки «читайте также» и служебные строки сайта в текст не переноси. О самой статье не пиши («в статье не указано», «источник не уточняет»): чего нет, того просто не упоминай.
+
+Редакционные правила:
+- война России против Украины называется войной, а не «конфликтом»; оккупированные территории Украины не называй российскими;
+- заявления Минобороны РФ и других российских властей подавай только как заявления российской стороны;
+- слово «отечественный» не используй, называй страну.
+
+Названия и термины (так правильно): АНБ, ФБР, ЦРУ; Корпус стражей исламской революции (КСИР); Ормузский пролив; Министерство торговли США; госсекретарь США; Офис президента Украины; Главное управление разведки Минобороны Украины (ГУР); ГСЧС; Верховная Рада; преступления против человечности; показания (testimony); засекреченные и несекретные материалы (classified, unclassified); временный закон о финансировании (stopgap bill); шатдаун (government shutdown); ИИ, а не AI; афтершоки; магнитуда без слова «балл». Иностранные имена пиши в принятой русской передаче, украинские имена и города в русской форме: Александр, Сергей, Андрей, Кирилл; Волчанск, Купянск, Оскол, Алёшки, Орехов. Названия агентств склоняй: «по данным Укринформа».
+
+Числа: «26 тысяч» и «2 млн», а не «26 000»; «1500» без пробела; «700 млн долларов», а не «$700 млн»; десятичная запятая (0,86); диапазоны словами («от 4,5 до 5%»); мили, футы и фунты переводи в километры, метры и килограммы.
 
 Типичные ошибки, которых не должно быть (слева неправильно, справа правильно):
-- «лишил теплом» → «оставил без тепла» или «лишил тепла»
+- «лишил теплом» → «оставил без тепла»; «лишили электроэнергией» → «оставили без света»
 - «экстренная кесарева сечение» → «экстренное кесарево сечение»
-- «в зоне техногенного ЧС» → «техногенная ЧС» (ЧС женского рода)
-- «искусственная чрезвычайная ситуация» (man-made emergency) → «чрезвычайная ситуация техногенного характера»
 - «погибли среди девяти погибших» → «оказались среди девяти погибших»
-- «палатный вариант законопроекта» → «вариант Палаты представителей»
+- «палатный вариант законопроекта» → «вариант Палаты представителей»; «штатные власти» → «власти штатов»
 - «дрон сбил человека» → «удар дрона убил человека»
-- «заявила о затронутости клиентов» → «сообщила, что пострадали клиенты»
-- «26 000 жителей», «двадцати шести тысяч» → «около 26 тысяч жителей»
+- «вспыхнул пожар, унеся жизни» → «при пожаре погибли»: деепричастие только к тому же подлежащему
 - «был атакован», «является», «осуществляет» → простые активные глаголы
-- английские слова в тексте («congressional races») → только русские слова, кроме названий компаний и брендов
-- «тётя погибшей» о погибшем мужчине → «тётя погибшего»: род всегда согласуй с полом человека
-- «Пидвисоке», «Лозова» (транслит с украинского) → «Подвысокое», «Лозовая»: принятое русское написание
+- «тётя погибшей» о погибшем мужчине → «тётя погибшего»: род согласуй с полом человека; одну организацию во всём тексте называй в одном роде
+- «шесть получили ранения» → «шестеро получили ранения»
+- английские слова в тексте («congressional races», «sanity checks») → только русские слова, кроме названий компаний и продуктов
 Перед ответом перечитай каждое предложение и проверь падежи, род, согласование и управление глаголов.
 
 {place_hint}
@@ -988,9 +1036,9 @@ def build_news_prompt(title, description, full_text, source_name, date_str, plac
 
 Короткий точный заголовок с главным фактом (и цифрой, если она есть), как в качественном русскоязычном издании, без кавычек
 
-Суть: {date_str}. Затем {size} по фактам статьи: кто, что, где, когда, цифры.
+Суть: {date_str}. Затем {size} по фактам статьи: кто, что, где, когда, цифры. Первое предложение не повторяет заголовок слово в слово. Каждое предложение не длиннее 30 слов. Слова «сегодня», «вчера» и дни недели не используй: дата уже стоит в начале.
 
-Прогноз: 1 или 2 предложения о реалистичных последствиях, прямо вытекающих из фактов. Без фантазий.
+Прогноз: 1 или 2 предложения о последствиях самого события, которые прямо следуют из статьи. Рынки, акции, инвесторов, курсы валют, цены на нефть и энергоносители и санкции упоминай, только если новость сама о них. Без фантазий.
 
 Весь ответ не длиннее 2000 символов. Никаких звёздочек и разметки. Тире не используй: вместо него запятая или двоеточие."""
 
@@ -1018,6 +1066,212 @@ def write_news(prompt, model):
     return re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()
 
 
+# ── Russian text polishing: mechanical fixes that need no model ──
+# Proofreading of all 329 posts of 01-13.12.2026 found 1968 mistakes, many of
+# them mechanical and repeated; those are fixed here in code.
+
+# Latin letters that look like Cyrillic ones inside Russian words
+# ("Конгресcионного" with a Latin c) and the other way round
+_LAT_TO_CYR = str.maketrans("aceopxyABCEHKMOPTX", "асеорхуАВСЕНКМОРТХ")
+_CYR_TO_LAT = str.maketrans("асеорхуАВСЕНКМОРТХ", "aceopxyABCEHKMOPTX")
+_LAT_HOMOGLYPHS = set("aceopxyABCEHKMOPTX")
+_CYR_HOMOGLYPHS = set("асеорхуАВСЕНКМОРТХ")
+
+# Agencies that have a settled Russian name
+AGENCY_NAMES = {
+    "NSA": "АНБ", "FBI": "ФБР", "CIA": "ЦРУ", "NATO": "НАТО", "NASA": "НАСА",
+    "IAEA": "МАГАТЭ", "IMF": "МВФ", "WHO": "ВОЗ", "EU": "ЕС",
+}
+
+# Ukrainian spellings that end up in Russian text, with their Russian forms.
+# A pattern covers the stem, so the case ending after it stays as it was.
+UKRAINIAN_FORMS = [
+    (r"\bОлександр", "Александр"), (r"\bОлексій", "Алексей"), (r"\bОлексія", "Алексея"),
+    (r"\bАндрій\b", "Андрей"), (r"\bАндрія\b", "Андрея"), (r"\bАндрію\b", "Андрею"),
+    (r"\bАндрий\b", "Андрей"), (r"\bАндрия\b", "Андрея"),
+    (r"\bСергій\b", "Сергей"), (r"\bСергія\b", "Сергея"), (r"\bСергію\b", "Сергею"),
+    (r"\bКирило\b", "Кирилл"), (r"\bКырило\b", "Кирилл"), (r"\bКирила\b", "Кирилла"),
+    (r"\bКорецьк", "Корецк"), (r"\bКоретск", "Корецк"), (r"\bСибіг", "Сибиг"),
+    (r"\bСинєгубов", "Синегубов"),
+    (r"\bУкрінформ", "Укринформ"), (r"\bUkrinform\b", "Укринформ"), (r"\bУкрИнформ", "Укринформ"),
+    (r"\bУкренерго", "Укрэнерго"),
+    (r"\bВовчанськ", "Волчанск"), (r"\bВовчанск", "Волчанск"),
+    (r"\bОск[іи]ль?(?=[ауеом]?\b)", "Оскол"),
+    (r"\bКостянтин[іо]вк", "Константиновк"), (r"\bПокровськ", "Покровск"),
+    (r"\bКупянськ", "Купянск"), (r"\bСловянськ", "Славянск"), (r"\bКраматорськ", "Краматорск"),
+    (r"\bОлешк", "Алёшк"), (r"\bОрихов", "Орехов"), (r"\bСелидове\b", "Селидово"),
+    (r"\bИзыум", "Изюм"), (r"\bОлекс?андри[еї]вк", "Александровк"),
+]
+
+_HORMUZ = {"": "Ормузский пролив", "а": "Ормузского пролива", "е": "Ормузском проливе",
+           "ом": "Ормузским проливом", "у": "Ормузскому проливу"}
+_AGENCY_CASE = {"ое": "Агентство", "ого": "Агентства", "ому": "Агентству", "ым": "Агентством"}
+
+_NUM_SEP = "[   ]"
+_CONS = "бвгджзклмнпрстфхцчшщ"
+
+
+def _fix_mixed_word(match):
+    word = match.group(0)
+    cyr = sum(1 for c in word if "Ѐ" <= c <= "ӿ")
+    lat = sum(1 for c in word if c.isascii() and c.isalpha())
+    if cyr >= lat and all(c in _LAT_HOMOGLYPHS for c in word if c.isascii() and c.isalpha()):
+        return word.translate(_LAT_TO_CYR)
+    if lat > cyr and all(c in _CYR_HOMOGLYPHS for c in word if "Ѐ" <= c <= "ӿ"):
+        return word.translate(_CYR_TO_LAT)
+    return word
+
+
+def mixed_script_words(text):
+    """Words that still mix Latin and Cyrillic letters after polishing"""
+    return [w for w in re.findall(r"[A-Za-zА-Яа-яЁё]+", text)
+            if re.search(r"[A-Za-z]", w) and re.search(r"[А-Яа-яЁё]", w)]
+
+
+def _ai_to_russian(text):
+    """AI becomes ИИ in Russian context; brand names like "Moonshot AI" stay"""
+    def repl(m):
+        before = text[max(0, m.start() - 20):m.start()]
+        after = text[m.end():m.end() + 3]
+        brand = re.search(r"[A-Za-z][A-Za-z0-9]*\s$", before)
+        if brand and not re.match(r"-[А-Яа-яЁё]", after):
+            return m.group(0)
+        # Latin compounds such as AI-RAN are terms and stay as they are
+        if re.match(r"-[A-Za-z]", after):
+            return m.group(0)
+        return "ИИ"
+    return re.sub(r"(?<![A-Za-z0-9])AI(?![A-Za-z0-9])", repl, text)
+
+
+def polish_russian(text):
+    text = text.replace("‑", "-")
+    text = re.sub(r"[A-Za-zА-Яа-яЁё]+", _fix_mixed_word, text)
+    text = _ai_to_russian(text)
+    for eng, rus in AGENCY_NAMES.items():
+        text = re.sub(rf"(?<![A-Za-z]){eng}(?![A-Za-z])", rus, text)
+    for pattern, russian in UKRAINIAN_FORMS:
+        text = re.sub(pattern, russian, text)
+    text = re.sub(r"\b(данным|сообщению|сообщениям|сведениям|информации) Укринформ\b(?!а)",
+                  r"\1 Укринформа", text)
+    text = re.sub(r"\bпролив(а|е|ом|у)? Хормуз\b", lambda m: _HORMUZ[m.group(1) or ""], text)
+    text = re.sub(r"\bзаливе Хормуз\b", "Ормузском проливе", text)
+    text = re.sub(r"\bзалив Хормуз\b", "Ормузский пролив", text)
+    text = re.sub(r"\bНациональн(ое|ого|ому|ым) агентств[оау]м? безопасности",
+                  lambda m: f"{_AGENCY_CASE[m.group(1)]} национальной безопасности", text)
+    # Round numbers the way Russian news writes them
+    text = re.sub(rf"(?<![\d,.])(\d{{1,3}}){_NUM_SEP}000{_NUM_SEP}000(?![\d]|{_NUM_SEP}\d)", r"\1 млн", text)
+    text = re.sub(rf"(?<![\d,.])(\d{{1,3}}){_NUM_SEP}000(?![\d]|{_NUM_SEP}\d)", r"\1 тыс.", text)
+    # Four-digit numbers are written without a space: 1738, not 1 738
+    text = re.sub(rf"(?<![\d,.])(?<!\d[   ])(\d){_NUM_SEP}(\d{{3}})(?![\d]|{_NUM_SEP}\d)",
+                  r"\1\2", text)
+    # "$700 млн" -> "700 млн долларов"
+    text = re.sub(r"\$\s?(\d[\d.,]*)\s?(тыс\.|млн|млрд|трлн)(?![-А-Яа-я])", r"\1 \2 долларов", text)
+    # "26 000." at the end of a sentence became "26 тыс.." above
+    text = text.replace("тыс..", "тыс.")
+    # Prepositions: "о ужесточении" -> "об ужесточении",
+    # "в внешней" -> "во внешней", "с Швецией" -> "со Швецией"
+    text = re.sub(r"(?<![А-Яа-яЁё])([оО]) (?=[аиоуэыАИОУЭЫ])", r"\1б ", text)
+    text = re.sub(rf"(?<![А-Яа-яЁё])([вВ]) (?=[вфВФ][{_CONS}])", r"\1о ", text)
+    text = re.sub(rf"(?<![А-Яа-яЁё])([сС]) (?=[сзшжСЗШЖ][{_CONS}])", r"\1о ", text)
+    return text
+
+
+def finish_paragraphs(body):
+    """Each section ends with a full stop; the long dash goes away"""
+    body = body.replace(" \u2014 ", ", ").replace("\u2014", ", ")
+    out = []
+    for para in body.split("\n\n"):
+        para = para.rstrip()
+        if para and para[-1] not in ".!?…»\")":
+            para += "."
+        out.append(para)
+    return "\n\n".join(out)
+
+
+# ── Checks of the finished text ──
+# Hard problems: the text must not be published as it is.
+# Soft problems: the text is rewritten, and if the problem stays, the best
+# version is published (the mechanical fixes above have been applied anyway).
+
+META_TALK = re.compile(
+    r"\b(стать[яеи]|материал\w*|источник\w*) не (указ|уточн|сообщ|привод|содерж|раскрыв|называ|говор)|"
+    r"\bв (статье|материале|источнике) не (указ|уточн|сообщ|привод|содерж|раскрыв|называ|говор)|"
+    r"возможно,? более корректно|цитатн\w+ фрагмент",
+    re.IGNORECASE)
+PAGE_JUNK = re.compile(
+    r"можно (приобрести|купить)|javascript|иллюстраци\w* предостав|фото\w*\s*:|getty|"
+    r"подписывайтесь|читайте также",
+    re.IGNORECASE)
+UKRAINIAN_LETTERS = re.compile(r"[іїєґІЇЄҐ]")
+# Template tails of the forecast: markets, investors, currencies, oil prices
+MARKET_WORDS = re.compile(
+    r"\bрын(ок|ка|ке|ки|ков|кам|ках|ком)\b|инвестор|котировк|волатильн|облигаци|"
+    r"\bакци(й|и|ям|ях) (компаний|производителей|технологических|оборонных|энергетических)|"
+    r"\bкурс\w* (евро|доллара|гривны|валют|шекеля|рубля)|"
+    r"\bцен\w* на (нефть|газ|энергоносители|топливо)",
+    re.IGNORECASE)
+LONG_SENTENCE_WORDS = 45
+
+
+def split_news(raw):
+    """(headline, body) from the model answer, or None when the structure is broken"""
+    lines = [l.strip() for l in raw.split("\n") if l.strip()]
+    # Only the meaningful part is required: the "Суть:" label is
+    # sometimes left out of a correct text and is added here
+    if len(raw) < 150 or "Прогноз" not in raw or len(lines) < 3:
+        return None
+    title_ru = re.sub(r"^(Заголовок|Первая строка)\s*:\s*", "", lines[0]).strip()
+    if not title_ru or len(title_ru) > 250:
+        return None
+    body_lines = lines[1:]
+    if not body_lines[0].lower().startswith("суть"):
+        body_lines[0] = f"Суть: {body_lines[0]}"
+    return title_ru, "\n\n".join(body_lines)
+
+
+def text_problems(title_ru, body, georgia=""):
+    """Two lists of instructions for the rewrite: hard and soft problems"""
+    text = f"{title_ru}\n{body}"
+    hard, soft = [], []
+
+    if META_TALK.search(text):
+        hard.append("Убери рассуждения о статье и источнике («в статье не указано» и подобные): "
+                    "пиши только факты, а чего нет, того не упоминай.")
+    if PAGE_JUNK.search(text):
+        hard.append("Убери служебные строки сайта: подписи к фото, предложения купить фото, "
+                    "«читайте также».")
+    if UKRAINIAN_LETTERS.search(text):
+        hard.append("В тексте есть украинские буквы (і, ї, є, ґ): пиши имена и названия по-русски.")
+    mixed = mixed_script_words(text)
+    if mixed:
+        hard.append(f"В словах {', '.join(mixed[:5])} смешаны латинские и русские буквы: "
+                    "напиши их целиком по-русски или целиком латиницей.")
+    if body.count("Прогноз") > 1:
+        hard.append("Раздел «Прогноз:» должен быть один.")
+    if georgia == "state" and re.search(r"\b(грузи[яиюей]|грузин)", text, re.IGNORECASE):
+        hard.append("В этой новости Georgia это американский штат Джорджия, а не страна Грузия.")
+
+    leftovers = sorted(set(re.findall(r"\b[a-z]{3,}\b", text)))
+    if leftovers:
+        soft.append(f"В тексте остались английские слова: {', '.join(leftovers[:8])}. "
+                    "Замени их русскими.")
+    if "\u2014" in text:
+        soft.append("Тире не используй: перестрой фразу, поставь запятую или двоеточие.")
+    if re.search(r"\bотечественн", text, re.IGNORECASE):
+        soft.append("Слово «отечественный» не используй: назови страну.")
+
+    sut, _, forecast = body.partition("Прогноз")
+    if MARKET_WORDS.search(forecast) and not MARKET_WORDS.search(f"{title_ru} {sut}"):
+        soft.append("В прогнозе появились рынки, инвесторы, курсы или цены, о которых в новости "
+                    "ничего нет. Напиши прогноз о последствиях самого события.")
+
+    sentences = re.split(r"(?<=[.!?…])\s+", re.sub(r"^Суть:\s*\d{2}\.\d{2}\.\d{4}\.\s*", "", body))
+    if any(len(s.split()) > LONG_SENTENCE_WORDS for s in sentences):
+        soft.append("Есть слишком длинное предложение, склеенное запятыми: "
+                    "разбей его на несколько коротких.")
+    return hard, soft
+
+
 def analyze(title, description, source_name, published_at=None, article_url=None):
     """Returns (Russian headline, text) or None when writing failed.
     On None the article is skipped and not marked as used."""
@@ -1042,54 +1296,40 @@ def analyze(title, description, source_name, published_at=None, article_url=None
 
     prompt = build_news_prompt(title, description, full_text, source_name, date_str, place_hint)
 
-    # Two tries with the writer model, the third with the fallback one
+    # Three tries with the writer model, the fourth with the fallback one.
+    # A text with soft problems is rewritten with the list of problems; from
+    # the third try on, the best version so far is taken.
+    models = [WRITER_MODEL, WRITER_MODEL, WRITER_MODEL, GROQ_MODEL]
     feedback = ""
-    for attempt, model in enumerate([WRITER_MODEL, WRITER_MODEL, GROQ_MODEL], 1):
+    candidates = []  # (number of soft problems, headline, body)
+    for attempt, model in enumerate(models, 1):
         try:
             log(f"Попытка {attempt} ({model}) для: {title[:40]}")
             raw = clean_model_output(write_news(prompt + feedback, model))
-            lines = [l.strip() for l in raw.split("\n") if l.strip()]
-
-            # Only the meaningful part is required: the "Суть:" label is
-            # sometimes left out of a correct text and is added below
-            if len(raw) < 150 or "Прогноз" not in raw or len(lines) < 3:
+            parsed = split_news(raw)
+            if not parsed:
                 preview = " ".join(raw.split())[:200]
                 log(f"Ответ модели без нужной структуры ({len(raw)} символов): {preview}")
                 time.sleep(5)
                 continue
 
-            # Untranslated English left in the text ("congressional races"):
-            # all-lowercase Latin words, since names and brands are capitalised
-            leftovers = sorted(set(re.findall(r"\b[a-z]{3,}\b", raw)))
-            if leftovers and attempt < 3:
-                log(f"English words left in the text: {', '.join(leftovers[:5])}, rewriting")
-                feedback = ("\n\nВ прошлой версии текста остались английские слова: "
-                            f"{', '.join(leftovers[:8])}. Замени их русскими.")
+            title_ru, body = parsed
+            title_ru = polish_russian(title_ru).rstrip(". ")
+            body = polish_russian(body)
+            hard, soft = text_problems(title_ru, body, georgia)
+            if hard:
+                log(f"Text rejected: {' | '.join(p[:60] for p in hard)}")
+                feedback = "\n\nВ прошлой версии были ошибки. Исправь:\n- " + "\n- ".join(hard + soft)
                 time.sleep(5)
                 continue
 
-            # The US state must not turn into the country in the translation
-            if georgia == "state" and re.search(r"\b(грузи[яиюей]|грузин)", raw, re.IGNORECASE):
-                log("Georgia the state was translated as the country, rewriting")
+            candidates.append((len(soft), title_ru, body))
+            if soft and attempt < 3:
+                log(f"Text to rewrite: {' | '.join(p[:60] for p in soft)}")
+                feedback = "\n\nВ прошлой версии были ошибки. Исправь:\n- " + "\n- ".join(soft)
                 time.sleep(5)
                 continue
-
-            title_ru = re.sub(r"^(Заголовок|Первая строка)\s*:\s*", "", lines[0]).strip()
-            body_lines = lines[1:]
-            if body_lines and not body_lines[0].lower().startswith("суть"):
-                body_lines[0] = f"Суть: {body_lines[0]}"
-            body = "\n\n".join(body_lines)
-
-            if not title_ru or len(title_ru) > 250:
-                log("Заголовок не распознан, пробую ещё раз")
-                time.sleep(5)
-                continue
-
-            log(f"Успешно, получено {len(body)} символов. Заголовок: {title_ru}")
-            if TEST_MODE:
-                # Full text only in the run output, for proofreading tests
-                print(f"=== TEXT ===\n{title_ru}\n\n{body}\n=== END ===")
-            return title_ru, body
+            break
 
         except Exception as e:
             error = str(e)
@@ -1101,8 +1341,19 @@ def analyze(title, description, source_name, published_at=None, article_url=None
             else:
                 time.sleep(10)
 
-    log(f"Анализ не удался, статья пропущена: {title[:60]}")
-    return None
+    if not candidates:
+        log(f"Анализ не удался, статья пропущена: {title[:60]}")
+        return None
+
+    problems, title_ru, body = min(candidates, key=lambda c: c[0])
+    if problems:
+        log(f"Best version taken, soft problems left: {problems}")
+    body = finish_paragraphs(body)
+    log(f"Успешно, получено {len(body)} символов. Заголовок: {title_ru}")
+    if TEST_MODE:
+        # Full text only in the run output, for proofreading tests
+        print(f"=== TEXT ===\n{title_ru}\n\n{body}\n=== END ===")
+    return title_ru, body
 
 
 def smart_truncate(text, max_len):
