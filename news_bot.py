@@ -921,9 +921,104 @@ def georgia_context(text):
     return ""
 
 
+# Lab comparison on 13.12.2026: gpt-oss wrote "лишила теплом" even when the
+# prompt named that exact mistake, lost the required labels, left English
+# words in the text and invented facts to fill the sentence count. Qwen wrote
+# natural Russian and kept to the facts. gpt-oss stays the fallback writer.
+WRITER_MODEL = "qwen/qwen3.8-27b"
+
+# Groq lets Qwen produce at most 1000 output tokens per minute, and a block
+# prepares all its texts back to back, so writer calls are paced
+WRITER_TOKENS_PER_MIN = 950
+WRITER_TOKENS_PER_CALL = 450
+_writer_usage = []
+
+
+def pace_writer():
+    while True:
+        cutoff = time.time() - 60
+        _writer_usage[:] = [(t, n) for t, n in _writer_usage if t > cutoff]
+        if sum(n for _, n in _writer_usage) + WRITER_TOKENS_PER_CALL <= WRITER_TOKENS_PER_MIN:
+            return
+        time.sleep(5)
+
+
+def build_news_prompt(title, description, full_text, source_name, date_str, place_hint):
+    if full_text:
+        material = (
+            f"Текст статьи (может быть обрезан):\n{full_text}\n\n"
+            "Пиши строго про то событие, которое названо в заголовке статьи. "
+            "Посторонние события из текста не упоминай."
+        )
+        n = len(full_text)
+        size = ("от 3 до 4 предложений" if n < 1200 else
+                "от 4 до 6 предложений" if n < 2200 else
+                "от 6 до 8 предложений")
+    else:
+        material = f"Описание статьи: {description}"
+        size = "2 или 3 предложения"
+
+    return f"""Ты опытный редактор русскоязычного новостного издания. По материалам англоязычной статьи напиши новость на русском языке так, как её с самого начала написал бы носитель языка: естественный порядок слов, живые русские обороты, никаких калек с английского.
+
+Заголовок статьи: {title}
+{material}
+Источник: {source_name}
+
+Главное правило: только факты из статьи. Ничего не добавляй от себя: ни мер помощи, ни сроков, ни последствий, ни оценок, которых в статье нет. Если фактов мало, пиши коротко.
+
+Типичные ошибки, которых не должно быть (слева неправильно, справа правильно):
+- «лишил теплом» → «оставил без тепла» или «лишил тепла»
+- «экстренная кесарева сечение» → «экстренное кесарево сечение»
+- «в зоне техногенного ЧС» → «техногенная ЧС» (ЧС женского рода)
+- «искусственная чрезвычайная ситуация» (man-made emergency) → «чрезвычайная ситуация техногенного характера»
+- «погибли среди девяти погибших» → «оказались среди девяти погибших»
+- «палатный вариант законопроекта» → «вариант Палаты представителей»
+- «дрон сбил человека» → «удар дрона убил человека»
+- «заявила о затронутости клиентов» → «сообщила, что пострадали клиенты»
+- «26 000 жителей», «двадцати шести тысяч» → «около 26 тысяч жителей»
+- «был атакован», «является», «осуществляет» → простые активные глаголы
+- английские слова в тексте → только русские слова, кроме названий компаний и брендов
+Перед ответом перечитай каждое предложение и проверь падежи, род, согласование и управление глаголов.
+
+{place_hint}
+
+Ответ строго из трёх частей через пустую строку, без слова «Заголовок»:
+
+Короткий точный заголовок с главным фактом (и цифрой, если она есть), как в качественном русскоязычном издании, без кавычек
+
+Суть: {date_str}. Затем {size} по фактам статьи: кто, что, где, когда, цифры.
+
+Прогноз: 1 или 2 предложения о реалистичных последствиях, прямо вытекающих из фактов. Без фантазий.
+
+Весь ответ не длиннее 2000 символов. Никаких звёздочек и разметки. Тире не используй: вместо него запятая или двоеточие."""
+
+
+def write_news(prompt, model):
+    if model == WRITER_MODEL:
+        pace_writer()
+        response = client.chat.completions.create(
+            model=model,
+            messages=[{"role": "user", "content": prompt}],
+            max_completion_tokens=1000,
+            temperature=0.3,
+            extra_body={"reasoning_effort": "none"},
+        )
+        used = getattr(response.usage, "completion_tokens", None) or WRITER_TOKENS_PER_CALL
+        _writer_usage.append((time.time(), used))
+    else:
+        response = client.chat.completions.create(
+            model=model,
+            messages=[{"role": "user", "content": prompt}],
+            max_completion_tokens=2500,
+            temperature=0.4,
+        )
+    text = response.choices[0].message.content or ""
+    return re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()
+
+
 def analyze(title, description, source_name, published_at=None, article_url=None):
-    """Возвращает (заголовок_ру, текст) или None, если анализ не удался.
-    При None статья не публикуется и не считается использованной."""
+    """Returns (Russian headline, text) or None when writing failed.
+    On None the article is skipped and not marked as used."""
     date_str = today_str
     if published_at:
         pub_date = parse_published(published_at)
@@ -931,23 +1026,8 @@ def analyze(title, description, source_name, published_at=None, article_url=None
             date_str = pub_date.astimezone(KYIV_TZ).strftime("%d.%m.%Y")
 
     full_text = fetch_article_text(article_url, title) if article_url else None
-
     if full_text:
-        material = (
-            f"Полный текст статьи (может быть обрезан):\n{full_text}\n\n"
-            "ВАЖНО: пиши строго про то событие, которое названо в заголовке. "
-            "Если в тексте попались посторонние события, не относящиеся к "
-            "заголовку, полностью игнорируй их."
-        )
-        size_rule = ("Суть: начни с даты \"{d}.\" затем напиши 7-9 содержательных предложений, "
-                     "которые полностью раскрывают новость по фактам из статьи.").format(d=date_str)
-        limit_rule = "Весь ответ не длиннее 2200 символов."
         log(f"Полный текст получен ({len(full_text)} символов)")
-    else:
-        material = f"Описание: {description}"
-        size_rule = ("Суть: начни с даты \"{d}.\" затем напиши 5-6 содержательных предложений "
-                     "строго по фактам из описания, без воды и домыслов.").format(d=date_str)
-        limit_rule = "Весь ответ не длиннее 1200 символов."
 
     georgia = georgia_context(f"{title} {description} {full_text or ''}")
     place_hint = PLACE_RULE
@@ -958,50 +1038,18 @@ def analyze(title, description, source_name, published_at=None, article_url=None
     elif georgia == "country":
         place_hint += " В ЭТОЙ новости Georgia это страна на Кавказе, по-русски «Грузия»."
 
-    prompt = f"""Вот новость на английском языке.
-Заголовок: {title}
-{material}
-Источник: {source_name}
-Дата публикации: {date_str}
+    prompt = build_news_prompt(title, description, full_text, source_name, date_str, place_hint)
 
-Напиши ответ на русском языке строго в таком формате: три блока, разделённые пустой строкой.
-
-Первая строка: литературный перевод заголовка на русский язык. Передавай смысл точно и красиво, избегай дословного перевода если он звучит неестественно. Заголовок должен читаться как заголовок качественного русскоязычного издания. Без кавычек, без слова "Заголовок".
-
-{size_rule} Указывай конкретные имена людей, названия стран, организаций, цифры и факты. Пиши живым литературным языком как журналист качественного издания. Не домысливай: только то, что есть в материале.
-
-{place_hint}
-
-Прогноз: напиши 2-3 конкретных и обоснованных предложения о возможных последствиях этого события для стран, людей, рынков или политики. Прогноз должен быть логически связан с фактами и звучать профессионально.
-
-{limit_rule} Никаких звёздочек и никакой разметки. Тире не использовать, вместо него запятая или двоеточие.
-
-Соблюдай точный шаблон ответа, слова "Суть:" и "Прогноз:" обязательны:
-
-Литературный заголовок новости
-
-Суть: {date_str}. Первое предложение. Второе предложение.
-
-Прогноз: Первое предложение. Второе предложение."""
-
-    for attempt in range(1, 4):
+    # Two tries with the writer model, the third with the fallback one
+    for attempt, model in enumerate([WRITER_MODEL, WRITER_MODEL, GROQ_MODEL], 1):
         try:
-            log(f"Попытка {attempt} для: {title[:40]}")
-            response = client.chat.completions.create(
-                model=GROQ_MODEL,
-                messages=[{"role": "user", "content": prompt}],
-                max_completion_tokens=2500,
-                temperature=0.6
-            )
-            raw = (response.choices[0].message.content or "").strip()
-            raw = clean_model_output(raw)
-
+            log(f"Попытка {attempt} ({model}) для: {title[:40]}")
+            raw = clean_model_output(write_news(prompt, model))
             lines = [l.strip() for l in raw.split("\n") if l.strip()]
 
-            # Требуем только содержательную часть. Метку "Суть:" модель иногда
-            # опускает, хотя текст правильный, и из-за этого терялись готовые
-            # новости, в том числе харьковские.
-            if len(raw) < 200 or "Прогноз" not in raw or len(lines) < 3:
+            # Only the meaningful part is required: the "Суть:" label is
+            # sometimes left out of a correct text and is added below
+            if len(raw) < 150 or "Прогноз" not in raw or len(lines) < 3:
                 preview = " ".join(raw.split())[:200]
                 log(f"Ответ модели без нужной структуры ({len(raw)} символов): {preview}")
                 time.sleep(5)
@@ -1024,13 +1072,15 @@ def analyze(title, description, source_name, published_at=None, article_url=None
                 time.sleep(5)
                 continue
 
-            log(f"Успешно, получено {len(body)} символов")
+            log(f"Успешно, получено {len(body)} символов. Заголовок: {title_ru}")
+            if TEST_MODE:
+                # Full text only in the run output, for proofreading tests
+                print(f"=== TEXT ===\n{title_ru}\n\n{body}\n=== END ===")
             return title_ru, body
 
         except Exception as e:
             error = str(e)
-            # Лимит логируем целиком: в тексте написано, какой именно предел
-            # исчерпан и через сколько сбросится
+            # The whole error is logged: it names the exhausted limit
             log(f"Ошибка (попытка {attempt}): {error[:400]}")
             if "rate" in error.lower() or "429" in error:
                 log("Лимит запросов, ждём 60 секунд...")
