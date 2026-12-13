@@ -1427,6 +1427,11 @@ def text_problems(title_ru, body, georgia=""):
     return hard, soft
 
 
+# Set when the writer model reports its daily limit: the rest of the run goes
+# straight to the fallback model instead of three one-minute waits per article
+writer_state = {"out_for_today": False}
+
+
 def analyze(title, description, source_name, published_at=None, article_url=None):
     """Returns (Russian headline, text) or None when writing failed.
     On None the article is skipped and not marked as used."""
@@ -1455,9 +1460,13 @@ def analyze(title, description, source_name, published_at=None, article_url=None
     # A text with soft problems is rewritten with the list of problems; from
     # the third try on, the best version so far is taken.
     models = [WRITER_MODEL, WRITER_MODEL, WRITER_MODEL, GROQ_MODEL]
+    if writer_state["out_for_today"]:
+        models = [GROQ_MODEL, GROQ_MODEL]
     feedback = ""
     candidates = []  # (number of soft problems, headline, body)
     for attempt, model in enumerate(models, 1):
+        if model == WRITER_MODEL and writer_state["out_for_today"]:
+            continue
         try:
             log(f"Попытка {attempt} ({model}) для: {title[:40]}")
             raw = clean_model_output(write_news(prompt + feedback, model))
@@ -1495,6 +1504,12 @@ def analyze(title, description, source_name, published_at=None, article_url=None
             error = str(e)
             # The whole error is logged: it names the exhausted limit
             log(f"Ошибка (попытка {attempt}): {error[:400]}")
+            if model == WRITER_MODEL and "per day" in error:
+                # Waiting does not help with a daily limit: on 13.12.2026 lab
+                # runs used up the 200000 tokens a day of the writer model
+                writer_state["out_for_today"] = True
+                log("Daily limit of the writer model reached, the fallback model writes the rest of this run")
+                continue
             if "rate" in error.lower() or "429" in error:
                 log("Лимит запросов, ждём 60 секунд...")
                 time.sleep(60)
