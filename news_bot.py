@@ -977,7 +977,9 @@ def build_news_prompt(title, description, full_text, source_name, date_str, plac
 - «заявила о затронутости клиентов» → «сообщила, что пострадали клиенты»
 - «26 000 жителей», «двадцати шести тысяч» → «около 26 тысяч жителей»
 - «был атакован», «является», «осуществляет» → простые активные глаголы
-- английские слова в тексте → только русские слова, кроме названий компаний и брендов
+- английские слова в тексте («congressional races») → только русские слова, кроме названий компаний и брендов
+- «тётя погибшей» о погибшем мужчине → «тётя погибшего»: род всегда согласуй с полом человека
+- «Пидвисоке», «Лозова» (транслит с украинского) → «Подвысокое», «Лозовая»: принятое русское написание
 Перед ответом перечитай каждое предложение и проверь падежи, род, согласование и управление глаголов.
 
 {place_hint}
@@ -1041,10 +1043,11 @@ def analyze(title, description, source_name, published_at=None, article_url=None
     prompt = build_news_prompt(title, description, full_text, source_name, date_str, place_hint)
 
     # Two tries with the writer model, the third with the fallback one
+    feedback = ""
     for attempt, model in enumerate([WRITER_MODEL, WRITER_MODEL, GROQ_MODEL], 1):
         try:
             log(f"Попытка {attempt} ({model}) для: {title[:40]}")
-            raw = clean_model_output(write_news(prompt, model))
+            raw = clean_model_output(write_news(prompt + feedback, model))
             lines = [l.strip() for l in raw.split("\n") if l.strip()]
 
             # Only the meaningful part is required: the "Суть:" label is
@@ -1052,6 +1055,16 @@ def analyze(title, description, source_name, published_at=None, article_url=None
             if len(raw) < 150 or "Прогноз" not in raw or len(lines) < 3:
                 preview = " ".join(raw.split())[:200]
                 log(f"Ответ модели без нужной структуры ({len(raw)} символов): {preview}")
+                time.sleep(5)
+                continue
+
+            # Untranslated English left in the text ("congressional races"):
+            # all-lowercase Latin words, since names and brands are capitalised
+            leftovers = sorted(set(re.findall(r"\b[a-z]{3,}\b", raw)))
+            if leftovers and attempt < 3:
+                log(f"English words left in the text: {', '.join(leftovers[:5])}, rewriting")
+                feedback = ("\n\nВ прошлой версии текста остались английские слова: "
+                            f"{', '.join(leftovers[:8])}. Замени их русскими.")
                 time.sleep(5)
                 continue
 
