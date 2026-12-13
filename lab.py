@@ -6,6 +6,7 @@ Tasks (env LAB_TASK):
   compare  - translate sample articles with several prompt/model variants
   compare2 - prompt v3, Qwen vs gpt-oss
   regen    - rewrite published articles with the bot's current pipeline
+  dedup    - the repeat filter on real December blocks
 """
 import os
 import sys
@@ -43,6 +44,8 @@ if __name__ == "__main__":
         import lab_compare2  # noqa: F401
     elif TASK == "regen":
         import lab_regen  # noqa: F401
+    elif TASK == "dedup":
+        import lab_dedup  # noqa: F401
     else:
         print("unknown task", TASK)
         sys.exit(1)

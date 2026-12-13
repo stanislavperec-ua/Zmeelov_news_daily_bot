@@ -413,25 +413,41 @@ def is_same_story(title_a, title_b):
             and weight_shared / max(weight_a, weight_b) >= STORY_SIMILARITY_LONG)
 
 
+# Short descriptions of published stories, by headline. A headline alone
+# does not tell that "Joint mission reaches Mercury" (CBS, 12.12.2026) is the
+# BepiColombo story published the day before from CNN; the description does.
+story_details = {}
+
+
+def one_line(text, limit):
+    return " ".join((text or "").split())[:limit]
+
+
 def load_story_memory():
-    """Headlines published in the last STORY_MEMORY_HOURS, as (time, title)"""
+    """Headlines published in the last STORY_MEMORY_HOURS, as (time, title).
+    File lines: time, headline and (since 13.12.2026) description, tab-separated"""
     memory = []
     if not os.path.exists(SENT_STORIES_FILE):
         return memory
     cutoff = now_utc - timedelta(hours=STORY_MEMORY_HOURS)
     with open(SENT_STORIES_FILE, "r", encoding="utf-8") as f:
         for line in f:
-            stamp, _, title = line.rstrip("\r\n").partition("\t")
+            stamp, _, rest = line.rstrip("\r\n").partition("\t")
+            title, _, details = rest.partition("\t")
             when = parse_published(stamp)
             if when and when >= cutoff and title:
                 memory.append((when, title))
+                if details:
+                    story_details[title] = details
     learn_titles(t for _, t in memory)
     log(f"Story memory: {len(memory)} headlines from the last {STORY_MEMORY_HOURS} h")
     return memory
 
 
-def remember_story(title):
+def remember_story(title, description=""):
+    title = one_line(title, 300)
     story_memory.append((now_utc, title))
+    story_details[title] = one_line(description, 200)
     learn_titles([title])
     if TEST_MODE:
         return
@@ -439,7 +455,8 @@ def remember_story(title):
     # and the state commit after the run still has to save sent_urls.txt
     try:
         with open(SENT_STORIES_FILE, "a", encoding="utf-8") as f:
-            f.write(f"{datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}\t{title}\n")
+            f.write(f"{datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}\t{title}"
+                    f"\t{story_details[title]}\n")
     except Exception as e:
         log(f"Could not save story memory: {e}")
 
@@ -453,7 +470,8 @@ def trim_story_memory():
         with open(SENT_STORIES_FILE, "w", encoding="utf-8") as f:
             for when, title in story_memory:
                 if when >= cutoff:
-                    f.write(f"{when.strftime('%Y-%m-%dT%H:%M:%SZ')}\t{title}\n")
+                    f.write(f"{when.strftime('%Y-%m-%dT%H:%M:%SZ')}\t{title}"
+                            f"\t{story_details.get(title, '')}\n")
     except Exception as e:
         log(f"Could not trim story memory: {e}")
 
@@ -461,6 +479,84 @@ def trim_story_memory():
 def recent_story_titles(hours=48, limit=40):
     cutoff = now_utc - timedelta(hours=hours)
     return [t for when, t in story_memory if when >= cutoff][-limit:]
+
+
+# ── Repeat check: the same event already published in a nearby block ──
+# Comparing headline words misses the same story told in other words: in
+# December 2026 the Saxony-Anhalt vote went out three times on 9.12, the
+# BepiColombo separation twice (CNN, then CBS), the Fujian tunnel fire twice.
+# The editorial selection had this as one of ten instructions and missed them,
+# so a separate question goes to the model with headlines and descriptions.
+REPEAT_CHECK_HOURS = 48
+REPEAT_CHECK_LIMIT = 45
+
+
+def build_repeat_prompt(published, candidates):
+    """published: [(title, description)], candidates: [(title, source, description)]"""
+    old = "\n".join(f"P{i}. {t}" + (f". {d}" if d else "")
+                    for i, (t, d) in enumerate(published, 1))
+    new = "\n".join(f"N{i}. {t} ({src})" + (f". {d}" if d else "")
+                    for i, (t, src, d) in enumerate(candidates, 1))
+    return f"""Ты выпускающий редактор новостного канала. Канал уже опубликовал эти новости:
+
+{old}
+
+Кандидаты в следующий выпуск:
+
+{new}
+
+Найди кандидатов, которые повторяют уже опубликованное событие (P) или кандидата с меньшим номером (N).
+
+Повтор: то же самое событие, даже если о нём пишет другое издание, другими словами, с другой стороны, с новыми подробностями, реакциями, мнениями или анализом.
+Не повтор: другое событие того же типа (другой удар, в другой день или в другом месте; другие выборы; другое решение суда). Не повтор и решающий новый поворот уже опубликованной истории: итог голосования или выборов, приговор, отставка, гибель или освобождение людей, о которых уже писали, число жертв выросло в разы.
+
+Ответ: по одной строке на каждый повтор, в виде «N3 = P12» или «N5 = N2». Если повторов нет, ответь словом «нет». Больше ничего не пиши."""
+
+
+def drop_repeats(articles):
+    """Articles without the ones that repeat a published story or an earlier
+    candidate. On any error the list is returned as it is."""
+    if not articles:
+        return articles
+    cutoff = now_utc - timedelta(hours=REPEAT_CHECK_HOURS)
+    published = [(t, story_details.get(t, "")) for when, t in story_memory
+                 if when >= cutoff][-REPEAT_CHECK_LIMIT:]
+    candidates = [(one_line(a.get("title", ""), 200),
+                   a.get("source", {}).get("name", ""),
+                   one_line(a.get("description", ""), 200)) for a in articles]
+    if not published and len(candidates) < 2:
+        return articles
+    prompt = build_repeat_prompt(published, candidates)
+    for attempt in (1, 2):
+        try:
+            response = client.chat.completions.create(
+                model=GROQ_MODEL,
+                messages=[{"role": "user", "content": prompt}],
+                max_completion_tokens=2500,
+                temperature=0.1,
+            )
+            raw = (response.choices[0].message.content or "").strip()
+            break
+        except Exception as e:
+            log(f"Repeat check failed (try {attempt}): {str(e)[:200]}")
+            if attempt == 2:
+                return articles
+            time.sleep(60 if "429" in str(e) or "rate" in str(e).lower() else 10)
+
+    repeats = {}
+    for n, kind, m in re.findall(r"N\s*(\d+)\s*[=:\-]+\s*([PN])\s*(\d+)", raw):
+        n, m = int(n), int(m)
+        if not 1 <= n <= len(candidates):
+            continue
+        if kind == "P" and 1 <= m <= len(published):
+            repeats[n] = published[m - 1][0]
+        elif kind == "N" and 1 <= m < n:
+            repeats[n] = candidates[m - 1][0]
+    for n, original in sorted(repeats.items()):
+        log(f"Repeat dropped: {candidates[n - 1][0][:70]} ~ {original[:70]}")
+    if not repeats and not re.match(r"(?i)\s*нет", raw):
+        log(f"Repeat check answer not understood: {' '.join(raw.split())[:150]}")
+    return [a for i, a in enumerate(articles, 1) if i not in repeats]
 
 
 def tg_send(chat_id, text):
@@ -1717,6 +1813,9 @@ def send_news_block(articles, needed, header=None, add_goodbye=False, block_name
         tg_notify_me(msg)
         return
 
+    # The same event already published in a nearby block goes out of the list
+    articles = drop_repeats(articles)
+
     # ── Этап подготовки: анализируем, неудачные пропускаем ──
     posts = []
     for article in articles:
@@ -1769,7 +1868,7 @@ def send_news_block(articles, needed, header=None, add_goodbye=False, block_name
 
         if sent:
             save_sent_url(article_url, sent_urls)
-            remember_story(title)
+            remember_story(title, article.get("description", ""))
         else:
             log(f"Новость не отправилась ни одним способом: {title[:60]}")
 
