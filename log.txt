@@ -1,111 +1,3 @@
-[2026-12-09 16:01:44] Попытка 1 для: Nearly 4,000 missing in Nepal floods dec
-[2026-12-09 16:01:47] Успешно, получено 1079 символов
-[2026-12-09 16:01:47] Обрабатываю: Germany's AfD becomes first far-right party to lead a state  | https://www.dw.com/en/germanys-afd-becomes-first-far-right-party-to-le
-[2026-12-09 16:01:47] Полный текст получен (3000 символов)
-[2026-12-09 16:01:47] Попытка 1 для: Germany's AfD becomes first far-right pa
-[2026-12-09 16:01:50] Успешно, получено 1458 символов
-[2026-12-09 16:01:50] Обрабатываю: A Supreme Court case tests the limits of a state's power ove | https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-fami
-[2026-12-09 16:01:51] Полный текст получен (3000 символов)
-[2026-12-09 16:01:51] Попытка 1 для: A Supreme Court case tests the limits of
-[2026-12-09 16:01:57] Успешно, получено 1876 символов
-[2026-12-09 16:01:57] Обрабатываю: Emerging accounts of San Antonio ICE shooting raise question | https://www.cnn.com/2026/12/08/us/san-antonio-ice-shooting-raise-quest
-[2026-12-09 16:01:58] Полный текст получен (3000 символов)
-[2026-12-09 16:01:58] Попытка 1 для: Emerging accounts of San Antonio ICE sho
-[2026-12-09 16:02:20] Успешно, получено 1620 символов
-[2026-12-09 16:02:23] Пауза 60 секунд...
-[2026-12-09 16:03:24] Пауза 60 секунд...
-[2026-12-09 16:04:24] Пауза 60 секунд...
-[2026-12-09 16:05:25] Обрабатываю: Russian forces launch three ballistic missiles at Zaporizhst | https://www.ukrinform.net/rubric-ato/4193318-russian-forces-launch-thr
-[2026-12-09 16:05:26] Полный текст получен (1431 символов)
-[2026-12-09 16:05:26] Попытка 1 для: Russian forces launch three ballistic mi
-[2026-12-09 16:05:28] Успешно, получено 1486 символов
-[2026-12-09 16:05:28] Обрабатываю: Orikhiv remains under Ukrainian control – Zaporizhzhia Regio | https://www.ukrinform.net/rubric-ato/4193466-orikhiv-remains-under-ukr
-[2026-12-09 16:05:29] Полный текст получен (1995 символов)
-[2026-12-09 16:05:29] Попытка 1 для: Orikhiv remains under Ukrainian control 
-[2026-12-09 16:05:32] Успешно, получено 1692 символов
-[2026-12-09 16:05:32] Обрабатываю: Russian strikes cause major power supply problems, over 1,30 | https://www.ukrinform.net/rubric-society/4193455-russian-strikes-cause
-[2026-12-09 16:05:33] Полный текст получен (2313 символов)
-[2026-12-09 16:05:33] Попытка 1 для: Russian strikes cause major power supply
-[2026-12-09 16:05:37] Успешно, получено 1813 символов
-[2026-12-09 16:05:40] Пауза 60 секунд...
-[2026-12-09 16:06:40] Пауза 60 секунд...
-[2026-12-09 16:07:41] sent_urls.txt обрезан: 307 -> 300
-[2026-12-09 16:07:41] === Блок evening завершён ===
-[2026-12-09 18:01:04] Загружено 300 уже отправленных новостей
-[2026-12-09 18:01:04] === Запуск блока: ai_evening (тест: False) ===
-[2026-12-09 18:01:04] Story memory: 102 headlines from the last 96 h
-[2026-12-09 18:01:04] RSS The Guardian: код 403
-[2026-12-09 18:01:04] RSS Wired: 10 записей
-[2026-12-09 18:01:04] RSS TechCrunch: код 403
-[2026-12-09 18:01:05] RSS Ars Technica: 20 записей
-[2026-12-09 18:01:05] RSS MIT Technology Review: 10 записей
-[2026-12-09 18:01:05] RSS BBC News: 20 записей
-[2026-12-09 18:01:05] RSS IEEE Spectrum: 30 записей
-[2026-12-09 18:01:05] Лента обновлений, пропускаю: Ars Live: How to make sure AI benefits s
-[2026-12-09 18:01:05] AI feeds: 3 candidates from quality outlets
-[2026-12-09 18:01:06] NewsAPI (AI): пришло 60 статей
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Canva unveils Cora, rebuilding its agent
-[2026-12-09 18:01:06] Неизвестный источник (timesofindia.indiatimes.com): US telecom giants AT&T, T-Mobile and Com
-[2026-12-09 18:01:06] Неизвестный источник (mobilesyrup.com): Canadian wireless upload speeds fell aft
-[2026-12-09 18:01:06] Неизвестный источник (telecomtv.com): What’s up with… KT & Nvidia, SpaceX, Eur
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Atom Computing raises $355M to bring cap
-[2026-12-09 18:01:06] Заблокированный источник (thegatewaypundit.com): INSANE: 32 Armed Men Storm Bolivian Hosp
-[2026-12-09 18:01:06] Неизвестный источник (cointelegraph.com): Crypto hacks nearly triple as AI reshape
-[2026-12-09 18:01:06] Неизвестный источник (cryptoslate.com): Coinbase is changing how Wall Street’s B
-[2026-12-09 18:01:06] Заблокированный источник (uk.finance.yahoo.com): AI in Animal Health Market Forecast to G
-[2026-12-09 18:01:06] Заблокированный источник (arxiv.org): Automatic Training and Optimization of B
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Database firm pgEdge taps Iceberg to bri
-[2026-12-09 18:01:06] Неизвестный источник (digitaljournal.com): Encryption fears: Is bitcoin facing an e
-[2026-12-09 18:01:06] Неизвестный источник (thehindubusinessline.com): Swiggy Instamart plans to exit 10 smalle
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Inco AI raises $45M seed round to automa
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): LeapXpert Communications Platform 4.0 br
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Crystil raises $6M to tie enterprise AI 
-[2026-12-09 18:01:06] Неизвестный источник (variety.com): Andrew Garfield, Jesse Eisenberg on Soci
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Cloudflare partners with Nebius to secur
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Diagrid brings durable execution to AI a
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Silicon photonics startup Ceres raises $
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Agricultural and industrial robotics fir
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Red Hat expands AI platform to govern au
-[2026-12-09 18:01:06] Неизвестный источник (uk.pcmag.com): The PCMag Technical Excellence Awards: 2
-[2026-12-09 18:01:06] Неизвестный источник (dianeravitch.net): How Trump Became a Crypto Billionaire an
-[2026-12-09 18:01:06] Заблокированный источник (journals.plos.org): Ten quick tips for mitigating dual-use r
-[2026-12-09 18:01:06] Нет фото: ovos-skill-ai-teacher 0.1.0a3
-[2026-12-09 18:01:06] Неизвестный источник (cointelegraph.com): Zcash poll sees near-unanimous support f
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Beacon Photonics shines with $20M in see
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): HERE launches app store to bring asset m
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): AI swimming safety startup Lynxight make
-[2026-12-09 18:01:06] Не про ИИ, пропускаю: Nvidia chip sellers favor U.S. data center deals a
-[2026-12-09 18:01:06] Неизвестный источник (pymnts.com): Bitcoin Defenders Back Protections Again
-[2026-12-09 18:01:06] Неизвестный источник (newrepublic.com): Is the Superintelligence Debate Over?
-[2026-12-09 18:01:06] Неизвестный источник (nakedcapitalism.com): More Jensen Huang-Nvidia Shoes Drop: Tru
-[2026-12-09 18:01:06] Нет фото: steuermaschine 0.16.3
-[2026-12-09 18:01:06] Нет фото: steuermaschine 0.16.2
-[2026-12-09 18:01:06] Неизвестный источник (infoq.com): Article: Dependable Decisions from Proba
-[2026-12-09 18:01:06] Неизвестный источник (en.protothema.gr): Strategic investments: €62 million in st
-[2026-12-09 18:01:06] Неизвестный источник (pymnts.com): Walmart Sees Higher Conversion Rates Fro
-[2026-12-09 18:01:06] Неизвестный источник (ibtimes.com.au): 10 Rising AI Companies to Watch in 2027,
-[2026-12-09 18:01:06] Неизвестный источник (timesofindia.indiatimes.com): Bajaj Finance to build its own small lan
-[2026-12-09 18:01:06] Неизвестный источник (hurriyetdailynews.com): Bitcoin rebounds after selloff over encr
-[2026-12-09 18:01:06] Неизвестный источник (insurancejournal.com): AI Firefighting Drones Are Taking Off in
-[2026-12-09 18:01:06] Заблокированный источник (naturalnews.com): The Case for Physical Metal in an Age of
-[2026-12-09 18:01:06] Заблокированный источник (naturalnews.com): Nvidia’s secret deal with Beijing kept c
-[2026-12-09 18:01:06] Неизвестный источник (m.economictimes.com): Tesla-SpaceX merger talks collapse: $168
-[2026-12-09 18:01:06] Нет фото: steuermaschine 0.16.0
-[2026-12-09 18:01:06] Неизвестный источник (thenakedscientists.com): Could AI spell the end of maths?
-[2026-12-09 18:01:06] Неизвестный источник (timesofindia.indiatimes.com): In February 2026, Microsoft AI CEO Musta
-[2026-12-09 18:01:06] Неизвестный источник (timesofindia.indiatimes.com): Months after CEO Elon Musk called merger
-[2026-12-09 18:01:06] Не про ИИ, пропускаю: Binance moves $15 billion in bitcoin, early miner 
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): Nvidia, Microsoft, OpenAI and Notion for
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): AMD buys robot testing startup Robotec.a
-[2026-12-09 18:01:06] Нет фото: steuermaschine 0.15.7
-[2026-12-09 18:01:06] Неизвестный источник (timesofindia.indiatimes.com): China's AI lab Deepseek that shocked Wal
-[2026-12-09 18:01:06] Неизвестный источник (nzherald.co.nz): What will be New Zealand’s quote of the 
-[2026-12-09 18:01:06] Неизвестный источник (timesofindia.indiatimes.com): Golden Globes 2027 Nominations: The Odys
-[2026-12-09 18:01:06] Нет фото: Demanding Safe Passage, Condemning Viole
-[2026-12-09 18:01:06] Неизвестный источник (siliconangle.com): AI employee startup Viktor bags $100M in
-[2026-12-09 18:01:06] AI news: 3 candidates from quality and trusted outlets
-[2026-12-09 18:01:06] Not enough quality AI candidates, adding second-tier outlets
-[2026-12-09 18:01:06] Не про ИИ, пропускаю: What’s up with… KT & Nvidia, SpaceX, European Comm
 [2026-12-09 18:01:06] Не про ИИ, пропускаю: Atom Computing raises $355M to bring capable fault
 [2026-12-09 18:01:06] Заблокированный источник (thegatewaypundit.com): INSANE: 32 Armed Men Storm Bolivian Hosp
 [2026-12-09 18:01:06] Не про ИИ, пропускаю: Crypto hacks nearly triple as AI reshapes the hunt
@@ -2998,3 +2890,111 @@
 [2026-12-14 16:09:04] Ошибка отправки сообщения с превью: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-14 16:09:06] sent_urls.txt обрезан: 307 -> 300
 [2026-12-14 16:09:06] === Блок evening завершён ===
+[2026-12-14 18:01:06] Загружено 300 уже отправленных новостей
+[2026-12-14 18:01:06] === Запуск блока: ai_evening (тест: False) ===
+[2026-12-14 18:01:06] Story memory: 102 headlines from the last 96 h
+[2026-12-14 18:01:06] RSS The Guardian: код 403
+[2026-12-14 18:01:07] RSS Wired: 10 записей
+[2026-12-14 18:01:07] RSS TechCrunch: код 403
+[2026-12-14 18:01:07] RSS Ars Technica: 20 записей
+[2026-12-14 18:01:07] RSS MIT Technology Review: 10 записей
+[2026-12-14 18:01:08] RSS BBC News: 21 записей
+[2026-12-14 18:01:08] RSS IEEE Spectrum: 30 записей
+[2026-12-14 18:01:08] AI feeds: 7 candidates from quality outlets
+[2026-12-14 18:01:08] NewsAPI (AI): пришло 37 статей
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.37.0
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.36.0
+[2026-12-14 18:01:08] Неизвестный источник (gcaptain.com): Global Trade Chases AI Demand With Suez 
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.35.0
+[2026-12-14 18:01:08] Неизвестный источник (bitcoinfoundation.org): What Is AI Mining in Crypto? Best AI Min
+[2026-12-14 18:01:08] Неизвестный источник (arrowheadpride.com): How to watch Chiefs-Bengals Week 14: TV 
+[2026-12-14 18:01:08] Неизвестный источник (timesofindia.indiatimes.com): Kumaon University awards 285 PhD degrees
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: Using AI can change the way you think, says neuros
+[2026-12-14 18:01:08] Неизвестный источник (earthdailyrecord.com): XRP Recovery Faces Volume Hurdles Despit
+[2026-12-14 18:01:08] Нет фото: Russia’s Coming War on Europe
+[2026-12-14 18:01:08] Нет фото: liquid-networks added to PyPI
+[2026-12-14 18:01:08] Неизвестный источник (livemint.com): Blue Dart eyes Indian Railways tie-up, c
+[2026-12-14 18:01:08] Not a news item (listing, forum post), skipping: Show HN: OpenNN – a C++ neural network l
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: In the Hot Debate on the Origins of Life, Scientis
+[2026-12-14 18:01:08] Неизвестный источник (bitcoinfoundation.org): Bitcoin ETFs Pull In $570M to End Six We
+[2026-12-14 18:01:08] Нет фото: pywhibo added to PyPI
+[2026-12-14 18:01:08] Неизвестный источник (business-standard.com): India-Canada CEPA to boost minerals, tec
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.4
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.3
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.2
+[2026-12-14 18:01:08] Заблокированный источник (naturalnews.com): Foreign Adversary Breaches U.S. Cyber Co
+[2026-12-14 18:01:08] Заблокированный источник (naturalnews.com): Army Seeks Private Companies to Build Po
+[2026-12-14 18:01:08] Неизвестный источник (news.slashdot.org): Next Sites For America's AI Data Centers
+[2026-12-14 18:01:08] Неизвестный источник (americanthinker.com): Hubris, Greed, and AI
+[2026-12-14 18:01:08] Неизвестный источник (trak.in): Mumbai Commuter Caught Using AI to Fake 
+[2026-12-14 18:01:08] Неизвестный источник (business-standard.com): Alice Huang ran Megaspeed-linked China f
+[2026-12-14 18:01:08] Нет фото: India’s fading art of hand-painted Bolly
+[2026-12-14 18:01:08] Неизвестный источник (landezine.com): Institute for Public Architecture opens 
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.0
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.32.1
+[2026-12-14 18:01:08] Неизвестный источник (punchng.com): London diary: Where science met my Arsen
+[2026-12-14 18:01:08] Неизвестный источник (detroitsportsnation.com): Tom Pelissero Fires Back at Critics Over
+[2026-12-14 18:01:08] Неизвестный источник (dcforecasts.com): Bitcoin Quantum Computing Scare Moved 60
+[2026-12-14 18:01:08] Неизвестный источник (siliconangle.com): From MIPs to qubits: Can quantum become 
+[2026-12-14 18:01:08] Неизвестный источник (rferl.org): G20 Summit In Miami Offers Spotlight For
+[2026-12-14 18:01:08] Неизвестный источник (abc.net.au): Hefty fines, CEOs accountable in tough d
+[2026-12-14 18:01:08] Неизвестный источник (tvline.com): 10 Best HBO Sci-Fi Shows Of All Time, Ra
+[2026-12-14 18:01:08] AI news: 7 candidates from quality and trusted outlets
+[2026-12-14 18:01:08] Not enough quality AI candidates, adding second-tier outlets
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.37.0
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.36.0
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: Global Trade Chases AI Demand With Suez Transits N
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.35.0
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: How to watch Chiefs-Bengals Week 14: TV channel, s
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: Kumaon University awards 285 PhD degrees, 87 medal
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: Using AI can change the way you think, says neuros
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: XRP Recovery Faces Volume Hurdles Despite Technica
+[2026-12-14 18:01:08] Нет фото: Russia’s Coming War on Europe
+[2026-12-14 18:01:08] Нет фото: liquid-networks added to PyPI
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: Blue Dart eyes Indian Railways tie-up, cross-borde
+[2026-12-14 18:01:08] Not a news item (listing, forum post), skipping: Show HN: OpenNN – a C++ neural network l
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: In the Hot Debate on the Origins of Life, Scientis
+[2026-12-14 18:01:08] Нет фото: pywhibo added to PyPI
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: India-Canada CEPA to boost minerals, tech access, 
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.4
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.3
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.2
+[2026-12-14 18:01:08] Заблокированный источник (naturalnews.com): Foreign Adversary Breaches U.S. Cyber Co
+[2026-12-14 18:01:08] Заблокированный источник (naturalnews.com): Army Seeks Private Companies to Build Po
+[2026-12-14 18:01:08] Пропускаю уже отправленную: Next Sites For America's AI Data Centers: Nuclear 
+[2026-12-14 18:01:08] Пропускаю уже отправленную: Hubris, Greed, and AI
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: Alice Huang ran Megaspeed-linked China firm after 
+[2026-12-14 18:01:08] Нет фото: India’s fading art of hand-painted Bolly
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: Institute for Public Architecture opens call for 2
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.0
+[2026-12-14 18:01:08] Нет фото: steuermaschine 0.32.1
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: London diary: Where science met my Arsenal passion
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: Tom Pelissero Fires Back at Critics Over Sam LaPor
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: Bitcoin Quantum Computing Scare Moved 604,432 BTC,
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: From MIPs to qubits: Can quantum become a $30B bus
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: Hefty fines, CEOs accountable in tough data protec
+[2026-12-14 18:01:08] Не про ИИ, пропускаю: 10 Best HBO Sci-Fi Shows Of All Time, Ranked
+[2026-12-14 18:01:08] AI news: 9 candidates after filtering
+[2026-12-14 18:01:11] Редакторский отбор: выбраны позиции [1, 9, 3, 2]
+[2026-12-14 18:01:15] Обрабатываю: That Viral Anti-Trump AI Slop Account Is Run by an Antisemit | https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by
+[2026-12-14 18:01:15] Полный текст получен (3000 символов)
+[2026-12-14 18:01:15] Попытка 1 (qwen/qwen3.8-27b) для: That Viral Anti-Trump AI Slop Account Is
+[2026-12-14 18:01:16] Успешно, получено 782 символов. Заголовок: Вирусный аккаунт с ИИ-мемом MAGAtard принадлежит бренду с антисемитской повесткой
+[2026-12-14 18:01:16] Обрабатываю: AI Agents Are Handling People’s Money—What if They Make Mist | https://spectrum.ieee.org/agentic-ai-in-banking-finance
+[2026-12-14 18:01:16] Текст не совпадает с заголовком, беру описание: https://spectrum.ieee.org/agentic-ai-in-banking-finance
+[2026-12-14 18:01:16] Попытка 1 (qwen/qwen3.8-27b) для: AI Agents Are Handling People’s Money—Wh
+[2026-12-14 18:01:17] Успешно, получено 455 символов. Заголовок: ИИ-агенты уже управляют банковскими счетами клиентов
+[2026-12-14 18:01:17] Обрабатываю: UK must build more data centres to support AI, says ex-PM Bl | https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&amp;at
+[2026-12-14 18:01:17] Полный текст получен (3000 символов)
+[2026-12-14 18:01:17] Попытка 1 (qwen/qwen3.8-27b) для: UK must build more data centres to suppo
+[2026-12-14 18:01:18] Успешно, получено 995 символов. Заголовок: Бывший премьер-министр Великобритании Тони Блэр призвал срочно строить новые дата-центры для развития искусственного интеллекта
+[2026-12-14 18:01:18] Обрабатываю: Doctors are getting paid $500 an hour to create AI clones of | https://www.technologyreview.com/2026/12/14/1152751/doctors-are-gettin
+[2026-12-14 18:01:18] Полный текст получен (3000 символов)
+[2026-12-14 18:01:18] Попытка 1 (qwen/qwen3.8-27b) для: Doctors are getting paid $500 an hour to
+[2026-12-14 18:02:19] Успешно, получено 872 символов. Заголовок: Врачи в США получают по 500 долларов в час за создание ИИ-копий
+[2026-12-14 18:02:20] Ошибка отправки текста: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-14 18:02:22] Пауза 60 секунд...
+[2026-12-14 18:03:23] Пауза 60 секунд...
+[2026-12-14 18:04:23] Пауза 60 секунд...
+[2026-12-14 18:05:23] sent_urls.txt обрезан: 304 -> 300
+[2026-12-14 18:05:23] === Блок ai_evening завершён ===
