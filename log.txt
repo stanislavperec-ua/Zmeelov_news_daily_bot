@@ -1,45 +1,3 @@
-[2026-12-11 11:01:36] Попытка 1 для: Shutdown looms as Senate plan stalls, ev
-[2026-12-11 11:01:38] Успешно, получено 944 символов
-[2026-12-11 11:01:38] Обрабатываю: Supreme Court wrestles with Trump’s 3rd-country deportations | https://www.politico.com/news/2026/12/09/supreme-court-arguments-third
-[2026-12-11 11:01:39] Попытка 1 для: Supreme Court wrestles with Trump’s 3rd-
-[2026-12-11 11:01:41] Успешно, получено 980 символов
-[2026-12-11 11:01:41] Обрабатываю: Ancient human relatives butchered a giant elephant 2.6 milli | https://theconversation.com/ancient-human-relatives-butchered-a-giant-
-[2026-12-11 11:01:41] Полный текст получен (3000 символов)
-[2026-12-11 11:01:41] Попытка 1 для: Ancient human relatives butchered a gian
-[2026-12-11 11:01:44] Успешно, получено 1512 символов
-[2026-12-11 11:01:47] Пауза 60 секунд...
-[2026-12-11 11:02:48] Пауза 60 секунд...
-[2026-12-11 11:03:49] Пауза 60 секунд...
-[2026-12-11 11:04:49] sent_urls.txt обрезан: 304 -> 300
-[2026-12-11 11:04:49] === Блок midday завершён ===
-[2026-12-11 16:01:07] Загружено 300 уже отправленных новостей
-[2026-12-11 16:01:07] === Запуск блока: evening (тест: False) ===
-[2026-12-11 16:01:07] Story memory: 95 headlines from the last 96 h
-[2026-12-11 16:01:08] Неизвестный источник (bleacherreport.com): Bleacher Report's Expert Week 14 2026 NF
-[2026-12-11 16:01:08] Неизвестный источник (motorsport.com): F1’s return to V8 engines in 2030 confir
-[2026-12-11 16:01:08] Неизвестный источник (usatoday.com): NASA ends Mars Odyssey mission after 25 
-[2026-12-11 16:01:08] Неизвестный источник (foxnews.com): MICHAEL RUIZ: As Bryan Kohberger seeks j
-[2026-12-11 16:01:08] Заблокированный источник (finance.yahoo.com): The Fed just raised interest rates. Gold
-[2026-12-11 16:01:08] Неизвестный источник (androidauthority.com): Samsung's Android XR glasses go on sale 
-[2026-12-11 16:01:08] Неизвестный источник (mashable.com): Wordle today: The answer and hints for D
-[2026-12-11 16:01:08] Неизвестный источник (wtop.com): Feeling sick but testing negative for CO
-[2026-12-11 16:01:08] Неизвестный источник (wxii12.com): ESPN's Hale: "more likely than not" Jake
-[2026-12-11 16:01:08] Same story already published: House passes bill that would ban lawmakers from bu ~ House votes to ban lawmakers and top federal offic
-[2026-12-11 16:01:08] Пропускаю уже отправленную: With measles spreading, US pediatricians advise va
-[2026-12-11 16:01:08] Неизвестный источник (movieweb.com): 'Dune 3' Rotten Tomatoes Score Officiall
-[2026-12-11 16:01:08] Неизвестный источник (9to5google.com): New Google Home Speaker and Nest Wifi Pr
-[2026-12-11 16:01:08] Мировые новости: найдено 9 после фильтрации
-[2026-12-11 16:01:10] Редакторский отбор: выбраны позиции [1, 8, 9, 4]
-[2026-12-11 16:01:11] RSS Ukrinform: 30 записей
-[2026-12-11 16:01:12] RSS Ukrinform: 30 записей
-[2026-12-11 16:01:13] RSS Euromaidan Press: 29 записей
-[2026-12-11 16:01:13] NewsAPI (мировые про Украину): пришло 48 статей
-[2026-12-11 16:01:13] Нет фото: Jahrespressekonferenz: Putin gibt sich s
-[2026-12-11 16:01:13] Нет фото: Putin plant laut Selenskyj neue Armee mi
-[2026-12-11 16:01:13] Заблокированный источник (rt-english.com): UK spy chief floats carrier pigeon comeb
-[2026-12-11 16:01:13] Нет фото: Zelensky: 'Mosca pianifica l'invio di 40
-[2026-12-11 16:01:13] Заблокированный источник (nypost.com): Anthropic CEO Dario Amodei named Time’s 
-[2026-12-11 16:01:13] Заблокированный источник (rt-english.com): Russia will retaliate to attacks on its 
 [2026-12-11 16:01:13] Заблокированный источник (sputnikglobe.com): Russian Forces Disrupt Ukrainian Militar
 [2026-12-11 16:01:13] Заблокированный источник (dailymail.com): Meghan's high fashion lunch summit in Ro
 [2026-12-11 16:01:13] Нет фото: Putin vows to capture parts of Donetsk b
@@ -2998,3 +2956,45 @@
 [2026-12-16 08:05:33] Пауза 60 секунд...
 [2026-12-16 08:06:33] sent_urls.txt обрезан: 304 -> 300
 [2026-12-16 08:06:33] === Блок ai_morning завершён ===
+[2026-12-16 11:01:16] Загружено 300 уже отправленных новостей
+[2026-12-16 11:01:16] === Запуск блока: midday (тест: False) ===
+[2026-12-16 11:01:16] Story memory: 98 headlines from the last 96 h
+[2026-12-16 11:01:17] Неизвестный источник (variety.com): 'Avengers: Doomsday' First Reactions Jud
+[2026-12-16 11:01:17] Неизвестный источник (nbcsports.com): Trevor Lawrence enters the concussion pr
+[2026-12-16 11:01:17] Неизвестный источник (the-independent.com): Entire police force resigns after office
+[2026-12-16 11:01:17] Пропускаю уже отправленную: Raoni Metuktire, Indigenous leader who campaigned 
+[2026-12-16 11:01:17] Неизвестный источник (sciencedaily.com): Chemistry textbooks may need rewriting a
+[2026-12-16 11:01:17] Неизвестный источник (fieldgulls.com): Enemy Reaction 2026: New York Giants (wi
+[2026-12-16 11:01:17] Неизвестный источник (wtae.com): Jacksonville braces for heavy rain as St
+[2026-12-16 11:01:17] Пропускаю уже отправленную: Ohio reports first measles death in decades, bring
+[2026-12-16 11:01:17] Неизвестный источник (espn.com): Kansas City Chiefs lament penalty dispar
+[2026-12-16 11:01:17] Неизвестный источник (404media.co): Apple Delaying AI Listening Features on 
+[2026-12-16 11:01:17] Неизвестный источник (9to5mac.com): Apple announces new Fitness+ program for
+[2026-12-16 11:01:17] Неизвестный источник (indiewire.com): ‘The Hunt for Gollum’ Trailer: Andy Serk
+[2026-12-16 11:01:17] Неизвестный источник (ksat.com): CDC, FDA warnings on injectable glutathi
+[2026-12-16 11:01:17] Неизвестный источник (space.com): Geminid meteor shower 2026 puts on a spe
+[2026-12-16 11:01:17] Старая новость (2026-12-14T08:00:00Z): The carbon cycle is malfunctioning. We c
+[2026-12-16 11:01:17] Нет фото: NASA’s Roman Space Telescope Blocks 99.9
+[2026-12-16 11:01:17] Мировые новости: найдено 10 после фильтрации
+[2026-12-16 11:01:19] Редакторский отбор: выбраны позиции [5, 4, 9, 3]
+[2026-12-16 11:01:21] Repeat dropped: Supreme Court lets Louisiana, Texas mandate Ten Commandments in public ~ Supreme Court leaves in place laws requiring Ten Commandments in publi
+[2026-12-16 11:01:21] Обрабатываю: ‘He’s going to veto it anyway’: Hopes for year-end legislati | https://www.politico.com/news/2026/12/14/iran-deal-trump-ndaa-01211096
+[2026-12-16 11:01:21] Попытка 1 (qwen/qwen3.8-27b) для: ‘He’s going to veto it anyway’: Hopes fo
+[2026-12-16 11:01:22] Успешно, получено 322 символов. Заголовок: Надежды на принятие законов в конце года тают из-за провала переговоров по Ирану
+[2026-12-16 11:01:22] Обрабатываю: Colombia cuts ties with Cuba and Nicaragua, orders diplomats | https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba
+[2026-12-16 11:01:22] Полный текст получен (1863 символов)
+[2026-12-16 11:01:22] Попытка 1 (qwen/qwen3.8-27b) для: Colombia cuts ties with Cuba and Nicarag
+[2026-12-16 11:01:23] Успешно, получено 614 символов. Заголовок: Колумбия разорвала дипломатические отношения с Кубой и Никарагуа
+[2026-12-16 11:01:23] Обрабатываю: Congress juggles major legislation on key issues in final da | https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sp
+[2026-12-16 11:01:23] Полный текст получен (3000 символов)
+[2026-12-16 11:01:23] Попытка 1 (qwen/qwen3.8-27b) для: Congress juggles major legislation on ke
+[2026-12-16 11:01:24] Успешно, получено 1024 символов. Заголовок: Конгресс США спешит принять ключевые законы перед передачей власти демократам
+[2026-12-16 11:01:24] Обрабатываю: Cyberattack leaves shelves empty and halts online shopping a | https://apnews.com/article/woolworths-cyberattack-bunnings-australia-c
+[2026-12-16 11:01:24] Попытка 1 (qwen/qwen3.8-27b) для: Cyberattack leaves shelves empty and hal
+[2026-12-16 11:02:25] Успешно, получено 498 символов. Заголовок: Кибератака оставила полки пустыми в магазинах Woolworths в Австралии
+[2026-12-16 11:02:28] Пауза 60 секунд...
+[2026-12-16 11:03:29] Пауза 60 секунд...
+[2026-12-16 11:04:29] Пауза 60 секунд...
+[2026-12-16 11:05:30] Ошибка отправки сообщения с превью: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-16 11:05:30] sent_urls.txt обрезан: 304 -> 300
+[2026-12-16 11:05:30] === Блок midday завершён ===
