@@ -1,55 +1,3 @@
-[2026-12-13 16:40:27] Спорт, пропускаю: Social media reacts to Celtics winning t
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: Alice 'Boss Huang' ran a Megaspeed-linked Chinese 
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: Alice Huang stayed involved in Megaspeed-linked Ch
-[2026-12-13 16:40:27] Заблокированный источник (ca.finance.yahoo.com): Alice Huang reportedly continued running
-[2026-12-13 16:40:27] Нет фото: India Hosts 2,500 GCCs With 30.25 Lakh S
-[2026-12-13 16:40:27] Нет фото: briefcase-ai 7.6.0
-[2026-12-13 16:40:27] Нет фото: steuermaschine 0.29.0
-[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.3
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: Indonesia, Singapore deepen higher education, tech
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: Blast or bluff? MP outpost probe links online atta
-[2026-12-13 16:40:27] Not a news item (listing, forum post), skipping: Show HN: AI Era: an open timeline of art
-[2026-12-13 16:40:27] Нет фото: Recurrent neural network-based efficient
-[2026-12-13 16:40:27] Нет фото: epanet-ident added to PyPI
-[2026-12-13 16:40:27] Пропускаю уже отправленную: Anthropic shares AI risk update based on data from
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: Passport scandal: UK, Sri Lanka launch probes
-[2026-12-13 16:40:27] Пропускаю уже отправленную: AI networking enters a new era as Ethernet switch 
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: Pentagon has approved classified version of long-a
-[2026-12-13 16:40:27] Заблокированный источник (rt-english.com): AfD breaks through, Putin’s four-hour ma
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: Here Comes a ‘Dr. Strangelove’ for AI
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: Operation Checkmate Disrupts Chaos Ransomware Netw
-[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.2
-[2026-12-13 16:40:27] Нет фото: artpop-rust 0.0.6
-[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.1
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: FG takes over NIS data, visa systems after breach
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: Czech government shuts down IT systems to contain 
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: Other Barks & Bites for Friday, December 11: Judge
-[2026-12-13 16:40:27] Заблокированный источник (nypost.com): How high-tech medical devices could be t
-[2026-12-13 16:40:27] Нет фото: MindBlog's curiosities and unexpected co
-[2026-12-13 16:40:27] Нет фото: steuermaschine 0.28.0
-[2026-12-13 16:40:27] Заблокированный источник (finance.yahoo.com): Weight Loss and Weight Management Diet M
-[2026-12-13 16:40:27] Не про ИИ, пропускаю: How Do Infants Develop Aesthetic Preferences? And 
-[2026-12-13 16:40:27] Нет фото: steuermaschine 0.26.0
-[2026-12-13 16:40:27] AI news: 6 candidates after filtering
-[2026-12-13 16:40:29] Редакторский отбор: выбраны позиции [2, 3, 6, 1]
-[2026-12-13 16:40:29] Обрабатываю: The Authoritarian AI Paradox | https://foreignpolicy.com/2026/12/11/artificial-intelligence-ai-author
-[2026-12-13 16:40:29] Полный текст получен (3000 символов)
-[2026-12-13 16:40:29] Попытка 1 (qwen/qwen3.8-27b) для: The Authoritarian AI Paradox
-[2026-12-13 16:40:30] English words left in the text: nondemocratic, rewriting
-[2026-12-13 16:40:35] Попытка 2 (qwen/qwen3.8-27b) для: The Authoritarian AI Paradox
-[2026-12-13 16:40:36] Успешно, получено 1347 символов. Заголовок: ИИ может превратить авторитарные режимы в идеальные диктатуры
-[2026-12-13 16:40:36] Обрабатываю: How AI Is Hunting Bugs in Crypto Code and Cryptography | https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and
-[2026-12-13 16:40:36] Полный текст получен (3000 символов)
-[2026-12-13 16:40:36] Попытка 1 (qwen/qwen3.8-27b) для: How AI Is Hunting Bugs in Crypto Code an
-[2026-12-13 16:41:32] Успешно, получено 923 символов. Заголовок: ИИ нашел уязвимость в Zcash, позволявшую бесконечно печатать монеты
-[2026-12-13 16:41:32] Обрабатываю: Enterprise AI spend pushes FinOps beyond cloud bills toward  | https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-
-[2026-12-13 16:41:33] Полный текст получен (3000 символов)
-[2026-12-13 16:41:33] Попытка 1 (qwen/qwen3.8-27b) для: Enterprise AI spend pushes FinOps beyond
-[2026-12-13 16:41:40] Успешно, получено 1400 символов. Заголовок: Рост расходов на ИИ вынуждает FinOps перейти к автоматическим механизмам контроля
-[2026-12-13 16:41:40] Обрабатываю: Crypto’s next reckoning: artificial intelligence, quantum co | https://fortune.com/2026/12/12/crypto-reckoning-ai-quantum-computing-w
-[2026-12-13 16:41:40] Полный текст получен (3000 символов)
-[2026-12-13 16:41:40] Попытка 1 (qwen/qwen3.8-27b) для: Crypto’s next reckoning: artificial inte
-[2026-12-13 16:42:36] Успешно, получено 1448 символов. Заголовок: Крипторынок под давлением угроз ИИ и квантовых вычислений
 [2026-12-13 16:42:39] Пауза 3 секунд...
 [2026-12-13 16:42:43] Пауза 3 секунд...
 [2026-12-13 16:42:46] Пауза 3 секунд...
@@ -2998,3 +2946,55 @@
 [2026-12-19 08:04:22] Пауза 60 секунд...
 [2026-12-19 08:05:22] sent_urls.txt обрезан: 304 -> 300
 [2026-12-19 08:05:22] === Блок ai_morning завершён ===
+[2026-12-19 11:01:25] Загружено 300 уже отправленных новостей
+[2026-12-19 11:01:25] === Запуск блока: midday (тест: False) ===
+[2026-12-19 11:01:25] Story memory: 99 headlines from the last 96 h
+[2026-12-19 11:01:25] Неизвестный источник (deadline.com): Elizabeth Holmes Vows “Now You Can See E
+[2026-12-19 11:01:25] Неизвестный источник (deadline.com): 'Avengers: Doomsday' Conquers All-Time P
+[2026-12-19 11:01:25] Неизвестный источник (espn.com): MVP leader Brock Purdy, 49ers deliver jo
+[2026-12-19 11:01:25] Неизвестный источник (nbcsports.com): Texas judge issues TRO allowing Texas Te
+[2026-12-19 11:01:26] Неизвестный источник (9to5mac.com): ChatGPT for Apple Watch lets you call or
+[2026-12-19 11:01:26] Неизвестный источник (sciencealert.com): Breaking: Physicists Achieve Record-Brea
+[2026-12-19 11:01:26] Неизвестный источник (stocktwits.com): Micron ‘Needed A Much Bigger Number, Buy
+[2026-12-19 11:01:26] Same story already published: Texas’ incoming governor says state would help ext ~ Border Patrol agent charged with murder in death o
+[2026-12-19 11:01:26] Лента обновлений, пропускаю: Defiant Lutnick deflects blame for Nvidi
+[2026-12-19 11:01:26] Неизвестный источник (foxnews.com): Lukashenko threatens to fire Russian Ore
+[2026-12-19 11:01:26] Неизвестный источник (space.com): NASA targeting Jan. 19 for bounceback la
+[2026-12-19 11:01:26] Неизвестный источник (androidauthority.com): Android 18 Beta 2 prepares new Pixel HiL
+[2026-12-19 11:01:26] Неизвестный источник (pbs.org): Richard Glossip sentenced in Oklahoma to
+[2026-12-19 11:01:26] Неизвестный источник (wmur.com): Plane at center of international search 
+[2026-12-19 11:01:26] Неизвестный источник (cbssports.com): NBA expansion: Explaining new draft, ros
+[2026-12-19 11:01:26] Пропускаю уже отправленную: Trump’s immigration crackdown is already reshaping
+[2026-12-19 11:01:26] Неизвестный источник (phys.org): The Star of Bethlehem may not have been 
+[2026-12-19 11:01:26] Неизвестный источник (sammobile.com): New Galaxy S27 Ultra leak reveals 4.56 m
+[2026-12-19 11:01:26] Неизвестный источник (indiewire.com): ‘Dune 3’ Director Denis Villeneuve on Fi
+[2026-12-19 11:01:26] Заблокированный источник (sports.yahoo.com): MLS Cup: Clint Dempsey hopes Revolution 
+[2026-12-19 11:01:26] Неизвестный источник (theregister.com): Google coughs up $1B payout after switch
+[2026-12-19 11:01:26] Старая новость (2026-12-17T09:16:17Z): How a blood test can screen for multiple
+[2026-12-19 11:01:26] Старая новость (2026-12-16T18:57:29Z): OpenAI’s Skydive hailed as new breakthro
+[2026-12-19 11:01:26] Мировые новости: найдено 7 после фильтрации
+[2026-12-19 11:01:28] Редакторский отбор: выбраны позиции [1, 2, 5, 7]
+[2026-12-19 11:01:29] Repeat dropped: Lawsuit accuses Trump admin. of trying to "ram through" D.C. golf cour ~ D.C. attorney general sues to block key vote on Trump’s proposed const
+[2026-12-19 11:01:29] Обрабатываю: US military strike on boat in the Caribbean kills three peop | https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-i
+[2026-12-19 11:01:29] Полный текст получен (2416 символов)
+[2026-12-19 11:01:29] Попытка 1 (qwen/qwen3.8-27b) для: US military strike on boat in the Caribb
+[2026-12-19 11:01:31] Успешно, получено 1020 символов. Заголовок: ВМС США нанесли удар по судну в Карибском море, в результате которого погибли три человека
+[2026-12-19 11:01:31] Обрабатываю: Global News Podcast | Intelligence failures not to blame for | https://www.bbc.com/audio/play/p0ptxtrv
+[2026-12-19 11:01:31] Полный текст получен (1983 символов)
+[2026-12-19 11:01:31] Попытка 1 (qwen/qwen3.8-27b) для: Global News Podcast | Intelligence failu
+[2026-12-19 11:01:32] Text to rewrite: В тексте остались английские слова: inquiry. Замени их русск
+[2026-12-19 11:01:37] Попытка 2 (qwen/qwen3.8-27b) для: Global News Podcast | Intelligence failu
+[2026-12-19 11:02:32] Успешно, получено 610 символов. Заголовок: Суд в Австралии не нашел связи между терактом и разведкой
+[2026-12-19 11:02:32] Обрабатываю: NYC passes Delivery Protection Act that would limit Amazon’s | https://www.theverge.com/policy/1058863/new-york-city-delivery-protect
+[2026-12-19 11:02:33] Полный текст получен (1493 символов)
+[2026-12-19 11:02:33] Попытка 1 (qwen/qwen3.8-27b) для: NYC passes Delivery Protection Act that 
+[2026-12-19 11:02:34] Успешно, получено 690 символов. Заголовок: Нью-Йорк стал первым городом США, регулирующим работу курьеров последней мили
+[2026-12-19 11:02:34] Обрабатываю: Science in 2027: the discoveries to watch for in the coming  | https://www.nature.com/articles/d41586-026-03975-3
+[2026-12-19 11:02:34] Текст не совпадает с заголовком, беру описание: https://www.nature.com/articles/d41586-026-03975-3
+[2026-12-19 11:02:34] Попытка 1 (qwen/qwen3.8-27b) для: Science in 2027: the discoveries to watc
+[2026-12-19 11:02:35] Успешно, получено 251 символов. Заголовок: Суть: 17.12.2026
+[2026-12-19 11:02:38] Пауза 60 секунд...
+[2026-12-19 11:03:38] Пауза 60 секунд...
+[2026-12-19 11:04:38] Пауза 60 секунд...
+[2026-12-19 11:05:39] sent_urls.txt обрезан: 304 -> 300
+[2026-12-19 11:05:39] === Блок midday завершён ===
