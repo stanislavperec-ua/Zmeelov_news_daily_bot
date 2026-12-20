@@ -1,141 +1,3 @@
-[2026-12-14 11:01:14] Попытка 1 (qwen/qwen3.8-27b) для: New law bans Japanese princess from beco
-[2026-12-14 11:01:24] Успешно, получено 425 символов. Заголовок: Японская принцесса Аико лишена права на престол из-за нового закона, который закрепляет мужской принцип наследования
-[2026-12-14 11:01:24] Обрабатываю: Mosque shooting victim was working his first day as a volunt | https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victi
-[2026-12-14 11:01:36] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/nation/2026/12/12/mosque-shoo
-[2026-12-14 11:01:36] Попытка 1 (qwen/qwen3.8-27b) для: Mosque shooting victim was working his f
-[2026-12-14 11:01:37] Успешно, получено 343 символов. Заголовок: Жертва стрельбы в мечети вышел на первую смену волонтёра
-[2026-12-14 11:01:37] Обрабатываю: One of the biggest meteor showers of the year peaks Sunday.  | https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-pe
-[2026-12-14 11:01:37] Полный текст получен (3000 символов)
-[2026-12-14 11:01:37] Попытка 1 (qwen/qwen3.8-27b) для: One of the biggest meteor showers of the
-[2026-12-14 11:01:46] Успешно, получено 647 символов. Заголовок: Пик метеорного потока Геминиды ожидается в ночь с 13 на 14 декабря 2026 года
-[2026-12-14 11:01:50] Пауза 60 секунд...
-[2026-12-14 11:02:52] Пауза 60 секунд...
-[2026-12-14 11:03:53] Пауза 60 секунд...
-[2026-12-14 11:04:53] sent_urls.txt обрезан: 304 -> 300
-[2026-12-14 11:04:53] === Блок midday завершён ===
-[2026-12-14 16:01:03] Загружено 300 уже отправленных новостей
-[2026-12-14 16:01:03] === Запуск блока: evening (тест: False) ===
-[2026-12-14 16:01:03] Story memory: 102 headlines from the last 96 h
-[2026-12-14 16:01:03] Заблокированный источник (sports.yahoo.com): Fantasy Football Week 14 Start ' Em Sit 
-[2026-12-14 16:01:03] Неизвестный источник (eonline.com): Wife of The Killers’ Dave Keuning Jumps 
-[2026-12-14 16:01:03] Заблокированный источник (nypost.com): Inside Josh Allen’s stunning struggles —
-[2026-12-14 16:01:03] Неизвестный источник (usatoday.com): A monstrous El Niño is peaking soon and 
-[2026-12-14 16:01:03] Неизвестный источник (theregister.com): Voyager 1 resumes talking to engineers a
-[2026-12-14 16:01:03] Заблокированный источник (sports.yahoo.com): 'Poatan is back': Josh Hokit, other pros
-[2026-12-14 16:01:03] Неизвестный источник (variety.com): ‘SNL’ Host Robert De Niro Bashes Trump: 
-[2026-12-14 16:01:03] Неизвестный источник (pcmag.com): HP OmniBook 5 14 (Intel) Review: Premium
-[2026-12-14 16:01:03] Пропускаю уже отправленную: One of the biggest meteor showers of the year peak
-[2026-12-14 16:01:03] Старая новость (2026-12-12T13:11:12Z): NASA’s Roman Space Telescope reveals the
-[2026-12-14 16:01:03] Старая новость (2026-12-11T21:53:53Z): Fed's rate hike just made your holiday s
-[2026-12-14 16:01:03] Старая новость (2026-12-11T20:31:00Z): Nvidia’s Jensen Huang frustrates Congres
-[2026-12-14 16:01:03] Старая новость (2026-12-11T16:49:00Z): Apple’s new iPhone lineup next year is h
-[2026-12-14 16:01:03] Мировые новости: найдено 11 после фильтрации
-[2026-12-14 16:01:05] Редакторский отбор: выбраны позиции [2, 5, 1, 8]
-[2026-12-14 16:01:06] RSS Ukrinform: 30 записей
-[2026-12-14 16:01:07] RSS Ukrinform: 30 записей
-[2026-12-14 16:01:07] RSS Euromaidan Press: 29 записей
-[2026-12-14 16:01:07] Старая новость (2026-12-12T15:52:51Z): Serbian explosives plant linked to shell
-[2026-12-14 16:01:07] Старая новость (2026-12-12T02:15:43Z): Ukraine is forming a US-style permanent 
-[2026-12-14 16:01:07] Старая новость (2026-12-12T01:27:47Z): The Russians are falling back. They’ve g
-[2026-12-14 16:01:07] Старая новость (2026-12-11T16:25:28Z): New Russian strikes leave Kherson unable
-[2026-12-14 16:01:07] Старая новость (2026-12-11T16:20:55Z): Russian strike on a Zaporizhzhia city bu
-[2026-12-14 16:01:07] Старая новость (2026-12-11T14:52:51Z): Putin’s war math: 8,100 km² claimed, abo
-[2026-12-14 16:01:07] Старая новость (2026-12-11T14:47:09Z): Putin calls signed guarantees worthless,
-[2026-12-14 16:01:07] Старая новость (2026-12-11T14:32:55Z): Car blast in central Kyiv kills four, re
-[2026-12-14 16:01:07] Старая новость (2026-12-11T14:10:18Z): Ukraine passes 2027 budget, putting $108
-[2026-12-14 16:01:08] NewsAPI (мировые про Украину): пришло 50 статей
-[2026-12-14 16:01:08] Нет фото: Putin will join G-20 on Zoom, Trump says
-[2026-12-14 16:01:08] Спорт, пропускаю: ‘Please forgive me’: Anthony Joshua apol
-[2026-12-14 16:01:08] Заблокированный источник (rt-english.com): Russia has deployed Sarmat ICBMs – Putin
-[2026-12-14 16:01:08] Заблокированный источник (rt-english.com): This phone call could change the course 
-[2026-12-14 16:01:08] Нет фото: Putin: Russland stellt Sarmat-Raketensys
-[2026-12-14 16:01:08] Заблокированный источник (biztoc.com): Putin, Trump Finalize Prisoner Swap Duri
-[2026-12-14 16:01:08] Нет фото: G20 must remember Russia is the ‘aggress
-[2026-12-14 16:01:08] Not a news item (listing, forum post), skipping: Show HN: CoreCommerce – Lightweight pure
-[2026-12-14 16:01:08] Заблокированный источник (rt-english.com): Poland blocking Ukraine’s EU membership 
-[2026-12-14 16:01:08] Заблокированный источник (biztoc.com): Russia says it hit 3 Ukrainian power sub
-[2026-12-14 16:01:08] Нет фото: „Die Fabrik hat die Ukraine beliefert“ K
-[2026-12-14 16:01:08] Спорт, пропускаю: 'Looks like a man' backlash: Aryna Sabal
-[2026-12-14 16:01:08] Заблокированный источник (biztoc.com): Zelenskyy warns partners against welcomi
-[2026-12-14 16:01:08] Нет фото: L’annuncio di Putin: “Il Sarmat è operat
-[2026-12-14 16:01:08] Нет фото: Russia says it struck 3 cargo ships near
-[2026-12-14 16:01:08] Нет фото: Serbien: 1800 Verletzte und 13 Tote bei 
-[2026-12-14 16:01:08] Нет фото: Guerra Ucraina-Russia, le notizie in dir
-[2026-12-14 16:01:08] Нет фото: Ucraina, ultime notizie. Putin: «Russia 
-[2026-12-14 16:01:08] Заблокированный источник (biztoc.com): Zelensky, Stubb 'coordinate positions' a
-[2026-12-14 16:01:08] Нет фото: Trump angeblich sicher: Putin stoppt Esk
-[2026-12-14 16:01:08] Нет фото: G20-Gipfel: Viele Schwerpunkte - aber de
-[2026-12-14 16:01:08] Нет фото: Serbia increases security at military fa
-[2026-12-14 16:01:08] Заблокированный источник (breitbart.com): Serbian Authorities Consider Potential S
-[2026-12-14 16:01:08] Same story twice in candidates: Russia announces plan to halt fire over both Chris
-[2026-12-14 16:01:08] Same story twice in candidates: Ukrainian forces strike Taganrog plant producing M
-[2026-12-14 16:01:08] Same story twice in candidates: Russian drone attack targets rescue workers in Zap
-[2026-12-14 16:01:08] Same story twice in candidates: Ukraine's General Staff confirms strike on synthet
-[2026-12-14 16:01:08] Same story twice in candidates: Ukrainian forces strike Russian logistics at three
-[2026-12-14 16:01:08] Same story twice in candidates: Zelensky says U.S. delaying delivery of intercepto
-[2026-12-14 16:01:08] Same story twice in candidates: Land Forces deploying helicopters to counter Russi
-[2026-12-14 16:01:08] Same story twice in candidates: Ukrainian Defense Forces strike Russian Iskander m
-[2026-12-14 16:01:08] Same story twice in candidates: Ukrainian Land Forces operating underground traini
-[2026-12-14 16:01:08] Same story twice in candidates: Marines describe drone rescue of ATO veteran from 
-[2026-12-14 16:01:08] Same story twice in candidates: Russian forces keep trying to advance toward Zapor
-[2026-12-14 16:01:08] Same story twice in candidates: Russian attack on industrial facility in Dnipro le
-[2026-12-14 16:01:08] Same story twice in candidates: Nighttime drone attack damages homes in Vinnytsia 
-[2026-12-14 16:01:08] Same story twice in candidates: Russian strikes injure two people in Kharkiv regio
-[2026-12-14 16:01:08] Same story twice in candidates: Drone attack sparks fire near aircraft factory in 
-[2026-12-14 16:01:08] Same story twice in candidates: Drone debris damages food processing plant in Cher
-[2026-12-14 16:01:08] Same story twice in candidates: Air defences shoot down 93 Russian drones targetin
-[2026-12-14 16:01:08] Same story twice in candidates: War update: 157 clashes on front lines over past d
-[2026-12-14 16:01:08] Same story twice in candidates: Russian forces attack transport infrastructure in 
-[2026-12-14 16:01:08] Same story twice in candidates: Russian attack damages over ten houses, power line
-[2026-12-14 16:01:08] Same story twice in candidates: Russia's war casualty toll in Ukraine up by 2,711 
-[2026-12-14 16:01:08] Same story twice in candidates: Two police officers killed in Dnipropetrovsk regio
-[2026-12-14 16:01:08] Same story twice in candidates: Chemical plant catches fire in Russia's Voronezh a
-[2026-12-14 16:01:08] Same story twice in candidates: Zelenskyy urges allies not to embrace Russia as at
-[2026-12-14 16:01:08] Same story twice in candidates: As Trump welcomes Russia to G20, Zelenskyy appeals
-[2026-12-14 16:01:08] Same story twice in candidates: Zelenskyy warns partners against welcoming Russia 
-[2026-12-14 16:01:08] Украинские новости: найдено 59 после фильтрации
-[2026-12-14 16:01:11] Редакторский отбор: выбраны позиции [9, 8]
-[2026-12-14 16:01:11] NewsAPI (Харьков, все издания): пришло 4 статей
-[2026-12-14 16:01:12] RSS Ukrinform: 30 записей
-[2026-12-14 16:01:13] RSS Ukrinform: 30 записей
-[2026-12-14 16:01:13] RSS Euromaidan Press: 29 записей
-[2026-12-14 16:01:13] Заблокированный источник (dailymail.com): Ukrainian soldier who lost his limbs in 
-[2026-12-14 16:01:13] Заблокированный источник (biztoc.com): Ukraine under another wave of Russian ai
-[2026-12-14 16:01:13] Старая новость (2026-12-12T15:52:51Z): Serbian explosives plant linked to shell
-[2026-12-14 16:01:13] Старая новость (2026-12-12T02:15:43Z): Ukraine is forming a US-style permanent 
-[2026-12-14 16:01:13] Старая новость (2026-12-12T01:27:47Z): The Russians are falling back. They’ve g
-[2026-12-14 16:01:13] Старая новость (2026-12-11T16:25:28Z): New Russian strikes leave Kherson unable
-[2026-12-14 16:01:13] Старая новость (2026-12-11T16:20:55Z): Russian strike on a Zaporizhzhia city bu
-[2026-12-14 16:01:13] Старая новость (2026-12-11T14:52:51Z): Putin’s war math: 8,100 km² claimed, abo
-[2026-12-14 16:01:13] Старая новость (2026-12-11T14:47:09Z): Putin calls signed guarantees worthless,
-[2026-12-14 16:01:13] Старая новость (2026-12-11T14:32:55Z): Car blast in central Kyiv kills four, re
-[2026-12-14 16:01:13] Старая новость (2026-12-11T14:10:18Z): Ukraine passes 2027 budget, putting $108
-[2026-12-14 16:01:13] Same story twice in candidates: Russian strikes injure two people in Kharkiv regio
-[2026-12-14 16:01:13] Харьков: найдена новость: Russian strikes injure two people in Kharkiv regio
-[2026-12-14 16:01:15] Обрабатываю: Israel’s Eisenkot to establish inquiry into October 7 attack | https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establis
-[2026-12-14 16:01:16] Полный текст получен (2301 символов)
-[2026-12-14 16:01:16] Попытка 1 (qwen/qwen3.8-27b) для: Israel’s Eisenkot to establish inquiry i
-[2026-12-14 16:01:17] Успешно, получено 746 символов. Заголовок: Израильский премьер Гади Айзенкот утвердил создание государственной комиссии по расследованию событий 7 октября 2023 года
-[2026-12-14 16:01:17] Обрабатываю: Banks scramble to block a credit card rate cap as Washington | https://apnews.com/article/credit-cards-interest-cap-trump-warren-bank
-[2026-12-14 16:01:17] Попытка 1 (qwen/qwen3.8-27b) для: Banks scramble to block a credit card ra
-[2026-12-14 16:01:25] Text to rewrite: В прогнозе появились рынки, инвесторы, курсы или цены, о кот
-[2026-12-14 16:01:30] Попытка 2 (qwen/qwen3.8-27b) для: Banks scramble to block a credit card ra
-[2026-12-14 16:01:31] Text to rewrite: В тексте остались английские слова: bipartisan. Замени их ру
-[2026-12-14 16:01:36] Попытка 3 (qwen/qwen3.8-27b) для: Banks scramble to block a credit card ra
-[2026-12-14 16:02:22] Успешно, получено 461 символов. Заголовок: Банки США активно лоббируют отмену плана по ограничению процентных ставок по кредитным картам
-[2026-12-14 16:02:22] Обрабатываю: Putin will join G-20 on Zoom, Trump says | https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-2
-[2026-12-14 16:02:34] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/politics/2026/12/13/putin-wil
-[2026-12-14 16:02:34] Попытка 1 (qwen/qwen3.8-27b) для: Putin will join G-20 on Zoom, Trump says
-[2026-12-14 16:02:34] Успешно, получено 338 символов. Заголовок: Трамп заявил, что Путин подключится к саммиту G20 по видеосвязи
-[2026-12-14 16:02:34] Обрабатываю: ‘The first major clip election’: Democrats race to build out | https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-s
-[2026-12-14 16:02:34] Попытка 1 (qwen/qwen3.8-27b) для: ‘The first major clip election’: Democra
-[2026-12-14 16:02:35] Успешно, получено 514 символов. Заголовок: Демократы готовятся к выборам 2028 года через цифровые клипы
-[2026-12-14 16:02:38] Пауза 60 секунд...
-[2026-12-14 16:03:39] Пауза 60 секунд...
-[2026-12-14 16:04:40] Пауза 60 секунд...
-[2026-12-14 16:05:43] Repeat dropped: Russian strikes injure two people in Kharkiv region over 24 hours ~ Russian attacks damage petrol stations and private homes in Kharkiv re
-[2026-12-14 16:05:43] Обрабатываю: Ukraine to receive USD 280M from World Bank for social benef | https://www.ukrinform.net/rubric-economy/4195042-ukraine-to-receive-us
-[2026-12-14 16:05:44] Полный текст получен (1179 символов)
 [2026-12-14 16:05:44] Попытка 1 (qwen/qwen3.8-27b) для: Ukraine to receive USD 280M from World B
 [2026-12-14 16:05:45] Успешно, получено 525 символов. Заголовок: Мировой банк выделит Украине 280 млн долларов на социальные выплаты
 [2026-12-14 16:05:45] Обрабатываю: Zelensky says U.S. delaying delivery of interceptors for NAS | https://www.ukrinform.net/rubric-ato/4195052-zelensky-says-us-delaying
@@ -2998,3 +2860,141 @@
 [2026-12-20 06:08:44] Пауза 60 секунд...
 [2026-12-20 06:09:46] sent_urls.txt обрезан: 307 -> 300
 [2026-12-20 06:09:46] === Блок morning завершён ===
+[2026-12-20 08:01:09] Загружено 300 уже отправленных новостей
+[2026-12-20 08:01:09] === Запуск блока: ai_morning (тест: False) ===
+[2026-12-20 08:01:09] Story memory: 100 headlines from the last 96 h
+[2026-12-20 08:01:09] RSS The Guardian: код 403
+[2026-12-20 08:01:09] RSS Wired: 10 записей
+[2026-12-20 08:01:09] RSS TechCrunch: код 403
+[2026-12-20 08:01:09] RSS Ars Technica: 20 записей
+[2026-12-20 08:01:09] RSS MIT Technology Review: 10 записей
+[2026-12-20 08:01:09] RSS BBC News: 21 записей
+[2026-12-20 08:01:10] RSS IEEE Spectrum: 30 записей
+[2026-12-20 08:01:10] AI feeds: 1 candidates from quality outlets
+[2026-12-20 08:01:10] NewsAPI (AI): пришло 57 статей
+[2026-12-20 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): Russia warns of Nato war by 2030; sets s
+[2026-12-20 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): Palantir CEO Alex Karp says that he can 
+[2026-12-20 08:01:10] Неизвестный источник (bleedingcool.com): Superman #45 Preview: Jimmy Olsen's Ring
+[2026-12-20 08:01:10] Неизвестный источник (m.economictimes.com): Aurobindo Pharma buys 70% stake in US su
+[2026-12-20 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): AI to direct planes, humans to step in d
+[2026-12-20 08:01:10] Нет фото: Anthropic expands Claude safeguards on A
+[2026-12-20 08:01:10] Неизвестный источник (siliconangle.com): Chipmaker Renesas to acquire industrial 
+[2026-12-20 08:01:10] Неизвестный источник (aws.amazon.com): Managing vulnerabilities across the soft
+[2026-12-20 08:01:10] Неизвестный источник (siliconangle.com): Foundation Friday: Google, OpenAI and Me
+[2026-12-20 08:01:10] Неизвестный источник (punchng.com): Lagos licenses eight firms to generate, 
+[2026-12-20 08:01:10] Not a news item (listing, forum post), skipping: Modelling the effect of temperature and 
+[2026-12-20 08:01:10] Неизвестный источник (pymnts.com): Fiserv Forms Security Unit to Help Banks
+[2026-12-20 08:01:10] Неизвестный источник (newyorker.com): “Dunesday” Is Upon Us
+[2026-12-20 08:01:10] Неизвестный источник (lockergnome.com): IETF RFC 2321 Prescribed RITA, a 51.25 c
+[2026-12-20 08:01:10] Неизвестный источник (cointelegraph.com): Bittensor upgrades to quantum-resistant 
+[2026-12-20 08:01:10] Неизвестный источник (snopes.com): Did Trump give El-Sayed 24-hour ultimatu
+[2026-12-20 08:01:10] Неизвестный источник (slashfilm.com): The Best Social Network Sequel Of 2026 I
+[2026-12-20 08:01:10] Неизвестный источник (thewrap.com): The 25 Best Films of 2026
+[2026-12-20 08:01:10] Неизвестный источник (hackernoon.com): 10 SOC 2 Compliance Platforms to Have on
+[2026-12-20 08:01:10] Неизвестный источник (radaronline.com): Donald Trump's Daughter-in-Law Lara Bump
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Pretax profit falls at Vodafone Ireland
+[2026-12-20 08:01:10] Неизвестный источник (spectrum.ieee.org): Powering Progress With Renewable Energy
+[2026-12-20 08:01:10] Неизвестный источник (gothamist.com): NYC's new subway gates to cost way more 
+[2026-12-20 08:01:10] Неизвестный источник (mobilesyrup.com): The biggest tech stories of 2026 [SyrupC
+[2026-12-20 08:01:10] Неизвестный источник (shows.acast.com): The biggest tech stories of 2026
+[2026-12-20 08:01:10] Неизвестный источник (business-standard.com): Lentra plans AI platform for banks, eyes
+[2026-12-20 08:01:10] Неизвестный источник (ibtimes.com.au): Fortinet Shares Jump Nearly 9% Even Thou
+[2026-12-20 08:01:10] Неизвестный источник (ibtimes.com.au): A10 Networks Rallies 9% as Shares Climb 
+[2026-12-20 08:01:10] Неизвестный источник (creativecommons.org): Building the Commons Locally: Four Celeb
+[2026-12-20 08:01:10] Неизвестный источник (creativecommons.org): Building the Commons Locally: Four Celeb
+[2026-12-20 08:01:10] Неизвестный источник (pymnts.com): Senators Seek More Funding for NIST, Man
+[2026-12-20 08:01:10] Неизвестный источник (oreilly.com): Keeping the Exit Open: An Architecture o
+[2026-12-20 08:01:10] Неизвестный источник (siliconangle.com): Cleaning robot maker LionsBot raises $84
+[2026-12-20 08:01:10] Неизвестный источник (foxnews.com): Kevin McCarthy warns Democrat-led Congre
+[2026-12-20 08:01:10] Неизвестный источник (landezine.com): ASLA+IFLA 2027 in Chicago invites presen
+[2026-12-20 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): Andhra Pradesh plans 15,000-acre industr
+[2026-12-20 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): What India sold, what India bought: Deco
+[2026-12-20 08:01:10] Неизвестный источник (siliconangle.com): AI hits the government buzzsaw, encrypti
+[2026-12-20 08:01:10] Нет фото: steuermaschine 0.51.1
+[2026-12-20 08:01:10] Нет фото: Why It’s So Hard to Spy on China
+[2026-12-20 08:01:10] Неизвестный источник (siliconangle.com): Savitar Enterprises raises $45M for its 
+[2026-12-20 08:01:10] Заблокированный источник (journals.plos.org): Pseudorabies virus UL8 stabilizes FAM134
+[2026-12-20 08:01:10] Заблокированный источник (journals.plos.org): Deep learning-based automated classifica
+[2026-12-20 08:01:10] Заблокированный источник (dailymail.com): I'm a hacker who has worked on both side
+[2026-12-20 08:01:10] Неизвестный источник (en.protothema.gr): Finland’s border with Russia: A 200km fe
+[2026-12-20 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): Free campus Wi-Fi to bridge the digital 
+[2026-12-20 08:01:10] Неизвестный источник (techradar.com): Can AI help retailers stay one step ahea
+[2026-12-20 08:01:10] Неизвестный источник (business-standard.com): Indian crypto exchanges remain positive 
+[2026-12-20 08:01:10] Неизвестный источник (newyorker.com): The Neutered Drama of “Artificial”
+[2026-12-20 08:01:10] Неизвестный источник (en.antaranews.com): KPJ Healthcare Launches First Cancer Cen
+[2026-12-20 08:01:10] Неизвестный источник (ibtimes.com.au): '$40 Billion of Sales Gone': Jensen Huan
+[2026-12-20 08:01:10] Неизвестный источник (bitcoinfoundation.org): Bitcoin Falls Below $45,000 as Ethereum 
+[2026-12-20 08:01:10] Неизвестный источник (pymnts.com): 49% of AI-Curious Consumers Would Let Ag
+[2026-12-20 08:01:10] Нет фото: steuermaschine 0.50.0
+[2026-12-20 08:01:10] Нет фото: steuermaschine 0.49.1
+[2026-12-20 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): While the US government officials say th
+[2026-12-20 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): TOI Defence HQ Conclave: From AI to coun
+[2026-12-20 08:01:10] AI news: 1 candidates from quality and trusted outlets
+[2026-12-20 08:01:10] Not enough quality AI candidates, adding second-tier outlets
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Russia warns of Nato war by 2030; sets six priorit
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Palantir CEO Alex Karp says that he can tell withi
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Superman #45 Preview: Jimmy Olsen's Ring Won't Bud
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Aurobindo Pharma buys 70% stake in US supplements 
+[2026-12-20 08:01:10] Нет фото: Anthropic expands Claude safeguards on A
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Chipmaker Renesas to acquire industrial software p
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Managing vulnerabilities across the software lifec
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Lagos licenses eight firms to generate, distribute
+[2026-12-20 08:01:10] Not a news item (listing, forum post), skipping: Modelling the effect of temperature and 
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: “Dunesday” Is Upon Us
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: IETF RFC 2321 Prescribed RITA, a 51.25 cm Rubber C
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Bittensor upgrades to quantum-resistant signatures
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Did Trump give El-Sayed 24-hour ultimatum to step 
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: The Best Social Network Sequel Of 2026 Isn't The S
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: The 25 Best Films of 2026
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: 10 SOC 2 Compliance Platforms to Have on Your Rada
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Donald Trump's Daughter-in-Law Lara Bumped to Sund
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Pretax profit falls at Vodafone Ireland
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Powering Progress With Renewable Energy
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: NYC's new subway gates to cost way more than simil
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: The biggest tech stories of 2026 [SyrupCast]
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: The biggest tech stories of 2026
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Fortinet Shares Jump Nearly 9% Even Though Wells F
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: A10 Networks Rallies 9% as Shares Climb Well Above
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Building the Commons Locally: Four Celebrations of
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Building the Commons Locally: Four Celebrations of
+[2026-12-20 08:01:10] Пропускаю уже отправленную: Senators Seek More Funding for NIST, Mandatory AI 
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Cleaning robot maker LionsBot raises $84.4M to exp
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: ASLA+IFLA 2027 in Chicago invites presentation pro
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Andhra Pradesh plans 15,000-acre industrial city o
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: What India sold, what India bought: Decoding the c
+[2026-12-20 08:01:10] Нет фото: steuermaschine 0.51.1
+[2026-12-20 08:01:10] Нет фото: Why It’s So Hard to Spy on China
+[2026-12-20 08:01:10] Заблокированный источник (journals.plos.org): Pseudorabies virus UL8 stabilizes FAM134
+[2026-12-20 08:01:10] Заблокированный источник (journals.plos.org): Deep learning-based automated classifica
+[2026-12-20 08:01:10] Заблокированный источник (dailymail.com): I'm a hacker who has worked on both side
+[2026-12-20 08:01:10] Пропускаю уже отправленную: Finland’s border with Russia: A 200km fence, AI-po
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Free campus Wi-Fi to bridge the digital gap in hig
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Indian crypto exchanges remain positive even as Bi
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: The Neutered Drama of “Artificial”
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: KPJ Healthcare Launches First Cancer Centre of Exc
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: '$40 Billion of Sales Gone': Jensen Huang's Privat
+[2026-12-20 08:01:10] Не про ИИ, пропускаю: Bitcoin Falls Below $45,000 as Ethereum Overtakes 
+[2026-12-20 08:01:10] Нет фото: steuermaschine 0.50.0
+[2026-12-20 08:01:10] Нет фото: steuermaschine 0.49.1
+[2026-12-20 08:01:10] AI news: 13 candidates after filtering
+[2026-12-20 08:01:12] Редакторский отбор: выбраны позиции [2, 1, 7, 12]
+[2026-12-20 08:01:14] Обрабатываю: AI to direct planes, humans to step in during emergencies? F | https://timesofindia.indiatimes.com/world/us/ai-to-direct-planes-human
+[2026-12-20 08:01:14] Попытка 1 (qwen/qwen3.8-27b) для: AI to direct planes, humans to step in d
+[2026-12-20 08:01:15] Успешно, получено 368 символов. Заголовок: FAA тестирует ИИ для управления самолетами на высоте
+[2026-12-20 08:01:15] Обрабатываю: I asked an AI bot to make my phone calls. Here's what happen | https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&amp;at
+[2026-12-20 08:01:15] Полный текст получен (3000 символов)
+[2026-12-20 08:01:15] Попытка 1 (qwen/qwen3.8-27b) для: I asked an AI bot to make my phone calls
+[2026-12-20 08:01:16] Успешно, получено 904 символов. Заголовок: ИИ-боты начали массово совершать звонки от имени пользователей
+[2026-12-20 08:01:16] Обрабатываю: Kevin McCarthy warns Democrat-led Congress that restricting  | https://www.foxnews.com/politics/kevin-mccarthy-warns-democrat-led-con
+[2026-12-20 08:01:16] Полный текст получен (3000 символов)
+[2026-12-20 08:01:16] Попытка 1 (qwen/qwen3.8-27b) для: Kevin McCarthy warns Democrat-led Congre
+[2026-12-20 08:01:17] Успешно, получено 918 символов. Заголовок: Кевин Маккарти предупредил Конгресс США о рисках для национальной безопасности
+[2026-12-20 08:01:17] Обрабатываю: TOI Defence HQ Conclave: From AI to counter-drone systems, h | https://timesofindia.indiatimes.com/defence/news/toi-defence-hq-concla
+[2026-12-20 08:01:18] Полный текст получен (3000 символов)
+[2026-12-20 08:01:18] Попытка 1 (qwen/qwen3.8-27b) для: TOI Defence HQ Conclave: From AI to coun
+[2026-12-20 08:02:19] Успешно, получено 1020 символов. Заголовок: Индийская армия внедряет ИИ и системы против дронов для подготовки к будущим войнам
+[2026-12-20 08:02:21] Пауза 60 секунд...
+[2026-12-20 08:03:22] Пауза 60 секунд...
+[2026-12-20 08:04:22] Пауза 60 секунд...
+[2026-12-20 08:05:23] sent_urls.txt обрезан: 304 -> 300
+[2026-12-20 08:05:23] === Блок ai_morning завершён ===
