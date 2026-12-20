@@ -1,50 +1,3 @@
-[2026-12-14 16:05:44] Попытка 1 (qwen/qwen3.8-27b) для: Ukraine to receive USD 280M from World B
-[2026-12-14 16:05:45] Успешно, получено 525 символов. Заголовок: Мировой банк выделит Украине 280 млн долларов на социальные выплаты
-[2026-12-14 16:05:45] Обрабатываю: Zelensky says U.S. delaying delivery of interceptors for NAS | https://www.ukrinform.net/rubric-ato/4195052-zelensky-says-us-delaying
-[2026-12-14 16:05:46] Полный текст получен (1250 символов)
-[2026-12-14 16:05:46] Попытка 1 (qwen/qwen3.8-27b) для: Zelensky says U.S. delaying delivery of 
-[2026-12-14 16:05:48] Успешно, получено 603 символов. Заголовок: Зеленский заявил о задержке поставок перехватчиков для NASAMS и Patriot
-[2026-12-14 16:05:48] Обрабатываю: 67-year-old suspect wanted over killing of two police office | https://www.ukrinform.net/rubric-crime/4195143-67yearold-suspect-wante
-[2026-12-14 16:05:49] Полный текст получен (1353 символов)
-[2026-12-14 16:05:49] Попытка 1 (qwen/qwen3.8-27b) для: 67-year-old suspect wanted over killing 
-[2026-12-14 16:05:50] Ответ модели без нужной структуры (1213 символов): Полиция Украины разыскивает 67-летнего Валерия Крамаренко, который подозревается в убийстве двух полицейских и военнослужащего в Камянском районе Днепропетровской области. Инцидент произошел в ночь на
-[2026-12-14 16:05:55] Попытка 2 (qwen/qwen3.8-27b) для: 67-year-old suspect wanted over killing 
-[2026-12-14 16:06:51] Успешно, получено 698 символов. Заголовок: Полиция Днепропетровской области разыскивает 67-летнего Валерия Крамаренко, подозреваемого в убийстве двух полицейских и военнослужащего
-[2026-12-14 16:06:59] Ошибка отправки сообщения с превью: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-[2026-12-14 16:07:03] Пауза 60 секунд...
-[2026-12-14 16:08:04] Пауза 60 секунд...
-[2026-12-14 16:09:04] Ошибка отправки сообщения с превью: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-[2026-12-14 16:09:06] sent_urls.txt обрезан: 307 -> 300
-[2026-12-14 16:09:06] === Блок evening завершён ===
-[2026-12-14 18:01:06] Загружено 300 уже отправленных новостей
-[2026-12-14 18:01:06] === Запуск блока: ai_evening (тест: False) ===
-[2026-12-14 18:01:06] Story memory: 102 headlines from the last 96 h
-[2026-12-14 18:01:06] RSS The Guardian: код 403
-[2026-12-14 18:01:07] RSS Wired: 10 записей
-[2026-12-14 18:01:07] RSS TechCrunch: код 403
-[2026-12-14 18:01:07] RSS Ars Technica: 20 записей
-[2026-12-14 18:01:07] RSS MIT Technology Review: 10 записей
-[2026-12-14 18:01:08] RSS BBC News: 21 записей
-[2026-12-14 18:01:08] RSS IEEE Spectrum: 30 записей
-[2026-12-14 18:01:08] AI feeds: 7 candidates from quality outlets
-[2026-12-14 18:01:08] NewsAPI (AI): пришло 37 статей
-[2026-12-14 18:01:08] Нет фото: steuermaschine 0.37.0
-[2026-12-14 18:01:08] Нет фото: steuermaschine 0.36.0
-[2026-12-14 18:01:08] Неизвестный источник (gcaptain.com): Global Trade Chases AI Demand With Suez 
-[2026-12-14 18:01:08] Нет фото: steuermaschine 0.35.0
-[2026-12-14 18:01:08] Неизвестный источник (bitcoinfoundation.org): What Is AI Mining in Crypto? Best AI Min
-[2026-12-14 18:01:08] Неизвестный источник (arrowheadpride.com): How to watch Chiefs-Bengals Week 14: TV 
-[2026-12-14 18:01:08] Неизвестный источник (timesofindia.indiatimes.com): Kumaon University awards 285 PhD degrees
-[2026-12-14 18:01:08] Не про ИИ, пропускаю: Using AI can change the way you think, says neuros
-[2026-12-14 18:01:08] Неизвестный источник (earthdailyrecord.com): XRP Recovery Faces Volume Hurdles Despit
-[2026-12-14 18:01:08] Нет фото: Russia’s Coming War on Europe
-[2026-12-14 18:01:08] Нет фото: liquid-networks added to PyPI
-[2026-12-14 18:01:08] Неизвестный источник (livemint.com): Blue Dart eyes Indian Railways tie-up, c
-[2026-12-14 18:01:08] Not a news item (listing, forum post), skipping: Show HN: OpenNN – a C++ neural network l
-[2026-12-14 18:01:08] Не про ИИ, пропускаю: In the Hot Debate on the Origins of Life, Scientis
-[2026-12-14 18:01:08] Неизвестный источник (bitcoinfoundation.org): Bitcoin ETFs Pull In $570M to End Six We
-[2026-12-14 18:01:08] Нет фото: pywhibo added to PyPI
-[2026-12-14 18:01:08] Неизвестный источник (business-standard.com): India-Canada CEPA to boost minerals, tec
 [2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.4
 [2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.3
 [2026-12-14 18:01:08] Нет фото: steuermaschine 0.33.2
@@ -2998,3 +2951,50 @@
 [2026-12-20 08:04:22] Пауза 60 секунд...
 [2026-12-20 08:05:23] sent_urls.txt обрезан: 304 -> 300
 [2026-12-20 08:05:23] === Блок ai_morning завершён ===
+[2026-12-20 11:01:11] Загружено 300 уже отправленных новостей
+[2026-12-20 11:01:11] === Запуск блока: midday (тест: False) ===
+[2026-12-20 11:01:11] Story memory: 104 headlines from the last 96 h
+[2026-12-20 11:01:11] Неизвестный источник (espn.com): Curt Cignetti rues goal-line disaster th
+[2026-12-20 11:01:11] Неизвестный источник (deseret.com): 3 takeaways from BYU’s win over Indiana 
+[2026-12-20 11:01:11] Неизвестный источник (eonline.com): Enrique Iglesias Shares Promise He Made 
+[2026-12-20 11:01:11] Неизвестный источник (hollywoodreporter.com): Skydance to Make ‘Halo’ Movie, ‘Warcraft
+[2026-12-20 11:01:11] Неизвестный источник (sfchronicle.com): SFPD releases new details in off-duty fe
+[2026-12-20 11:01:11] Неизвестный источник (japantimes.co.jp): Japan approves sweeping overhaul of its 
+[2026-12-20 11:01:11] Неизвестный источник (foxnews.com): Who is the Brooklyn judge who released a
+[2026-12-20 11:01:11] Неизвестный источник (eonline.com): Robert Downey Jr., Chris Evans and More 
+[2026-12-20 11:01:11] Заблокированный источник (finance.yahoo.com): Anthropic market cap tops $2 trillion as
+[2026-12-20 11:01:11] Пропускаю уже отправленную: As measles cases close in on 10,000, CDC begins wo
+[2026-12-20 11:01:11] Неизвестный источник (space.com): The James Webb Space Telescope is finall
+[2026-12-20 11:01:11] Неизвестный источник (9to5mac.com): iOS 27.4 reveals new features coming to 
+[2026-12-20 11:01:11] Неизвестный источник (cbssports.com): USMNT go for flash over substance with R
+[2026-12-20 11:01:11] Неизвестный источник (pcmag.com): Sam Altman Says Skydive Is the Next iPho
+[2026-12-20 11:01:11] Неизвестный источник (9to5mac.com): Four Apple Watch AI apps to try, includi
+[2026-12-20 11:01:11] Неизвестный источник (sciencedaily.com): AI could spot early signs of Alzheimer’s
+[2026-12-20 11:01:11] Старая новость (2026-12-18T10:00:00Z): Sadness and fear weigh heavy as family a
+[2026-12-20 11:01:11] Старая новость (2026-12-18T09:35:00Z): Winter Solstice brings longest night bef
+[2026-12-20 11:01:11] Старая новость (2026-12-17T21:25:36Z): Potenial Ohio law seeks to repeal measle
+[2026-12-20 11:01:11] Старая новость (2026-12-17T21:11:41Z): Astronomer searches for true biblical 'S
+[2026-12-20 11:01:11] Мировые новости: найдено 10 после фильтрации
+[2026-12-20 11:01:13] Редакторский отбор: выбраны позиции [2, 8, 5, 9]
+[2026-12-20 11:01:15] Repeat dropped: Nearly a quarter of this year’s reported measles deaths were announced ~ As measles cases close in on 10,000, CDC begins work to regain control
+[2026-12-20 11:01:15] Обрабатываю: With Trump’s veto overridden, Epstein accusers sue Blanche o | https://www.washingtonpost.com/politics/2026/12/18/epstein-accusers-su
+[2026-12-20 11:01:28] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/politics/2026/12/18/epstein-a
+[2026-12-20 11:01:28] Попытка 1 (qwen/qwen3.8-27b) для: With Trump’s veto overridden, Epstein ac
+[2026-12-20 11:01:28] Успешно, получено 376 символов. Заголовок: Конгресс США отменил вето президента Дональда Трампа, приняв новый закон
+[2026-12-20 11:01:28] Обрабатываю: Rep. Cory Mills referred to DOJ over cash payments, alleged  | https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-
+[2026-12-20 11:01:29] Полный текст получен (3000 символов)
+[2026-12-20 11:01:29] Попытка 1 (qwen/qwen3.8-27b) для: Rep. Cory Mills referred to DOJ over cas
+[2026-12-20 11:01:40] Успешно, получено 1725 символов. Заголовок: Комитет по этике Палаты представителей США передал дело конгрессмена Кори Миллса в Министерство юстиции для расследования возможных уголовных преступлений
+[2026-12-20 11:01:40] Обрабатываю: "Time capsule" samples from 4.5-billion-year-old asteroid sh | https://www.cbsnews.com/news/nasa-samples-asteroid-bennu-life-building
+[2026-12-20 11:01:40] Полный текст получен (2475 символов)
+[2026-12-20 11:01:40] Попытка 1 (qwen/qwen3.8-27b) для: "Time capsule" samples from 4.5-billion-
+[2026-12-20 11:02:41] Успешно, получено 803 символов. Заголовок: Учёные проанализировали образцы астероида Бенну, доставленные миссией НАСА в 2023 году
+[2026-12-20 11:02:41] Обрабатываю: Nvidia offers new details of White House pressure campaign t | https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-wh
+[2026-12-20 11:02:41] Полный текст получен (3000 символов)
+[2026-12-20 11:02:41] Попытка 1 (qwen/qwen3.8-27b) для: Nvidia offers new details of White House
+[2026-12-20 11:03:04] Успешно, получено 813 символов. Заголовок: Юристы Nvidia раскрыли детали давления Белого дома на совет директоров компании
+[2026-12-20 11:03:07] Пауза 60 секунд...
+[2026-12-20 11:04:07] Пауза 60 секунд...
+[2026-12-20 11:05:08] Пауза 60 секунд...
+[2026-12-20 11:06:09] sent_urls.txt обрезан: 304 -> 300
+[2026-12-20 11:06:09] === Блок midday завершён ===
