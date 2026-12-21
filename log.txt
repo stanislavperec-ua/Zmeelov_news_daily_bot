@@ -1,44 +1,3 @@
-[2026-12-15 16:02:23] Успешно, получено 797 символов. Заголовок: Stellantis остановит девять заводов в Северной Америке для снижения запасов
-[2026-12-15 16:02:26] Пауза 60 секунд...
-[2026-12-15 16:03:26] Пауза 60 секунд...
-[2026-12-15 16:04:27] Пауза 60 секунд...
-[2026-12-15 16:05:28] Repeat dropped: FM Sybiha responds to Putin’s G20 remarks: Ukraine needs no advice fro ~ FM Sybiha says Putin has returned to his 2022-style lies in G20 speech
-[2026-12-15 16:05:28] Обрабатываю: Ukraine-Russia prisoner swap to take place on Belarusian bor | https://www.ukrinform.net/rubric-polytics/4195364-ukrainerussia-prison
-[2026-12-15 16:05:29] Полный текст получен (1275 символов)
-[2026-12-15 16:05:29] Попытка 1 (qwen/qwen3.8-27b) для: Ukraine-Russia prisoner swap to take pla
-[2026-12-15 16:05:30] Успешно, получено 676 символов. Заголовок: Обмен пленными между Украиной и Россией состоится 15 и 16 декабря на границе с Беларусью
-[2026-12-15 16:05:30] Обрабатываю: Ukraine receives $700 mln from World Bank to support busines | https://www.ukrinform.net/rubric-economy/4195459-ukraine-receives-700-
-[2026-12-15 16:05:32] Полный текст получен (1321 символов)
-[2026-12-15 16:05:32] Попытка 1 (qwen/qwen3.8-27b) для: Ukraine receives $700 mln from World Ban
-[2026-12-15 16:05:33] Успешно, получено 844 символов. Заголовок: Украина получила от Всемирного банка 700 млн долларов на поддержку бизнеса
-[2026-12-15 16:05:36] Пауза 60 секунд...
-[2026-12-15 16:06:36] sent_urls.txt обрезан: 306 -> 300
-[2026-12-15 16:06:36] === Блок evening завершён ===
-[2026-12-15 18:01:04] Загружено 300 уже отправленных новостей
-[2026-12-15 18:01:04] === Запуск блока: ai_evening (тест: False) ===
-[2026-12-15 18:01:04] Story memory: 98 headlines from the last 96 h
-[2026-12-15 18:01:04] RSS The Guardian: код 403
-[2026-12-15 18:01:04] RSS Wired: 10 записей
-[2026-12-15 18:01:04] RSS TechCrunch: код 403
-[2026-12-15 18:01:04] RSS Ars Technica: 20 записей
-[2026-12-15 18:01:04] RSS MIT Technology Review: 10 записей
-[2026-12-15 18:01:05] RSS BBC News: 21 записей
-[2026-12-15 18:01:05] RSS IEEE Spectrum: 30 записей
-[2026-12-15 18:01:05] AI feeds: 5 candidates from quality outlets
-[2026-12-15 18:01:06] NewsAPI (AI): пришло 60 статей
-[2026-12-15 18:01:06] Неизвестный источник (skift.com): AI Raises the Stakes for Control of Hote
-[2026-12-15 18:01:06] Неизвестный источник (reason.com): Fart Fetish Porn Is Booming. Blame Onlin
-[2026-12-15 18:01:06] Неизвестный источник (mediaite.com): Mediaite’s Most Influential in News Medi
-[2026-12-15 18:01:06] Неизвестный источник (ibtimes.com.au): How Much Money Does Meta Lose Per Hour W
-[2026-12-15 18:01:06] Неизвестный источник (researchbuzz.me): Hypothetical Armed Delivery Bots, Chip S
-[2026-12-15 18:01:06] Заблокированный источник (sputnikglobe.com): Microsoft Investigates Network Outage Af
-[2026-12-15 18:01:06] Неизвестный источник (siliconangle.com): Dell built the AI factory. The real batt
-[2026-12-15 18:01:06] Неизвестный источник (zycrypto.com): ‘I Am Not Selling’ — Vitalik Buterin Bac
-[2026-12-15 18:01:06] Нет фото: Strengthening Threat-Informed Defense wi
-[2026-12-15 18:01:06] Неизвестный источник (smarterarticles.co.uk): Politeness Is a Security Risk: Every Rep
-[2026-12-15 18:01:06] Неизвестный источник (ibtimes.com.au): SpaceX Stock Climbs Back Above IPO Price
-[2026-12-15 18:01:06] Неизвестный источник (timesofindia.indiatimes.com): Tripura Signs MoU With IIT Kharagpur to 
-[2026-12-15 18:01:06] Неизвестный источник (teenvogue.com): 16 Best K-pop Music Videos of 2026: Evan
 [2026-12-15 18:01:06] Неизвестный источник (cmswire.com): Why Agentic CX Needs an Orchestrated Eco
 [2026-12-15 18:01:06] Неизвестный источник (thewrap.com): Time’s Most Valuable Asset Isn’t Its Mag
 [2026-12-15 18:01:06] Неизвестный источник (siliconangle.com): Stag raises $10.2M to simulate code chan
@@ -2998,3 +2957,44 @@
 [2026-12-21 08:01:19] AI news: 0 candidates after filtering
 [2026-12-21 08:01:19] ⚠️ Блок <b>AI утро</b> (21.12.2026): новостей не найдено!
 [2026-12-21 08:01:19] === Блок ai_morning завершён ===
+[2026-12-21 11:01:16] Загружено 300 уже отправленных новостей
+[2026-12-21 11:01:16] === Запуск блока: midday (тест: False) ===
+[2026-12-21 11:01:16] Story memory: 95 headlines from the last 96 h
+[2026-12-21 11:01:16] Заблокированный источник (sports.yahoo.com): College Football Playoff: No. 11 Iowa be
+[2026-12-21 11:01:16] Неизвестный источник (democratandchronicle.com): Bills playoff picture: AFC East clinched
+[2026-12-21 11:01:16] Неизвестный источник (sciencedaily.com): Japanese scientists discover a powerful 
+[2026-12-21 11:01:16] Неизвестный источник (cbssports.com): Boise State Broncos vs. Texas Longhorns 
+[2026-12-21 11:01:16] Неизвестный источник (eonline.com): Jenny McCarthy Shares She "Almost Died" 
+[2026-12-21 11:01:16] Пропускаю уже отправленную: ICE prepares for nationwide arrests of Somali refu
+[2026-12-21 11:01:16] Неизвестный источник (wral.com): The Streets at Southpoint crowded with l
+[2026-12-21 11:01:16] Неизвестный источник (boxofficepro.com): EARLY WEEKEND ESTIMATES: Domestic Box Of
+[2026-12-21 11:01:16] Заблокированный источник (nypost.com): Deadly sickness surges across California
+[2026-12-21 11:01:16] Неизвестный источник (phys.org): First images from Roman telescope forete
+[2026-12-21 11:01:16] Неизвестный источник (warhammer-community.com): Christmas Countdown 19 – Wallpapers from
+[2026-12-21 11:01:16] Неизвестный источник (fool.com): The Top Stocks to Double Up on for 2027 
+[2026-12-21 11:01:16] Неизвестный источник (space.com): SpaceX launches 24 Amazon internet satel
+[2026-12-21 11:01:16] Старая новость (2026-12-19T02:57:49Z): New details emerge about Trump administr
+[2026-12-21 11:01:16] Старая новость (2026-12-18T17:03:03Z): GTA 6 Online Year-End Bet Sits at 1% as 
+[2026-12-21 11:01:16] Мировые новости: найдено 13 после фильтрации
+[2026-12-21 11:01:18] Редакторский отбор: выбраны позиции [3, 5, 6, 9]
+[2026-12-21 11:01:21] Repeat dropped: France deploys 70,000 police to stanch protests over high costs - The  ~ Retailers fear shopping disruption as France braces for pre-Christmas 
+[2026-12-21 11:01:21] Repeat dropped: Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US ~ Mike Waltz says if U.S. decides to intervene in Cuba, its people "will
+[2026-12-21 11:01:21] Обрабатываю: US intelligence sees Russian involvement in Serbian factory  | https://thehill.com/policy/international/6292978-u-s-suspects-russia-s
+[2026-12-21 11:01:21] Попытка 1 (qwen/qwen3.8-27b) для: US intelligence sees Russian involvement
+[2026-12-21 11:01:21] Успешно, получено 411 символов. Заголовок: США подозревают Россию в подрыве сербского завода
+[2026-12-21 11:01:21] Обрабатываю: Wall Street’s China Stock Bets Go Awry After 20% Market Rout | https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china
+[2026-12-21 11:01:21] Попытка 1 (qwen/qwen3.8-27b) для: Wall Street’s China Stock Bets Go Awry A
+[2026-12-21 11:01:22] Успешно, получено 391 символов. Заголовок: Стены Уолл-стрит разочарованы китайским рынком
+[2026-12-21 11:01:22] Обрабатываю: Timothée Chalamet calls for AI guardrails while hosting ‘SNL | https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardr
+[2026-12-21 11:01:23] Полный текст получен (1862 символов)
+[2026-12-21 11:01:23] Попытка 1 (qwen/qwen3.8-27b) для: Timothée Chalamet calls for AI guardrail
+[2026-12-21 11:01:24] Успешно, получено 799 символов. Заголовок: Тимоше Шаламе призвал ввести ограничения на развитие искусственного интеллекта
+[2026-12-21 11:01:24] Обрабатываю: Vance defiant as hecklers try to overtake Turning Point spee | https://www.washingtonpost.com/politics/2026/12/19/vance-defiant-heckl
+[2026-12-21 11:01:36] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/politics/2026/12/19/vance-def
+[2026-12-21 11:01:36] Попытка 1 (qwen/qwen3.8-27b) для: Vance defiant as hecklers try to overtak
+[2026-12-21 11:02:26] Успешно, получено 362 символов. Заголовок: Ванс выступил с речью на мероприятии Turning Point, несмотря на попытки протестующих сорвать его доклад
+[2026-12-21 11:02:29] Пауза 60 секунд...
+[2026-12-21 11:03:30] Пауза 60 секунд...
+[2026-12-21 11:04:31] Пауза 60 секунд...
+[2026-12-21 11:05:33] sent_urls.txt обрезан: 304 -> 300
+[2026-12-21 11:05:33] === Блок midday завершён ===
