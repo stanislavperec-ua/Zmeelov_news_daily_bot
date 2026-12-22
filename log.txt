@@ -1,46 +1,3 @@
-[2026-12-16 16:01:12] Заблокированный источник (rt-english.com): Russia and Ukraine begin large-scale POW
-[2026-12-16 16:01:12] Заблокированный источник (biztoc.com): 'A SUCKER' FOR PUTIN: Joe SLAMS Trump on
-[2026-12-16 16:01:12] Нет фото: „Glaube nicht, dass Selenskyj eine Einig
-[2026-12-16 16:01:12] Нет фото: From Online Persona to Real Person: Insi
-[2026-12-16 16:01:12] Same story twice in candidates: Missile attack reported in Perm, gunpowder plant h
-[2026-12-16 16:01:12] Same story twice in candidates: AFU General Staff confirms strikes on Russian gunp
-[2026-12-16 16:01:12] Same story twice in candidates: Zelensky says Russia has failed to achieve single 
-[2026-12-16 16:01:12] Same story twice in candidates: Russian drone attack on Kharkiv causes casualties
-[2026-12-16 16:01:12] Same story twice in candidates: Zelensky says anti-ballistic missile deliveries ha
-[2026-12-16 16:01:12] Same story twice in candidates: Death toll from Russian attack on Kropyvnytskyi ri
-[2026-12-16 16:01:12] Same story twice in candidates: Missile attack reported in Perm, gunpowder plant h
-[2026-12-16 16:01:12] Same story twice in candidates: Man wanted for killing two police officers, servic
-[2026-12-16 16:01:12] Same story twice in candidates: War update: 190 clashes on front line over past da
-[2026-12-16 16:01:12] Same story twice in candidates: Air defense forces neutralize 116 drones used by R
-[2026-12-16 16:01:12] Same story twice in candidates: Russian strike hits residential building in Kropyv
-[2026-12-16 16:01:12] Same story twice in candidates: Russia’s war casualty toll in Ukraine up by 1,570 
-[2026-12-16 16:01:12] Украинские новости: найдено 83 после фильтрации
-[2026-12-16 16:01:15] Редакторский отбор: выбраны позиции [1, 3]
-[2026-12-16 16:01:15] NewsAPI (Харьков, все издания): пришло 1 статей
-[2026-12-16 16:01:16] RSS Ukrinform: 30 записей
-[2026-12-16 16:01:16] RSS Ukrinform: 30 записей
-[2026-12-16 16:01:16] RSS Euromaidan Press: 29 записей
-[2026-12-16 16:01:16] Same story twice in candidates: Russian drone attack on Kharkiv causes casualties
-[2026-12-16 16:01:16] Харьков: найдена новость: Russian drone attack on Kharkiv causes casualties
-[2026-12-16 16:01:29] Repeat dropped: Putin tells the G20 in a video address that Russia is open to peace wi ~ FM Sybiha says Putin has returned to his 2022-style lies in G20 speech
-[2026-12-16 16:01:29] Repeat dropped: Russia and Ukraine to conduct the biggest prisoner swap of the war - C ~ Ukraine-Russia prisoner swap to take place on Belarusian border on Dec
-[2026-12-16 16:01:29] Repeat dropped: OpenAI’s Skydive offers high-speed voice-controlled computer use - Tec ~ OpenAI launches AI interface for controlling computer by voice
-[2026-12-16 16:01:29] Обрабатываю: Two planes collide on JFK airport tarmac, minor injuries rep | https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-ta
-[2026-12-16 16:01:29] Полный текст получен (2399 символов)
-[2026-12-16 16:01:29] Попытка 1 (qwen/qwen3.8-27b) для: Two planes collide on JFK airport tarmac
-[2026-12-16 16:01:30] Успешно, получено 629 символов. Заголовок: Столкновение хвостов двух самолетов на перроне JFK оставило троих пассажиров с легкими травмами
-[2026-12-16 16:01:30] Обрабатываю: Sherrod Brown sworn in as Ohio senator in early return to Co | https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/
-[2026-12-16 16:01:30] Полный текст получен (2882 символов)
-[2026-12-16 16:01:30] Попытка 1 (qwen/qwen3.8-27b) для: Sherrod Brown sworn in as Ohio senator i
-[2026-12-16 16:01:31] Успешно, получено 887 символов. Заголовок: Шеррод Браун принёс присягу в Сенате США
-[2026-12-16 16:01:31] Обрабатываю: Principal 401(k) customers can transact again after nearly t | https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-a
-[2026-12-16 16:01:32] Полный текст получен (3000 символов)
-[2026-12-16 16:01:32] Попытка 1 (qwen/qwen3.8-27b) для: Principal 401(k) customers can transact 
-[2026-12-16 16:02:33] Успешно, получено 847 символов. Заголовок: Principal Financial Group возобновила работу основных систем после 12-дневного сбоя
-[2026-12-16 16:02:33] Обрабатываю: Trump chides world leaders at G20 dinner as U.S. officials e | https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-
-[2026-12-16 16:02:33] Полный текст получен (3000 символов)
-[2026-12-16 16:02:33] Georgia here is the US state, the hint goes into the prompt
-[2026-12-16 16:02:33] Попытка 1 (qwen/qwen3.8-27b) для: Trump chides world leaders at G20 dinner
 [2026-12-16 16:02:34] Успешно, получено 817 символов. Заголовок: Трамп раскритиковал лидеров мира на ужине в Мар-а-Лаго
 [2026-12-16 16:02:37] Пауза 60 секунд...
 [2026-12-16 16:03:38] Пауза 60 секунд...
@@ -2998,3 +2955,46 @@
 [2026-12-22 08:04:43] Пауза 60 секунд...
 [2026-12-22 08:05:43] sent_urls.txt обрезан: 304 -> 300
 [2026-12-22 08:05:43] === Блок ai_morning завершён ===
+[2026-12-22 11:01:13] Загружено 300 уже отправленных новостей
+[2026-12-22 11:01:13] === Запуск блока: midday (тест: False) ===
+[2026-12-22 11:01:13] Story memory: 93 headlines from the last 96 h
+[2026-12-22 11:01:13] Неизвестный источник (nbcsports.com): Sunday Night Football: Lions defense bul
+[2026-12-22 11:01:13] Неизвестный источник (hollywoodreporter.com): ‘The Gilded Age’ Finale: Showrunners Jul
+[2026-12-22 11:01:13] Неизвестный источник (seattletimes.com): Live: Thousands without power in Seattle
+[2026-12-22 11:01:13] Пропускаю уже отправленную: NYC hospital fires doctor after dozens of pregnant
+[2026-12-22 11:01:13] Пропускаю уже отправленную: Microsoft CEO Satya Nadella takes aim at AI labs’ 
+[2026-12-22 11:01:13] Заблокированный источник (sports.yahoo.com): NCAA won its biggest fight in years with
+[2026-12-22 11:01:13] Неизвестный источник (vulture.com): RHOBH’s Bozoma Saint John Falls Three St
+[2026-12-22 11:01:13] Неизвестный источник (polygon.com): Epic Games Set to Ban AI Training on Its
+[2026-12-22 11:01:13] Неизвестный источник (deadline.com): Box Office 2026 About To Cross $10B+ U.S
+[2026-12-22 11:01:13] Пропускаю уже отправленную: Lebanon’s president hits back at Hezbollah as powe
+[2026-12-22 11:01:13] Заблокированный источник (nypost.com): Doctors warn popular sleep supplement is
+[2026-12-22 11:01:13] Неизвестный источник (justsecurity.org): No Conceivable Legal Basis: White House 
+[2026-12-22 11:01:13] Пропускаю уже отправленную: Russia-Ukraine war spillover: Why ship attacks are
+[2026-12-22 11:01:13] Неизвестный источник (sciencealert.com): Scientists Used UV Light to Completely A
+[2026-12-22 11:01:13] Заблокированный источник (finance.yahoo.com): Iran Accelerates Energy Saving Actions a
+[2026-12-22 11:01:13] Неизвестный источник (thebulwark.com): This Is the Measles Crisis That RFK Jr. 
+[2026-12-22 11:01:13] Неизвестный источник (wtop.com): Winter arrives followed by closest, brig
+[2026-12-22 11:01:13] Мировые новости: найдено 10 после фильтрации
+[2026-12-22 11:01:15] Редакторский отбор: выбраны позиции [2, 7, 3, 8]
+[2026-12-22 11:01:17] Repeat dropped: Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomb ~ Chips Export Controls Pass Senate, Head to House for Votes
+[2026-12-22 11:01:17] Обрабатываю: Malaysia's Barisan Nasional coalition withdraws support for  | https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-wi
+[2026-12-22 11:01:18] Полный текст получен (1830 символов)
+[2026-12-22 11:01:18] Попытка 1 (qwen/qwen3.8-27b) для: Malaysia's Barisan Nasional coalition wi
+[2026-12-22 11:01:19] Успешно, получено 671 символов. Заголовок: Малайзийская коалиция Барисан Насионал отзывает министров из правительства
+[2026-12-22 11:01:19] Обрабатываю: China confirms first MERS cases since 2015, with one death | https://www.cnn.com/2026/12/20/health/mers-china-initial-death
+[2026-12-22 11:01:20] Полный текст получен (1855 символов)
+[2026-12-22 11:01:20] Попытка 1 (qwen/qwen3.8-27b) для: China confirms first MERS cases since 20
+[2026-12-22 11:01:21] Успешно, получено 614 символов. Заголовок: Китай впервые с 2015 года подтвердил три случая заражения вирусом MERS в Синьцзяне, один пациент умер
+[2026-12-22 11:01:21] Обрабатываю: US braces for storm that could bring Christmas travel disrup | https://www.bbc.com/news/articles/cq6228l377mdo
+[2026-12-22 11:01:21] Полный текст получен (3000 символов)
+[2026-12-22 11:01:21] Попытка 1 (qwen/qwen3.8-27b) для: US braces for storm that could bring Chr
+[2026-12-22 11:01:23] Успешно, получено 902 символов. Заголовок: США готовятся к шторму, который может сорвать рождественские поездки
+[2026-12-22 11:01:23] Обрабатываю: Wisconsin health secretary says state’s measles cases are un | https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-
+[2026-12-22 11:01:23] Попытка 1 (qwen/qwen3.8-27b) для: Wisconsin health secretary says state’s 
+[2026-12-22 11:02:24] Успешно, получено 317 символов. Заголовок: Висконсин: число случаев кори занижено, нужны прививки
+[2026-12-22 11:02:27] Пауза 60 секунд...
+[2026-12-22 11:03:27] Пауза 60 секунд...
+[2026-12-22 11:04:28] Пауза 60 секунд...
+[2026-12-22 11:05:28] sent_urls.txt обрезан: 304 -> 300
+[2026-12-22 11:05:28] === Блок midday завершён ===
