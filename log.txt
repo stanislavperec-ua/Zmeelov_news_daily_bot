@@ -1,114 +1,3 @@
-[2026-12-16 16:02:34] Успешно, получено 817 символов. Заголовок: Трамп раскритиковал лидеров мира на ужине в Мар-а-Лаго
-[2026-12-16 16:02:37] Пауза 60 секунд...
-[2026-12-16 16:03:38] Пауза 60 секунд...
-[2026-12-16 16:04:38] Пауза 60 секунд...
-[2026-12-16 16:05:41] Repeat check overruled, different events: Second stage of major swap brings 502 more Ukrainian POWs ho ~ Ukraine-Russia prisoner swap to take place on Belarusian bor
-[2026-12-16 16:05:41] Обрабатываю: Zelensky says U.S. halting supplies of anti-ballistic missil | https://www.ukrinform.net/rubric-polytics/4195970-zelensky-says-us-hal
-[2026-12-16 16:05:42] Полный текст получен (1336 символов)
-[2026-12-16 16:05:42] Попытка 1 (qwen/qwen3.8-27b) для: Zelensky says U.S. halting supplies of a
-[2026-12-16 16:05:43] Успешно, получено 542 символов. Заголовок: Зеленский заявил о прекращении поставок перехватчиков из США
-[2026-12-16 16:05:43] Обрабатываю: Macron calls for continuous ceasefire in Ukraine from Dec 24 | https://www.ukrinform.net/rubric-polytics/4195952-macron-calls-for-con
-[2026-12-16 16:05:44] Полный текст получен (2184 символов)
-[2026-12-16 16:05:44] Попытка 1 (qwen/qwen3.8-27b) для: Macron calls for continuous ceasefire in
-[2026-12-16 16:05:46] Успешно, получено 668 символов. Заголовок: Макрон призвал к непрерывному перемирию в Украине с 24 декабря по 8 января
-[2026-12-16 16:05:46] Обрабатываю: Russian drone attack on Kharkiv causes casualties | https://www.ukrinform.net/rubric-ato/4195842-russian-drone-attack-on-k
-[2026-12-16 16:05:47] Полный текст получен (1261 символов)
-[2026-12-16 16:05:47] Попытка 1 (qwen/qwen3.8-27b) для: Russian drone attack on Kharkiv causes c
-[2026-12-16 16:05:49] Успешно, получено 818 символов. Заголовок: Дронный удар по Харькову оставил без крова жителей и ранил двоих
-[2026-12-16 16:05:52] Пауза 60 секунд...
-[2026-12-16 16:06:52] Пауза 60 секунд...
-[2026-12-16 16:07:53] sent_urls.txt обрезан: 307 -> 300
-[2026-12-16 16:07:53] === Блок evening завершён ===
-[2026-12-16 18:01:02] Загружено 300 уже отправленных новостей
-[2026-12-16 18:01:02] === Запуск блока: ai_evening (тест: False) ===
-[2026-12-16 18:01:02] Story memory: 99 headlines from the last 96 h
-[2026-12-16 18:01:02] RSS The Guardian: код 403
-[2026-12-16 18:01:02] RSS Wired: 10 записей
-[2026-12-16 18:01:02] RSS TechCrunch: код 403
-[2026-12-16 18:01:02] RSS Ars Technica: 20 записей
-[2026-12-16 18:01:02] RSS MIT Technology Review: 10 записей
-[2026-12-16 18:01:03] RSS BBC News: 21 записей
-[2026-12-16 18:01:03] RSS IEEE Spectrum: 30 записей
-[2026-12-16 18:01:03] Not a news item (listing, forum post), skipping: Watch: Trying out South Korea's free off
-[2026-12-16 18:01:03] AI feeds: 9 candidates from quality outlets
-[2026-12-16 18:01:03] NewsAPI (AI): пришло 60 статей
-[2026-12-16 18:01:03] Неизвестный источник (timesofindia.indiatimes.com): From cancer screening to eye care, AIIMS
-[2026-12-16 18:01:03] Неизвестный источник (thehindubusinessline.com): Philips, Tata firms sign MoU to explore 
-[2026-12-16 18:01:03] Заблокированный источник (dailymail.com): Shares of Oracle surge 10% after blockbu
-[2026-12-16 18:01:03] Неизвестный источник (wwd.com): Tech Tuesday: What Caused the Tech Outag
-[2026-12-16 18:01:03] Неизвестный источник (thehindubusinessline.com): When systems fail, leadership is put to 
-[2026-12-16 18:01:03] Неизвестный источник (blogs.cisco.com): How a Shared Platform Is Changing the Wa
-[2026-12-16 18:01:03] Неизвестный источник (commondreams.org): Trump’s Stealth VA Privatization Effort 
-[2026-12-16 18:01:03] Неизвестный источник (brobible.com): Maryland High School Football Players Su
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): AI startup Aesona raises $6.2M to try to
-[2026-12-16 18:01:03] Неизвестный источник (nakedcapitalism.com): Dementia Fears Fuel an $11B Global Marke
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): AI startup Kaldune launches Laura to del
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): Grip Robotics raises $3M for AI-powered 
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): After almost folding, Freebuff gets a se
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): After almost folding, Freebuff gets a se
-[2026-12-16 18:01:03] Неизвестный источник (openchannels.fm): Open Channels FM: Why Open Weight AI, Go
-[2026-12-16 18:01:03] Заблокированный источник (journals.plos.org): Optimization of injection molding parame
-[2026-12-16 18:01:03] Заблокированный источник (journals.plos.org): Association between meteorological facto
-[2026-12-16 18:01:03] Неизвестный источник (timesofindia.indiatimes.com): AI cameras, drones to keep watch on crow
-[2026-12-16 18:01:03] Нет фото: steuermaschine 0.42.0
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): Exclusive: Creatio enlists AI agents to 
-[2026-12-16 18:01:03] Неизвестный источник (timesofindia.indiatimes.com): New job postings and employees' log cloc
-[2026-12-16 18:01:03] Неизвестный источник (skudonet.com): ZEVENET: How AI Is Reshaping Security an
-[2026-12-16 18:01:03] Неизвестный источник (sciencedaily.com): Scientists give robots glowing skin that
-[2026-12-16 18:01:03] Неизвестный источник (cryptoslate.com): Bitcoin’s quantum migration has a 1.7 mi
-[2026-12-16 18:01:03] Неизвестный источник (business-standard.com): Probus raises ₹65 crore from Pentara Cap
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): AI health unicorn Huma pivots to physica
-[2026-12-16 18:01:03] Неизвестный источник (kffhealthnews.org): Dementia Fears Fuel an $11B Global Marke
-[2026-12-16 18:01:03] Нет фото: artificial-emotions 1.0.1
-[2026-12-16 18:01:03] Неизвестный источник (un.org): Press Release: Internet Governance Forum
-[2026-12-16 18:01:03] Неизвестный источник (dubaichronicle.com): Water Is Big Business; The Contract Deci
-[2026-12-16 18:01:03] Неизвестный источник (livemint.com): Mint Explainer | What ixigo gets from it
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): 360Learning acquires Simbel to automate 
-[2026-12-16 18:01:03] Неизвестный источник (timesofindia.indiatimes.com): Meet Ruchit Garg: Indian-origin man who 
-[2026-12-16 18:01:03] Заблокированный источник (naturalnews.com): Banning Open-Source AI Will Turn America
-[2026-12-16 18:01:03] Заблокированный источник (naturalnews.com): Warnings Mount Over America’s Unpreceden
-[2026-12-16 18:01:03] Нет фото: steuermaschine 0.41.1
-[2026-12-16 18:01:03] Неизвестный источник (timesofindia.indiatimes.com): Cloudflare CEO Matthew Prince sees 'very
-[2026-12-16 18:01:03] Неизвестный источник (soundcloud.com): 1097 - HD Pics of Gene Simmons Hair feat
-[2026-12-16 18:01:03] Не про ИИ, пропускаю: Cyber attacks are rising. Is it time to keep some 
-[2026-12-16 18:01:03] Неизвестный источник (straitstimes.com): BTS RM visits Ilham Gallery in Kuala Lum
-[2026-12-16 18:01:03] Неизвестный источник (thehindubusinessline.com): Stocks to Watch: L&T, Apollo Hospital, H
-[2026-12-16 18:01:03] Неизвестный источник (timesofindia.indiatimes.com): How Jensen Huang's affair with Alice Hua
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): Perplexity AI reveals Nvidia backed it w
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): Network visibility startup NetBox Labs n
-[2026-12-16 18:01:03] Неизвестный источник (bleedingcool.com): The Forgotten Five #1 Preview: A Wake-Up
-[2026-12-16 18:01:03] Заблокированный источник (dailymail.com): DAVID PATRIKARAKOS: Centre 16 - the shad
-[2026-12-16 18:01:03] Неизвестный источник (rte.ie): AI a threat to artists and musicians - c
-[2026-12-16 18:01:03] Неизвестный источник (rte.ie): AI a threat to artists and musicians, ct
-[2026-12-16 18:01:03] Not a news item (listing, forum post), skipping: Genetic and functional analysis of unpro
-[2026-12-16 18:01:03] Not a news item (listing, forum post), skipping: Fast hierarchical detection and classifi
-[2026-12-16 18:01:03] Not a news item (listing, forum post), skipping: A cortical functional network mediating 
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): Google releases new Gemini agent, major 
-[2026-12-16 18:01:03] Неизвестный источник (tenable.com): White House memo NSPM-19 urges fed agenc
-[2026-12-16 18:01:03] Заблокированный источник (breitbart.com): South Korea Rolls Out Free Government-Ba
-[2026-12-16 18:01:03] Неизвестный источник (siliconangle.com): Oracle’s cloud revenue jumps 80%, helpin
-[2026-12-16 18:01:03] Заблокированный источник (nypost.com): Anthropic employees donated more than $1
-[2026-12-16 18:01:03] Неизвестный источник (bleedingcool.com): Iron Man #13 Preview: War Machine Takes 
-[2026-12-16 18:01:03] Неизвестный источник (pymnts.com): FedEx’s AI Sees Holiday Storms Coming 72
-[2026-12-16 18:01:03] Неизвестный источник (bleedingcool.com): End of Life #11 Preview: Eddie Mocks the
-[2026-12-16 18:01:03] AI news: 10 candidates from quality and trusted outlets
-[2026-12-16 18:01:03] AI news: 10 candidates after filtering
-[2026-12-16 18:01:06] Редакторский отбор: выбраны позиции [4, 2, 1, 7]
-[2026-12-16 18:01:09] Repeat dropped: The Solution to AI Slop Code May Be Formal Verification ~ AI is writing the code, but who is checking it? The software security 
-[2026-12-16 18:01:09] Обрабатываю: US states sue OpenAI, Anthropic and Google to stop 'ultrahaz | https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&amp;at
-[2026-12-16 18:01:09] Полный текст получен (2653 символов)
-[2026-12-16 18:01:09] Попытка 1 (qwen/qwen3.8-27b) для: US states sue OpenAI, Anthropic and Goog
-[2026-12-16 18:01:11] Успешно, получено 794 символов. Заголовок: Четыре штата США подали иск против OpenAI, Anthropic и Google
-[2026-12-16 18:01:11] Обрабатываю: Google will pay $1B FTC settlement, let kids opt out of AI i | https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-set
-[2026-12-16 18:01:11] Полный текст получен (1488 символов)
-[2026-12-16 18:01:11] Попытка 1 (qwen/qwen3.8-27b) для: Google will pay $1B FTC settlement, let 
-[2026-12-16 18:01:12] Успешно, получено 615 символов. Заголовок: Google согласился выплатить 1 млрд долларов ФТК США
-[2026-12-16 18:01:12] Обрабатываю: ‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI  | https://www.wired.com/story/mira-murati-talks-openai-intelligent-machi
-[2026-12-16 18:01:12] Полный текст получен (3000 символов)
-[2026-12-16 18:01:12] Попытка 1 (qwen/qwen3.8-27b) для: ‘I Didn’t Betray Anyone’: Mira Murati on
-[2026-12-16 18:01:13] Успешно, получено 682 символов. Заголовок: Мира Мурати прокомментировала выход фильма «Artificial» о конфликтах внутри OpenAI и создании собственного стартапа
-[2026-12-16 18:01:13] Обрабатываю: Google’s Latest AI Model Let Me Strip My Selfie—and Yank the | https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip
-[2026-12-16 18:01:13] Полный текст получен (3000 символов)
 [2026-12-16 18:01:13] Попытка 1 (qwen/qwen3.8-27b) для: Google’s Latest AI Model Let Me Strip My
 [2026-12-16 18:02:14] Успешно, получено 706 символов. Заголовок: Google представила новую ИИ-модель для редактирования изображений Nano Banana 3
 [2026-12-16 18:02:17] Пауза 60 секунд...
@@ -2998,3 +2887,114 @@
 [2026-12-22 11:04:28] Пауза 60 секунд...
 [2026-12-22 11:05:28] sent_urls.txt обрезан: 304 -> 300
 [2026-12-22 11:05:28] === Блок midday завершён ===
+[2026-12-22 16:01:15] Загружено 300 уже отправленных новостей
+[2026-12-22 16:01:15] === Запуск блока: evening (тест: False) ===
+[2026-12-22 16:01:15] Story memory: 90 headlines from the last 96 h
+[2026-12-22 16:01:15] Заблокированный источник (sports.yahoo.com): NFL news, live updates: Jaguars, Panther
+[2026-12-22 16:01:15] Заблокированный источник (finance.yahoo.com): Capital One makes a $993 million bet it 
+[2026-12-22 16:01:15] Неизвестный источник (foxnews.com): Senate balks at some Trump nominees, con
+[2026-12-22 16:01:15] Неизвестный источник (tmz.com): 'The Real Housewives of Potomac' Star Ro
+[2026-12-22 16:01:15] Неизвестный источник (9to5mac.com): OpenAI’s Skydive ‘gives great demo’ on i
+[2026-12-22 16:01:15] Неизвестный источник (9to5google.com): YouTube TV says that Multiview support i
+[2026-12-22 16:01:15] Неизвестный источник (space.com): Don't miss the Ursid meteor shower peak 
+[2026-12-22 16:01:15] Неизвестный источник (abcnews.com): Pope Leo XIV presses Vatican to show tra
+[2026-12-22 16:01:15] Неизвестный источник (windowscentral.com): New Xbox Elite Controller will get custo
+[2026-12-22 16:01:15] Неизвестный источник (androidauthority.com): Samsung wants Galaxy owners who keep pho
+[2026-12-22 16:01:15] Неизвестный источник (hollywoodreporter.com): ‘The Gilded Age’ Finale: Showrunners Jul
+[2026-12-22 16:01:15] Неизвестный источник (sciencedaily.com): These 3 common sleep habits may be quiet
+[2026-12-22 16:01:15] Старая новость (2026-12-20T11:14:12Z): Winter arrives followed by closest, brig
+[2026-12-22 16:01:15] Старая новость (2026-12-18T21:04:58Z): In a Massive First, Scientists Just Foun
+[2026-12-22 16:01:15] Мировые новости: найдено 15 после фильтрации
+[2026-12-22 16:01:16] Редакторский отбор: выбраны позиции [11, 10, 4, 9]
+[2026-12-22 16:01:17] RSS Ukrinform: 30 записей
+[2026-12-22 16:01:18] RSS Ukrinform: 30 записей
+[2026-12-22 16:01:18] Пропускаю уже отправленную: Zelensky says Russian strikes have damaged more th
+[2026-12-22 16:01:19] RSS Euromaidan Press: 29 записей
+[2026-12-22 16:01:19] Старая новость (2026-12-20T13:00:00Z): Two years ago, Ukraine was desperately s
+[2026-12-22 16:01:19] Старая новость (2026-12-20T12:38:11Z): The 2,000 Ukrainian civilians Russia sho
+[2026-12-22 16:01:19] Старая новость (2026-12-20T12:02:49Z): Romania’s president is certain the drone
+[2026-12-22 16:01:19] Старая новость (2026-12-20T11:26:51Z): Serbia asks foreign investigators for he
+[2026-12-22 16:01:19] Старая новость (2026-12-20T10:29:59Z): A Czech planemaker will build Ukraine fo
+[2026-12-22 16:01:19] NewsAPI (мировые про Украину): пришло 48 статей
+[2026-12-22 16:01:19] Заблокированный источник (biztoc.com): Rail traffic resumes on Crimea's Kerch B
+[2026-12-22 16:01:19] Заблокированный источник (rt-english.com): European rearmament failing – Russian in
+[2026-12-22 16:01:19] Заблокированный источник (rt-english.com): Open war with Russia, police state at ho
+[2026-12-22 16:01:19] Заблокированный источник (rt-english.com): ‘Big bang’ ahead – German business leade
+[2026-12-22 16:01:19] Спорт, пропускаю: US to host Billie Jean King Cup Finals f
+[2026-12-22 16:01:19] Заблокированный источник (biztoc.com): Russia Ferries Passengers To Crimea By B
+[2026-12-22 16:01:19] Спорт, пропускаю: Every player from Connecticut to play fo
+[2026-12-22 16:01:19] Заблокированный источник (journals.plos.org): Quantifying gridlock in the UN Security 
+[2026-12-22 16:01:19] Заблокированный источник (zerohedge.com): Russia Ferries Passengers To Crimea By B
+[2026-12-22 16:01:19] Заблокированный источник (breitbart.com): Ukraine Continues Nightly Bombardment of
+[2026-12-22 16:01:19] Заблокированный источник (dailymail.com): Trump is 'encouraging Putin' with US neg
+[2026-12-22 16:01:19] Not a news item (listing, forum post), skipping: Satellite Photo Shows Kerch Bridge Linki
+[2026-12-22 16:01:19] Заблокированный источник (zerohedge.com): Futures Extend AI Rebound As Google's Ge
+[2026-12-22 16:01:19] Заблокированный источник (biztoc.com): Kremlin hopes trilateral talks will cont
+[2026-12-22 16:01:19] Заблокированный источник (biztoc.com): Russia and Ukraine up attacks despite Ch
+[2026-12-22 16:01:19] Заблокированный источник (biztoc.com): Four Poles detained for alleged sabotage
+[2026-12-22 16:01:19] Same story twice in candidates: Russian attack wounds three energy workers in fron
+[2026-12-22 16:01:19] Same story twice in candidates: Russian aerial bomb attack on Sloviansk kills muni
+[2026-12-22 16:01:19] Same story twice in candidates: Ukrainian forces strike Russian depots and drone b
+[2026-12-22 16:01:19] Same story twice in candidates: Drone debris falls on grounds of student dormitory
+[2026-12-22 16:01:19] Same story twice in candidates: Russia strikes Ukrenergo substation in Kharkiv
+[2026-12-22 16:01:19] Same story twice in candidates: Russia strikes bridge over Dnipro in Kremenchuk
+[2026-12-22 16:01:19] Same story twice in candidates: Ukrainian forces strike Tornado-S MLRS Russia used
+[2026-12-22 16:01:19] Same story twice in candidates: Operation Whale: Skelia recounts liberation of Kom
+[2026-12-22 16:01:19] Same story twice in candidates: Ukraine developing new 1,000-km-range ballistic mi
+[2026-12-22 16:01:19] Same story twice in candidates: Russia unlikely to intensify offensive operations 
+[2026-12-22 16:01:19] Same story twice in candidates: Russian strike on Kharkiv injures two, cuts power 
+[2026-12-22 16:01:19] Same story twice in candidates: Russia fails to establish 20-kilometer buffer zone
+[2026-12-22 16:01:19] Same story twice in candidates: Zelensky: Ukraine uses FP-7 ballistic missile for 
+[2026-12-22 16:01:19] Same story twice in candidates: Putin fears declaring new mobilization in Russia –
+[2026-12-22 16:01:19] Same story twice in candidates: Nearly 30 Russian attacks on Sumy region in 24 hou
+[2026-12-22 16:01:19] Same story twice in candidates: 226 clashes reported on front line in 24 hours, wi
+[2026-12-22 16:01:19] Same story twice in candidates: Russian drone attack damages critical infrastructu
+[2026-12-22 16:01:19] Same story twice in candidates: Air defences shoot down 114 Russian drones launche
+[2026-12-22 16:01:19] Same story twice in candidates: Russian forces attack Dnipropetrovsk region more t
+[2026-12-22 16:01:19] Украинские новости: найдено 68 после фильтрации
+[2026-12-22 16:01:21] Редакторский отбор: выбраны позиции [8, 7]
+[2026-12-22 16:01:21] NewsAPI (Харьков, все издания): пришло 4 статей
+[2026-12-22 16:01:22] RSS Ukrinform: 30 записей
+[2026-12-22 16:01:22] RSS Ukrinform: 30 записей
+[2026-12-22 16:01:22] RSS Euromaidan Press: 29 записей
+[2026-12-22 16:01:22] Заблокированный источник (dailymail.com): The terrifying potential for destruction
+[2026-12-22 16:01:22] Старая новость (2026-12-20T13:00:00Z): Two years ago, Ukraine was desperately s
+[2026-12-22 16:01:22] Старая новость (2026-12-20T12:38:11Z): The 2,000 Ukrainian civilians Russia sho
+[2026-12-22 16:01:22] Старая новость (2026-12-20T12:02:49Z): Romania’s president is certain the drone
+[2026-12-22 16:01:22] Старая новость (2026-12-20T11:26:51Z): Serbia asks foreign investigators for he
+[2026-12-22 16:01:22] Старая новость (2026-12-20T10:29:59Z): A Czech planemaker will build Ukraine fo
+[2026-12-22 16:01:22] Same story twice in candidates: Russia strikes Ukrenergo substation in Kharkiv
+[2026-12-22 16:01:22] Same story twice in candidates: Ukrainian forces strike Tornado-S MLRS Russia used
+[2026-12-22 16:01:22] Same story twice in candidates: Russia unlikely to intensify offensive operations 
+[2026-12-22 16:01:22] Same story twice in candidates: Russian strike on Kharkiv injures two, cuts power 
+[2026-12-22 16:01:22] Same story twice in candidates: Russia fails to establish 20-kilometer buffer zone
+[2026-12-22 16:01:22] Харьков: найдена новость: Russia strikes Ukrenergo substation in Kharkiv
+[2026-12-22 16:01:26] Repeat dropped: WHO Probes Unexplained Spread of Deadly MERS Virus in China - Bloomber ~ China confirms first MERS cases since 2015, with one death
+[2026-12-22 16:01:26] Repeat dropped: Netanyahu’s strategy: Turn violent protests into a path back to power  ~ Thousands join Israel’s biggest protest yet against new government
+[2026-12-22 16:01:26] Repeat dropped: Millions face Christmas travel chaos as powerful snow storms, hail and ~ US braces for storm that could bring Christmas travel disruption
+[2026-12-22 16:01:26] Repeat dropped: How hostility toward Vance is affecting the GOP’s debates - The Washin ~ Vance defiant as hecklers try to overtake Turning Point speech
+[2026-12-22 16:01:26] Repeat dropped: Heavy Pacific Northwest snow snarls Christmas travel, knocks out power ~ US braces for storm that could bring Christmas travel disruption
+[2026-12-22 16:01:26] Обрабатываю: OpenAI to Offer Select Customers Access to Powerful Unreleas | https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-sel
+[2026-12-22 16:01:26] Попытка 1 (qwen/qwen3.8-27b) для: OpenAI to Offer Select Customers Access 
+[2026-12-22 16:01:27] Успешно, получено 528 символов. Заголовок: OpenAI предоставит ограниченной группе клиентов доступ к мощным ИИ-моделям, которые еще не вышли на рынок
+[2026-12-22 16:01:27] Обрабатываю: Inside Trump’s rush to invest billions of taxpayer dollars i | https://www.washingtonpost.com/technology/2026/12/21/inside-trumps-rus
+[2026-12-22 16:01:39] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/technology/2026/12/21/inside-
+[2026-12-22 16:01:39] Попытка 1 (qwen/qwen3.8-27b) для: Inside Trump’s rush to invest billions o
+[2026-12-22 16:01:40] Успешно, получено 440 символов. Заголовок: Трамп ускоряет вливание миллиардов долларов налогоплательщиков в частный сектор
+[2026-12-22 16:01:42] Пауза 60 секунд...
+[2026-12-22 16:02:44] Обрабатываю: Rada votes to remove Pyshnyy as NBU Governor | https://www.ukrinform.net/rubric-economy/4197882-rada-votes-to-remove-
+[2026-12-22 16:02:45] Полный текст получен (1998 символов)
+[2026-12-22 16:02:45] Попытка 1 (qwen/qwen3.8-27b) для: Rada votes to remove Pyshnyy as NBU Gove
+[2026-12-22 16:02:46] Успешно, получено 607 символов. Заголовок: Верховная Рада Украины 22 декабря 2026 года проголосовала за отставку главы Национального банка
+[2026-12-22 16:02:46] Обрабатываю: Russia strikes bridge over Dnipro in Kremenchuk | https://www.ukrinform.net/rubric-ato/4197890-russia-strikes-bridge-ove
+[2026-12-22 16:02:47] Полный текст получен (857 символов)
+[2026-12-22 16:02:47] Попытка 1 (qwen/qwen3.8-27b) для: Russia strikes bridge over Dnipro in Kre
+[2026-12-22 16:02:48] Успешно, получено 433 символов. Заголовок: Российские военные нанесли удар по мосту через Днепр в Кременчуге
+[2026-12-22 16:02:48] Обрабатываю: Russia strikes Ukrenergo substation in Kharkiv | https://www.ukrinform.net/rubric-ato/4197892-russia-strikes-ukrenergo-
+[2026-12-22 16:02:49] Полный текст получен (878 символов)
+[2026-12-22 16:02:49] Попытка 1 (qwen/qwen3.8-27b) для: Russia strikes Ukrenergo substation in K
+[2026-12-22 16:02:50] Успешно, получено 600 символов. Заголовок: Российские военные нанесли ракетный удар по подстанции «Укрэнерго» в Харькове, оставив без электроснабжения несколько районов города
+[2026-12-22 16:02:52] Пауза 60 секунд...
+[2026-12-22 16:03:53] Пауза 60 секунд...
+[2026-12-22 16:04:53] sent_urls.txt обрезан: 305 -> 300
+[2026-12-22 16:04:53] === Блок evening завершён ===
