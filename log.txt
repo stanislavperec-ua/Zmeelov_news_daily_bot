@@ -1,144 +1,3 @@
-[2026-12-17 16:01:19] === Запуск блока: evening (тест: False) ===
-[2026-12-17 16:01:19] Story memory: 96 headlines from the last 96 h
-[2026-12-17 16:01:19] Неизвестный источник (hollywoodreporter.com): ‘Avengers: Doomsday’ Reviews Lead Wall S
-[2026-12-17 16:01:19] Неизвестный источник (nbcsports.com): Bucky Irving says he’s “closing a chapte
-[2026-12-17 16:01:19] Неизвестный источник (foxnews.com): NASA administrator says new telescope is
-[2026-12-17 16:01:19] Заблокированный источник (finance.yahoo.com): OpenAI's Skydive kicks off a new era of 
-[2026-12-17 16:01:19] Неизвестный источник (bostonglobe.com): ‘Just a shame.’ As measles spreads, Mass
-[2026-12-17 16:01:19] Неизвестный источник (usatoday.com): Putin gets a platform, Trump comes under
-[2026-12-17 16:01:19] Неизвестный источник (foxnews.com): LA's socialist mayor's first speech back
-[2026-12-17 16:01:19] Неизвестный источник (mprnews.org): Witness who filmed killing of Alex Prett
-[2026-12-17 16:01:19] Неизвестный источник (macrumors.com): AirPods Max 3: Everything to Expect - Ma
-[2026-12-17 16:01:19] Пропускаю уже отправленную: China Says Trump Vowed to ‘Cooperate’ on Chips At 
-[2026-12-17 16:01:19] Пропускаю уже отправленную: Trump says he’s open to AI guardrail talks but rej
-[2026-12-17 16:01:19] Неизвестный источник (barrons.com): Nvidia Stock: Hold Your Breath and Sell.
-[2026-12-17 16:01:19] Неизвестный источник (fansided.com): Supercomputer predicts final NFL standin
-[2026-12-17 16:01:19] Неизвестный источник (kotaku.com): Time Spent Playing New Games On Steam Dr
-[2026-12-17 16:01:19] Неизвестный источник (marketwatch.com): Stock Market News, Dec. 15, 2026: Dow an
-[2026-12-17 16:01:19] Неизвестный источник (wealthofgeeks.com): Kanye West Kneels Before Bianca Censori’
-[2026-12-17 16:01:19] Неизвестный источник (wjcl.com): Georgia flu deaths, hospitalizations sur
-[2026-12-17 16:01:19] Неизвестный источник (phys.org): First new land mammal from the US in eig
-[2026-12-17 16:01:19] Not a news item (listing, forum post), skipping: A rare inside look at Wisconsin Amish Co
-[2026-12-17 16:01:19] Старая новость (2026-12-15T15:00:00Z): Two asteroids snuggle close together pho
-[2026-12-17 16:01:19] Старая новость (2026-12-15T12:15:04Z): The Ball Knower’s Notebook: The Best Pla
-[2026-12-17 16:01:19] Старая новость (2026-12-14T22:02:00Z): Unvaccinated teen in Ohio dies from meas
-[2026-12-17 16:01:19] Старая новость (2026-12-12T11:00:00Z): The Geminid meteor shower peaks Dec. 13-
-[2026-12-17 16:01:19] Мировые новости: найдено 9 после фильтрации
-[2026-12-17 16:01:21] Редакторский отбор: выбраны позиции [4, 7, 9, 5]
-[2026-12-17 16:01:22] RSS Ukrinform: 30 записей
-[2026-12-17 16:01:23] RSS Ukrinform: 30 записей
-[2026-12-17 16:01:23] Пропускаю уже отправленную: Russian attack sparks two fires in Kharkiv, killin
-[2026-12-17 16:01:23] Пропускаю уже отправленную: Russian drone attack on Kharkiv causes casualties
-[2026-12-17 16:01:23] RSS Euromaidan Press: 29 записей
-[2026-12-17 16:01:24] Старая новость (2026-12-15T15:40:33Z): Ukrainian families welcome back 500 sold
-[2026-12-17 16:01:24] Старая новость (2026-12-15T15:12:35Z): Ferry that rescued a stricken crew repor
-[2026-12-17 16:01:24] Старая новость (2026-12-15T15:10:23Z): Kremlin tightens its grip on Russia’s in
-[2026-12-17 16:01:24] Старая новость (2026-12-15T14:44:56Z): Restoring Ukraine’s Constitutional Court
-[2026-12-17 16:01:24] Старая новость (2026-12-15T14:43:42Z): Ukraine can make well over 10 million dr
-[2026-12-17 16:01:24] Старая новость (2026-12-15T14:29:35Z): Chips, boards, and rocket-fuel rubber: t
-[2026-12-17 16:01:24] Старая новость (2026-12-15T14:11:21Z): Four kilograms into the enemy’s deep rea
-[2026-12-17 16:01:24] Старая новость (2026-12-15T13:54:54Z): Russia’s new Geran-5, named after the ge
-[2026-12-17 16:01:24] NewsAPI (мировые про Украину): пришло 46 статей
-[2026-12-17 16:01:24] Заблокированный источник (nypost.com): Rescue teams enter day 5 of search after
-[2026-12-17 16:01:24] Заблокированный источник (biztoc.com): Macron urges allies to rush missile inte
-[2026-12-17 16:01:24] Заблокированный источник (nypost.com): Ukraine-Russia prisoner swap: Live updat
-[2026-12-17 16:01:24] Заблокированный источник (rt-english.com): Germany’s support for Ukraine rooted in 
-[2026-12-17 16:01:24] Заблокированный источник (dailymail.com): Poland and Finland announce plans to bui
-[2026-12-17 16:01:24] Заблокированный источник (dailymail.com): Network of international spy agencies ar
-[2026-12-17 16:01:24] Not an English headline, skipping: 遭G20峰會排除 澤倫斯基巴黎尋求歐洲盟友力挺
-[2026-12-17 16:01:24] Нет фото: Legoland: Europas Dienste greifen Russla
-[2026-12-17 16:01:24] Заблокированный источник (thegatewaypundit.com): Europe’s Leaders Lecture Putin and Defy 
-[2026-12-17 16:01:24] Нет фото: Trump envoys oversee major prisoner swap
-[2026-12-17 16:01:24] Заблокированный источник (biztoc.com): Russian poll said to look into support f
-[2026-12-17 16:01:24] Нет фото: Holocaustianity
-[2026-12-17 16:01:24] Заблокированный источник (biztoc.com): Kushner hopes Ukraine, Russia can exchan
-[2026-12-17 16:01:24] Заблокированный источник (biztoc.com): Ukraine says it hit Russia's major gunpo
-[2026-12-17 16:01:24] Same story twice in candidates: Russian forces drop FAB-250 aerial bomb on school 
-[2026-12-17 16:01:24] Same story twice in candidates: Kremlin says holiday ceasefire does not cover Blac
-[2026-12-17 16:01:24] Same story twice in candidates: Buildings damaged, six people injured as Russian f
-[2026-12-17 16:01:24] Same story twice in candidates: 'Gerasimov, throw away your maps': Ukrainian force
-[2026-12-17 16:01:24] Same story twice in candidates: Ukrainian forces strike Ryazan oil refinery
-[2026-12-17 16:01:24] Same story twice in candidates: Death toll from Kharkiv enterprise strike rises to
-[2026-12-17 16:01:24] Same story twice in candidates: Russian forces attack energy infrastructure in Vin
-[2026-12-17 16:01:24] Same story twice in candidates: Russia accumulates up to 70,000 troops in Huliaipo
-[2026-12-17 16:01:24] Same story twice in candidates: Four killed, 36 injured in Russian attacks on Khar
-[2026-12-17 16:01:24] Same story twice in candidates: War update: 105 clashes reported on front line ove
-[2026-12-17 16:01:24] Same story twice in candidates: Air defenses neutralize 105 drones used by Russia 
-[2026-12-17 16:01:24] Same story twice in candidates: Russia’s Ryazan attacked by drones, railway tracti
-[2026-12-17 16:01:24] Same story twice in candidates: Russia and Ukraine free over 2,000 prisoners in bi
-[2026-12-17 16:01:24] Same story twice in candidates: U.S. envoys meet Russian, Ukrainian officials duri
-[2026-12-17 16:01:24] Украинские новости: найдено 72 после фильтрации
-[2026-12-17 16:01:27] Редакторский отбор: выбраны позиции [14, 11]
-[2026-12-17 16:01:27] NewsAPI (Харьков, все издания): пришло 9 статей
-[2026-12-17 16:01:28] RSS Ukrinform: 30 записей
-[2026-12-17 16:01:28] RSS Ukrinform: 30 записей
-[2026-12-17 16:01:28] RSS Euromaidan Press: 29 записей
-[2026-12-17 16:01:28] Пропускаю уже отправленную: Russian attack sparks two fires in Kharkiv, killin
-[2026-12-17 16:01:28] Пропускаю уже отправленную: Russian drone attack on Kharkiv causes casualties
-[2026-12-17 16:01:28] Старая новость (2026-12-15T15:40:33Z): Ukrainian families welcome back 500 sold
-[2026-12-17 16:01:28] Старая новость (2026-12-15T15:12:35Z): Ferry that rescued a stricken crew repor
-[2026-12-17 16:01:28] Старая новость (2026-12-15T15:10:23Z): Kremlin tightens its grip on Russia’s in
-[2026-12-17 16:01:28] Старая новость (2026-12-15T14:44:56Z): Restoring Ukraine’s Constitutional Court
-[2026-12-17 16:01:28] Старая новость (2026-12-15T14:43:42Z): Ukraine can make well over 10 million dr
-[2026-12-17 16:01:28] Старая новость (2026-12-15T14:29:35Z): Chips, boards, and rocket-fuel rubber: t
-[2026-12-17 16:01:28] Старая новость (2026-12-15T14:11:21Z): Four kilograms into the enemy’s deep rea
-[2026-12-17 16:01:28] Старая новость (2026-12-15T13:54:54Z): Russia’s new Geran-5, named after the ge
-[2026-12-17 16:01:28] Same story twice in candidates: Death toll from Kharkiv enterprise strike rises to
-[2026-12-17 16:01:28] Same story twice in candidates: Four killed, 36 injured in Russian attacks on Khar
-[2026-12-17 16:01:28] Харьков: найдена новость: Death toll from Kharkiv enterprise strike rises to
-[2026-12-17 16:01:31] Repeat dropped: Trump bristles at corruption question and offers a big pro-Putin talki ~ Trump chides world leaders at G20 dinner as U.S. officials enjoy warm 
-[2026-12-17 16:01:31] Repeat dropped: Trump envoys oversee major prisoner swap even as U.S. warmth with Russ ~ Russia and Ukraine exchange more than 3,400 prisoners of war
-[2026-12-17 16:01:31] Repeat dropped: States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastr ~ US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI
-[2026-12-17 16:01:31] Обрабатываю: Stolen Nvidia chips worth $200 million recovered from traile | https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovere
-[2026-12-17 16:01:32] Полный текст получен (2167 символов)
-[2026-12-17 16:01:32] Попытка 1 (qwen/qwen3.8-27b) для: Stolen Nvidia chips worth $200 million r
-[2026-12-17 16:01:33] Успешно, получено 743 символов. Заголовок: В Калифорнии правоохранители изъяли похищенные чипы Nvidia стоимостью свыше 200 млн долларов
-[2026-12-17 16:01:33] Обрабатываю: Anthrax-infected hippo meat kills 5 people and sends 23 othe | https://apnews.com/article/kenya-hippo-anthrax-meat-contamination-kili
-[2026-12-17 16:01:33] Попытка 1 (qwen/qwen3.8-27b) для: Anthrax-infected hippo meat kills 5 peop
-[2026-12-17 16:01:47] Успешно, получено 414 символов. Заголовок: В Кении пять человек погибли после употребления мяса бегемота, заражённого сибирской язвой. Ещё 23 пострадавших госпитализировали в уезде Килифи
-[2026-12-17 16:01:47] Обрабатываю: Republicans’ newest 2028 problem: Texas | https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing
-[2026-12-17 16:01:47] Попытка 1 (qwen/qwen3.8-27b) для: Republicans’ newest 2028 problem: Texas
-[2026-12-17 16:01:48] Успешно, получено 395 символов. Заголовок: Техас становится главной проблемой республиканцев перед выборами 2028 года
-[2026-12-17 16:01:48] Обрабатываю: American Airlines hikes frequent flyer status requirements f | https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-re
-[2026-12-17 16:01:48] Полный текст получен (2688 символов)
-[2026-12-17 16:01:48] Попытка 1 (qwen/qwen3.8-27b) для: American Airlines hikes frequent flyer s
-[2026-12-17 16:02:34] Успешно, получено 784 символов. Заголовок: American Airlines повышает планку для элитных статусов
-[2026-12-17 16:02:37] Пауза 60 секунд...
-[2026-12-17 16:03:38] Пауза 60 секунд...
-[2026-12-17 16:04:39] Пауза 60 секунд...
-[2026-12-17 16:05:42] Обрабатываю: EU allocates another EUR 3B in financial assistance to Ukrai | https://www.ukrinform.net/rubric-economy/4196284-eu-allocates-another-
-[2026-12-17 16:05:43] Полный текст получен (1583 символов)
-[2026-12-17 16:05:43] Попытка 1 (qwen/qwen3.8-27b) для: EU allocates another EUR 3B in financial
-[2026-12-17 16:05:44] Успешно, получено 809 символов. Заголовок: ЕСВ выделит Украине ещё 3 млрд евро
-[2026-12-17 16:05:44] Обрабатываю: Nearly 20% of Ukraine's agricultural land under occupation – | https://www.ukrinform.net/rubric-economy/4196287-nearly-20-of-ukraines
-[2026-12-17 16:05:45] Полный текст получен (1197 символов)
-[2026-12-17 16:05:45] Попытка 1 (qwen/qwen3.8-27b) для: Nearly 20% of Ukraine's agricultural lan
-[2026-12-17 16:05:45] Успешно, получено 687 символов. Заголовок: Почти 20% украинских сельхозугодий остаются под оккупацией
-[2026-12-17 16:05:45] Обрабатываю: Death toll from Kharkiv enterprise strike rises to three as  | https://www.ukrinform.net/rubric-ato/4196253-death-toll-from-kharkiv-e
-[2026-12-17 16:05:46] Полный текст получен (1148 символов)
-[2026-12-17 16:05:46] Попытка 1 (qwen/qwen3.8-27b) для: Death toll from Kharkiv enterprise strik
-[2026-12-17 16:05:47] Успешно, получено 489 символов. Заголовок: Число жертв удара по харьковскому предприятию выросло до трех
-[2026-12-17 16:05:50] Пауза 60 секунд...
-[2026-12-17 16:06:51] Пауза 60 секунд...
-[2026-12-17 16:07:51] sent_urls.txt обрезан: 307 -> 300
-[2026-12-17 16:07:51] === Блок evening завершён ===
-[2026-12-17 18:01:09] Загружено 300 уже отправленных новостей
-[2026-12-17 18:01:09] === Запуск блока: ai_evening (тест: False) ===
-[2026-12-17 18:01:09] Story memory: 99 headlines from the last 96 h
-[2026-12-17 18:01:09] RSS The Guardian: код 403
-[2026-12-17 18:01:09] RSS Wired: 10 записей
-[2026-12-17 18:01:09] RSS TechCrunch: код 403
-[2026-12-17 18:01:10] RSS Ars Technica: 20 записей
-[2026-12-17 18:01:10] RSS MIT Technology Review: 10 записей
-[2026-12-17 18:01:10] RSS BBC News: 21 записей
-[2026-12-17 18:01:10] RSS IEEE Spectrum: 30 записей
-[2026-12-17 18:01:10] Not a news item (listing, forum post), skipping: Watch: Trying out South Korea's free off
-[2026-12-17 18:01:10] AI feeds: 7 candidates from quality outlets
-[2026-12-17 18:01:11] NewsAPI (AI): пришло 58 статей
-[2026-12-17 18:01:11] Не про ИИ, пропускаю: Kaja Kallas’ Israel reset
-[2026-12-17 18:01:11] Неизвестный источник (pymnts.com): What Happens to Bank Security When Secre
-[2026-12-17 18:01:11] Неизвестный источник (siliconangle.com): Flox takes on the growing software maint
-[2026-12-17 18:01:11] Неизвестный источник (newrepublic.com): China Reveals Trump’s Shocking Chips Con
 [2026-12-17 18:01:11] Нет фото: Exactly How Much Future Growth Is Priced
 [2026-12-17 18:01:11] Неизвестный источник (fairobserver.com): Sebastian Schäffer: The Balkans Belong i
 [2026-12-17 18:01:11] Неизвестный источник (siliconangle.com): Eightfold AI launches workforce intellig
@@ -2998,3 +2857,144 @@
 [2026-12-23 06:07:05] Пауза 60 секунд...
 [2026-12-23 06:08:06] sent_urls.txt обрезан: 307 -> 300
 [2026-12-23 06:08:06] === Блок morning завершён ===
+[2026-12-23 08:01:15] Загружено 300 уже отправленных новостей
+[2026-12-23 08:01:15] === Запуск блока: ai_morning (тест: False) ===
+[2026-12-23 08:01:15] Story memory: 91 headlines from the last 96 h
+[2026-12-23 08:01:15] RSS The Guardian: код 403
+[2026-12-23 08:01:15] RSS Wired: 10 записей
+[2026-12-23 08:01:15] RSS TechCrunch: код 403
+[2026-12-23 08:01:15] RSS Ars Technica: 20 записей
+[2026-12-23 08:01:15] RSS MIT Technology Review: 10 записей
+[2026-12-23 08:01:16] RSS BBC News: 21 записей
+[2026-12-23 08:01:16] RSS IEEE Spectrum: 30 записей
+[2026-12-23 08:01:16] AI feeds: 5 candidates from quality outlets
+[2026-12-23 08:01:16] NewsAPI (AI): пришло 59 статей
+[2026-12-23 08:01:16] Неизвестный источник (business-standard.com): Nvidia chip heist worth $200 mn exposes 
+[2026-12-23 08:01:16] Нет фото: steuermaschine 0.62.2
+[2026-12-23 08:01:16] Неизвестный источник (bmwblog.com): BMW Regensburg Is On Track For A Product
+[2026-12-23 08:01:16] Неизвестный источник (insurancejournal.com): Why Hackers Are Targeting Water Systems 
+[2026-12-23 08:01:16] Не про ИИ, пропускаю: Inside the Nordics’ ‘total defense’ model, as the 
+[2026-12-23 08:01:16] Неизвестный источник (business-standard.com): Oracle's $263 billion AI bet raises debt
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): The outcome era of AI belongs to the spe
+[2026-12-23 08:01:16] Неизвестный источник (sciencedaily.com): This bacteria-powered computer gets more
+[2026-12-23 08:01:16] Неизвестный источник (timesofindia.indiatimes.com): SpaceX launches Starship for historic do
+[2026-12-23 08:01:16] Неизвестный источник (livemint.com): IndiGo Ventures makes undisclosed invest
+[2026-12-23 08:01:16] Неизвестный источник (eirvane.com): Can an indoor antenna hear shooting star
+[2026-12-23 08:01:16] Неизвестный источник (foxnews.com): ASRA NOMANI: New Anthropic 'constitution
+[2026-12-23 08:01:16] Неизвестный источник (m.economictimes.com): AI poses harder-to-predict risks for ins
+[2026-12-23 08:01:16] Неизвестный источник (medicaldaily.com): Colorectal Cancers Caught by Screening i
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): Agent harness developer Earendil raises 
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): Meta’s Muse agents can now talk to other
+[2026-12-23 08:01:16] Not a news item (listing, forum post), skipping: Evidence-based certification of artifici
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): Micro1 acquires AI agent startup OpenHan
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): China warns it will oppose new export co
+[2026-12-23 08:01:16] Неизвестный источник (collegefootballnetwork.com): “Getting Scary” – Martina Navratilova So
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): Desert Ant Labs raises $22.5M to run sma
+[2026-12-23 08:01:16] Неизвестный источник (androidguys.com): BLU G96 Review
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): Anthropic ships Claude Opus 5.6 and Sonn
+[2026-12-23 08:01:16] Нет фото: steuermaschine 0.60.0
+[2026-12-23 08:01:16] Заблокированный источник (sports.yahoo.com): MLB lockout: Why doesn't MLB have a sala
+[2026-12-23 08:01:16] Неизвестный источник (digitaljournal.com): Cybersecurity in 2027: Five emerging thr
+[2026-12-23 08:01:16] Нет фото: steuermaschine 0.59.0
+[2026-12-23 08:01:16] Неизвестный источник (cointelegraph.com): AI models cast doubt on agentic payments
+[2026-12-23 08:01:16] Неизвестный источник (geektyrant.com): Remembering Lance Henriksen: A Badass Ge
+[2026-12-23 08:01:16] Неизвестный источник (foxnews.com): Timothée Chalamet's history of cultural 
+[2026-12-23 08:01:16] Неизвестный источник (itnews.com.au): AI poses harder-to-predict risks for ins
+[2026-12-23 08:01:16] Неизвестный источник (aws.amazon.com): Legacy ETL migration with SnapLogic and 
+[2026-12-23 08:01:16] Неизвестный источник (c21media.net): Mark Wahlberg joins History Channel’s Th
+[2026-12-23 08:01:16] Неизвестный источник (thenextweb.com): Axelera AI’s plan to push AI inference o
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): Dalpha raises $35M to build AI that can 
+[2026-12-23 08:01:16] Неизвестный источник (microsoft.com): Beyond ARTEX: What CyberStrikeAI teaches
+[2026-12-23 08:01:16] Неизвестный источник (pymnts.com): Banks Face $25 Billion Account Takeover 
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): Amazon and AI agent provider Instinct pa
+[2026-12-23 08:01:16] Неизвестный источник (research.jfrog.com): 4k malicious agent skills on skills.sh d
+[2026-12-23 08:01:16] Заблокированный источник (nypost.com): ‘Artificial’ review: Sam Altman AI biopi
+[2026-12-23 08:01:16] Неизвестный источник (slate.com): The Real Reason It Felt Like There Were 
+[2026-12-23 08:01:16] Не про ИИ, пропускаю: Nilay Patel answers your questions about Bill Gate
+[2026-12-23 08:01:16] Нет фото: The Psychological Operation of Sentient 
+[2026-12-23 08:01:16] Неизвестный источник (military.com): Tech Companies Claim Russia Used US AI T
+[2026-12-23 08:01:16] Неизвестный источник (thewrap.com): How the AP Is Reinventing Its Business W
+[2026-12-23 08:01:16] Нет фото: steuermaschine 0.58.1
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): Vurvey Labs taps YouGov’s vast market re
+[2026-12-23 08:01:16] Заблокированный источник (journals.plos.org): Spatial‑guided attention deep residual n
+[2026-12-23 08:01:16] Заблокированный источник (journals.plos.org): Comp2GPR: A sequence-driven framework fo
+[2026-12-23 08:01:16] Заблокированный источник (journals.plos.org): Ultrasonic physics-constrained neural OD
+[2026-12-23 08:01:16] Заблокированный источник (journals.plos.org): Multi-temporal urban landcover classific
+[2026-12-23 08:01:16] Заблокированный источник (journals.plos.org): Evaluating generative structural models 
+[2026-12-23 08:01:16] Нет фото: aix 0.0.89
+[2026-12-23 08:01:16] Неизвестный источник (pyimagesearch.com): Build an MCP Vision Agent with a Bounded
+[2026-12-23 08:01:16] Нет фото: steuermaschine 0.58.0
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): Freight veterans raise $20M to use AI to
+[2026-12-23 08:01:16] Неизвестный источник (siliconangle.com): Sysbox vulnerabilities gave CodeAnt AI r
+[2026-12-23 08:01:16] Нет фото: steuermaschine 0.56.4
+[2026-12-23 08:01:16] Same story twice in candidates: Microsoft boss calls out 'ever-increasing tax' cre
+[2026-12-23 08:01:16] AI news: 5 candidates from quality and trusted outlets
+[2026-12-23 08:01:16] Not enough quality AI candidates, adding second-tier outlets
+[2026-12-23 08:01:17] Нет фото: steuermaschine 0.62.2
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: BMW Regensburg Is On Track For A Production Record
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Why Hackers Are Targeting Water Systems and What A
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Inside the Nordics’ ‘total defense’ model, as the 
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: This bacteria-powered computer gets more powerful 
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: SpaceX launches Starship for historic double recov
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Can an indoor antenna hear shooting stars?
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Colorectal Cancers Caught by Screening in Adults 4
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Agent harness developer Earendil raises $25M in se
+[2026-12-23 08:01:17] Not a news item (listing, forum post), skipping: Evidence-based certification of artifici
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: China warns it will oppose new export controls aft
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: “Getting Scary” – Martina Navratilova Sounds Alarm
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: BLU G96 Review
+[2026-12-23 08:01:17] Нет фото: steuermaschine 0.60.0
+[2026-12-23 08:01:17] Заблокированный источник (sports.yahoo.com): MLB lockout: Why doesn't MLB have a sala
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Cybersecurity in 2027: Five emerging threats that 
+[2026-12-23 08:01:17] Нет фото: steuermaschine 0.59.0
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Remembering Lance Henriksen: A Badass Genre Cinema
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Legacy ETL migration with SnapLogic and Amazon Bed
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Mark Wahlberg joins History Channel’s The Bible Re
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Beyond ARTEX: What CyberStrikeAI teaches defenders
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Banks Face $25 Billion Account Takeover Threat as 
+[2026-12-23 08:01:17] Заблокированный источник (nypost.com): ‘Artificial’ review: Sam Altman AI biopi
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: The Real Reason It Felt Like There Were Fewer Grea
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Nilay Patel answers your questions about Bill Gate
+[2026-12-23 08:01:17] Нет фото: The Psychological Operation of Sentient 
+[2026-12-23 08:01:17] Пропускаю уже отправленную: Tech Companies Claim Russia Used US AI Tools to Tr
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: How the AP Is Reinventing Its Business With a Big 
+[2026-12-23 08:01:17] Нет фото: steuermaschine 0.58.1
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Vurvey Labs taps YouGov’s vast market research dat
+[2026-12-23 08:01:17] Заблокированный источник (journals.plos.org): Spatial‑guided attention deep residual n
+[2026-12-23 08:01:17] Заблокированный источник (journals.plos.org): Comp2GPR: A sequence-driven framework fo
+[2026-12-23 08:01:17] Заблокированный источник (journals.plos.org): Ultrasonic physics-constrained neural OD
+[2026-12-23 08:01:17] Заблокированный источник (journals.plos.org): Multi-temporal urban landcover classific
+[2026-12-23 08:01:17] Заблокированный источник (journals.plos.org): Evaluating generative structural models 
+[2026-12-23 08:01:17] Нет фото: aix 0.0.89
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Build an MCP Vision Agent with a Bounded Control L
+[2026-12-23 08:01:17] Нет фото: steuermaschine 0.58.0
+[2026-12-23 08:01:17] Не про ИИ, пропускаю: Freight veterans raise $20M to use AI to cut out t
+[2026-12-23 08:01:17] Пропускаю уже отправленную: Sysbox vulnerabilities gave CodeAnt AI researchers
+[2026-12-23 08:01:17] Нет фото: steuermaschine 0.56.4
+[2026-12-23 08:01:17] Same story twice in candidates: Microsoft boss calls out 'ever-increasing tax' cre
+[2026-12-23 08:01:17] Same story twice in candidates: AI poses harder-to-predict risks for insurers in 2
+[2026-12-23 08:01:17] AI news: 20 candidates after filtering
+[2026-12-23 08:01:19] Редакторский отбор: выбраны позиции [11, 4, 18, 1]
+[2026-12-23 08:01:21] Repeat dropped: Congress Just Took the AI Chip War Against China Into Its Own Hands ~ Chips Export Controls Pass Senate, Head to House for Votes
+[2026-12-23 08:01:21] Repeat dropped: Microsoft boss calls out 'ever-increasing tax' created by new AI model ~ Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber de
+[2026-12-23 08:01:21] Обрабатываю: Nvidia chip heist worth $200 mn exposes weak link in AI supp | https://www.business-standard.com/world-news/nvidia-chip-heist-worth-2
+[2026-12-23 08:01:21] Полный текст получен (3000 символов)
+[2026-12-23 08:01:21] Попытка 1 (qwen/qwen3.8-27b) для: Nvidia chip heist worth $200 mn exposes 
+[2026-12-23 08:01:22] Успешно, получено 749 символов. Заголовок: Угон чипов Nvidia на 200 млн долларов выявил уязвимость цепочки поставок ИИ
+[2026-12-23 08:01:22] Обрабатываю: Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash | https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-an
+[2026-12-23 08:01:23] Полный текст получен (3000 символов)
+[2026-12-23 08:01:23] Попытка 1 (qwen/qwen3.8-27b) для: Anthropic ships Claude Opus 5.6 and Sonn
+[2026-12-23 08:01:24] Успешно, получено 695 символов. Заголовок: Anthropic представила Claude Opus 5.6 и Sonnet 5.6
+[2026-12-23 08:01:24] Обрабатываю: There’s Good News and Bad News in Anthropic’s New Open-Sourc | https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropic
+[2026-12-23 08:01:24] Полный текст получен (3000 символов)
+[2026-12-23 08:01:24] Попытка 1 (qwen/qwen3.8-27b) для: There’s Good News and Bad News in Anthro
+[2026-12-23 08:01:26] Успешно, получено 964 символов. Заголовок: Anthropic: ИИ-сканер закрыл 21 тысячу уязвимостей в открытом коде
+[2026-12-23 08:01:26] Обрабатываю: AI’s Next New Thing Could Be an Old Idea | https://spectrum.ieee.org/recurrent-neural-network
+[2026-12-23 08:01:26] Полный текст получен (3000 символов)
+[2026-12-23 08:01:26] Попытка 1 (qwen/qwen3.8-27b) для: AI’s Next New Thing Could Be an Old Idea
+[2026-12-23 08:02:27] Успешно, получено 966 символов. Заголовок: Рекуррентные нейросети возвращаются в индустрию искусственного интеллекта
+[2026-12-23 08:02:29] Пауза 60 секунд...
+[2026-12-23 08:03:30] Пауза 60 секунд...
+[2026-12-23 08:04:30] Пауза 60 секунд...
+[2026-12-23 08:05:31] sent_urls.txt обрезан: 304 -> 300
+[2026-12-23 08:05:31] === Блок ai_morning завершён ===
