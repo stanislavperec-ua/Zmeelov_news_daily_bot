@@ -1,148 +1,3 @@
-[2026-12-19 06:05:35] Успешно, получено 735 символов. Заголовок: В результате российских обстрелов Харьковской области за сутки погиб один человек, двое получили ранения
-[2026-12-19 06:05:38] Пауза 60 секунд...
-[2026-12-19 06:06:39] Пауза 60 секунд...
-[2026-12-19 06:07:39] sent_urls.txt обрезан: 307 -> 300
-[2026-12-19 06:07:39] === Блок morning завершён ===
-[2026-12-19 08:01:09] Загружено 300 уже отправленных новостей
-[2026-12-19 08:01:09] === Запуск блока: ai_morning (тест: False) ===
-[2026-12-19 08:01:09] Story memory: 103 headlines from the last 96 h
-[2026-12-19 08:01:09] RSS The Guardian: код 403
-[2026-12-19 08:01:09] RSS Wired: 10 записей
-[2026-12-19 08:01:09] RSS TechCrunch: код 403
-[2026-12-19 08:01:09] RSS Ars Technica: 20 записей
-[2026-12-19 08:01:09] RSS MIT Technology Review: 10 записей
-[2026-12-19 08:01:09] RSS BBC News: 21 записей
-[2026-12-19 08:01:10] RSS IEEE Spectrum: 30 записей
-[2026-12-19 08:01:10] AI feeds: 5 candidates from quality outlets
-[2026-12-19 08:01:10] NewsAPI (AI): пришло 59 статей
-[2026-12-19 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): Palantir CEO Alex Karp looks for 'unusua
-[2026-12-19 08:01:10] Неизвестный источник (abcnews.com): Putin outlines plans to modernize Russia
-[2026-12-19 08:01:10] Неизвестный источник (abcnews.com): 2026 was the year more people stood up t
-[2026-12-19 08:01:10] Нет фото: ‘Strict Liability’: The Legal Standard S
-[2026-12-19 08:01:10] Неизвестный источник (profootballnetwork.com): ‘A Staggering Missing-the-Point,’ ‘This 
-[2026-12-19 08:01:10] Заблокированный источник (naturalnews.com): U.S. State Department Shuts Down Systems
-[2026-12-19 08:01:10] Нет фото: Spacex Wins by Nearly Monopolizing Lates
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Tata’s year to forget; Ambani and Adani emerge str
-[2026-12-19 08:01:10] Нет фото: Taking Up Second Committee Reports, Gene
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Perplexity moves into vibe coding with i
-[2026-12-19 08:01:10] Неизвестный источник (m.economictimes.com): For Tata, a year to forget. Ambani and A
-[2026-12-19 08:01:10] Неизвестный источник (business-standard.com): A turbulent year for Tata; Ambani and Ad
-[2026-12-19 08:01:10] Неизвестный источник (livemint.com): India’s green energy push in 2027 to foc
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Lawmakers press Howard Lutnick over fail
-[2026-12-19 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): For Andrew Garfield, portraying Sam Altm
-[2026-12-19 08:01:10] Заблокированный источник (dailymail.com): Harry Potter and the cursed TV show: Fro
-[2026-12-19 08:01:10] Неизвестный источник (hackread.com): “No Algorithm is Permanent”: Coinspaid D
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Infrastructure financing startup Crux ra
-[2026-12-19 08:01:10] Нет фото: steuermaschine 0.48.5
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Healthcare AI startup Ellipsis Health ra
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Blockchain company XYO unveils Chronicle
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Anthropic launches Claude Conjectures bi
-[2026-12-19 08:01:10] Неизвестный источник (blog.okfn.org): Open Knowledge Network: Connecting Human
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Meta launches Muse Realtime Voice speech
-[2026-12-19 08:01:10] Неизвестный источник (techradar.com): Shoppers complain their gift card balanc
-[2026-12-19 08:01:10] Неизвестный источник (uk.pcmag.com): I Talked to an AI Streamer Before Her Hi
-[2026-12-19 08:01:10] Неизвестный источник (foxnews.com): What you pass down to your family could 
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): The AI factory won’t fit in a robot. Wha
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Mistral announces Nano and Flash, the fi
-[2026-12-19 08:01:10] Неизвестный источник (defenseone.com): Defense firms can use Chinese AI for now
-[2026-12-19 08:01:10] Неизвестный источник (foxnews.com): Fox News Channel announces beefed up wee
-[2026-12-19 08:01:10] Неизвестный источник (oilprice.com): U.S. Nuclear Technology Gains Ground in 
-[2026-12-19 08:01:10] Неизвестный источник (livemint.com): US approves natural gas pipeline for Ora
-[2026-12-19 08:01:10] Неизвестный источник (military.com): Putin Outlines Plans to Modernize Russia
-[2026-12-19 08:01:10] Нет фото: steuermaschine 0.48.2
-[2026-12-19 08:01:10] Неизвестный источник (abc.net.au): Coles' November breach believed to be fi
-[2026-12-19 08:01:10] Неизвестный источник (voxeurop.eu): Digital independence: can Europe do with
-[2026-12-19 08:01:10] Неизвестный источник (timesofindia.indiatimes.com): A global roadmap for Malayalam cinema
-[2026-12-19 08:01:10] Неизвестный источник (thewrap.com): Fox News Gives Greg Gutfeld a Saturday N
-[2026-12-19 08:01:10] Неизвестный источник (business-standard.com): Indian firms must budget for post-quantu
-[2026-12-19 08:01:10] Неизвестный источник (1password.com): 1Password incident fake interview to pro
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Infinity announces Ignition: a universal
-[2026-12-19 08:01:10] Нет фото: steuermaschine 0.48.1
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Box tightens its integration with Anthro
-[2026-12-19 08:01:10] Неизвестный источник (variety.com): Trey Gowdy, Greg Gutfeld Get New Hours i
-[2026-12-19 08:01:10] Нет фото: steuermaschine 0.48.0
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Vertical launches with $15M to build tir
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: How to protect your money and data from AI threats
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Panzura opens enterprise file systems to
-[2026-12-19 08:01:10] Неизвестный источник (newrepublic.com): “Bunk!”: Howard Lutnick Spins Out Over E
-[2026-12-19 08:01:10] Неизвестный источник (securityaffairs.com): Poland’s Energy Sector Faces Another Cyb
-[2026-12-19 08:01:10] Неизвестный источник (sfstandard.com): ‘An unheard of exodus’: AI labs are gutt
-[2026-12-19 08:01:10] Неизвестный источник (local10.com): Commerce Secretary Lutnick is testifying
-[2026-12-19 08:01:10] Нет фото: identifai-sdk added to PyPI
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Workstream AI wants hourly workers to sh
-[2026-12-19 08:01:10] Неизвестный источник (siliconangle.com): Minoic Intelligence launches with $5.9M 
-[2026-12-19 08:01:10] Заблокированный источник (journals.plos.org): Improving notification, screening, and i
-[2026-12-19 08:01:10] Заблокированный источник (journals.plos.org): Ten quick tips for releasing trustworthy
-[2026-12-19 08:01:10] Заблокированный источник (journals.plos.org): An efficient lightweight truncated hybri
-[2026-12-19 08:01:10] AI news: 5 candidates from quality and trusted outlets
-[2026-12-19 08:01:10] Not enough quality AI candidates, adding second-tier outlets
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Palantir CEO Alex Karp looks for 'unusually jagged
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Putin outlines plans to modernize Russia’s militar
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: 2026 was the year more people stood up to Big Tech
-[2026-12-19 08:01:10] Нет фото: ‘Strict Liability’: The Legal Standard S
-[2026-12-19 08:01:10] Заблокированный источник (naturalnews.com): U.S. State Department Shuts Down Systems
-[2026-12-19 08:01:10] Нет фото: Spacex Wins by Nearly Monopolizing Lates
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Tata’s year to forget; Ambani and Adani emerge str
-[2026-12-19 08:01:10] Нет фото: Taking Up Second Committee Reports, Gene
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: For Tata, a year to forget. Ambani and Adani emerg
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: A turbulent year for Tata; Ambani and Adani emerge
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: India’s green energy push in 2027 to focus on stor
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Lawmakers press Howard Lutnick over failures to pr
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: For Andrew Garfield, portraying Sam Altman was mor
-[2026-12-19 08:01:10] Заблокированный источник (dailymail.com): Harry Potter and the cursed TV show: Fro
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: “No Algorithm is Permanent”: Coinspaid Dev’s Engin
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Infrastructure financing startup Crux raises $100M
-[2026-12-19 08:01:10] Нет фото: steuermaschine 0.48.5
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Open Knowledge Network: Connecting Human Experts A
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Meta launches Muse Realtime Voice speech model
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Shoppers complain their gift card balances are bei
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: What you pass down to your family could attract sc
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: The AI factory won’t fit in a robot. What Efinix s
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Defense firms can use Chinese AI for now, but new 
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Fox News Channel announces beefed up weekend progr
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: U.S. Nuclear Technology Gains Ground in Central As
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Putin Outlines Plans to Modernize Russia’s Militar
-[2026-12-19 08:01:10] Нет фото: steuermaschine 0.48.2
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Digital independence: can Europe do without US Big
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: A global roadmap for Malayalam cinema
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Fox News Gives Greg Gutfeld a Saturday Night Show 
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Indian firms must budget for post-quantum security
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: 1Password incident fake interview to production in
-[2026-12-19 08:01:10] Нет фото: steuermaschine 0.48.1
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Trey Gowdy, Greg Gutfeld Get New Hours in Fox News
-[2026-12-19 08:01:10] Нет фото: steuermaschine 0.48.0
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Vertical launches with $15M to build tireless auto
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: How to protect your money and data from AI threats
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: “Bunk!”: Howard Lutnick Spins Out Over Elizabeth W
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Poland’s Energy Sector Faces Another Cyberattack, 
-[2026-12-19 08:01:10] Не про ИИ, пропускаю: Commerce Secretary Lutnick is testifying to a host
-[2026-12-19 08:01:10] Нет фото: identifai-sdk added to PyPI
-[2026-12-19 08:01:10] Заблокированный источник (journals.plos.org): Improving notification, screening, and i
-[2026-12-19 08:01:10] Заблокированный источник (journals.plos.org): Ten quick tips for releasing trustworthy
-[2026-12-19 08:01:10] Заблокированный источник (journals.plos.org): An efficient lightweight truncated hybri
-[2026-12-19 08:01:10] AI news: 19 candidates after filtering
-[2026-12-19 08:01:12] Редакторский отбор: выбраны позиции [7, 8, 9, 1]
-[2026-12-19 08:01:14] Repeat dropped: Anthropic unveils hundreds of potential biological AI discoveries ~ Anthropic Wants to Solve Biology. It Needs Scientists’ Help
-[2026-12-19 08:01:14] Обрабатываю: US approves natural gas pipeline for Oracle-OpenAI's $165 bi | https://www.livemint.com/companies/news/us-approves-natural-gas-pipeli
-[2026-12-19 08:01:14] Полный текст получен (3000 символов)
-[2026-12-19 08:01:14] Попытка 1 (qwen/qwen3.8-27b) для: US approves natural gas pipeline for Ora
-[2026-12-19 08:01:15] Успешно, получено 705 символов. Заголовок: США одобрили газопровод для ИИ-центра Oracle и OpenAI
-[2026-12-19 08:01:15] Обрабатываю: Coles' November breach believed to be first known AI-assiste | https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-atta
-[2026-12-19 08:01:16] Полный текст получен (3000 символов)
-[2026-12-19 08:01:16] Попытка 1 (qwen/qwen3.8-27b) для: Coles' November breach believed to be fi
-[2026-12-19 08:01:16] Успешно, получено 836 символов. Заголовок: Взлом сети Coles стал первым известным случаем кибератаки с применением ИИ в Австралии
-[2026-12-19 08:01:16] Обрабатываю: ‘An unheard of exodus’: AI labs are gutting the universities | https://sfstandard.com/2026/12/17/ai-labs-poaching-university-professo
-[2026-12-19 08:01:17] Текст не совпадает с заголовком, беру описание: https://sfstandard.com/2026/12/17/ai-labs-poaching-universit
-[2026-12-19 08:01:17] Попытка 1 (qwen/qwen3.8-27b) для: ‘An unheard of exodus’: AI labs are gutt
-[2026-12-19 08:01:17] Успешно, получено 396 символов. Заголовок: ИИ-лаборатории выманивают сотни ученых из университетов
-[2026-12-19 08:01:17] Обрабатываю: Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting | https://www.wired.com/story/duolingo-went-ai-first-some-power-users-ar
-[2026-12-19 08:01:17] Полный текст получен (3000 символов)
-[2026-12-19 08:01:17] Попытка 1 (qwen/qwen3.8-27b) для: Duolingo Went ‘AI First.’ Some Power Use
-[2026-12-19 08:02:18] Успешно, получено 832 символов. Заголовок: Duolingo перешла на ИИ, и ядро аудитории уходит из приложения
-[2026-12-19 08:02:21] Пауза 60 секунд...
-[2026-12-19 08:03:21] Пауза 60 секунд...
-[2026-12-19 08:04:22] Пауза 60 секунд...
-[2026-12-19 08:05:22] sent_urls.txt обрезан: 304 -> 300
 [2026-12-19 08:05:22] === Блок ai_morning завершён ===
 [2026-12-19 11:01:25] Загружено 300 уже отправленных новостей
 [2026-12-19 11:01:25] === Запуск блока: midday (тест: False) ===
@@ -2998,3 +2853,148 @@
 [2026-12-24 16:06:52] Пауза 60 секунд...
 [2026-12-24 16:07:52] sent_urls.txt обрезан: 307 -> 300
 [2026-12-24 16:07:52] === Блок evening завершён ===
+[2026-12-24 18:01:16] Загружено 300 уже отправленных новостей
+[2026-12-24 18:01:16] === Запуск блока: ai_evening (тест: False) ===
+[2026-12-24 18:01:16] Story memory: 90 headlines from the last 96 h
+[2026-12-24 18:01:16] RSS The Guardian: код 403
+[2026-12-24 18:01:16] RSS Wired: 10 записей
+[2026-12-24 18:01:16] RSS TechCrunch: код 403
+[2026-12-24 18:01:16] RSS Ars Technica: 20 записей
+[2026-12-24 18:01:16] RSS MIT Technology Review: 10 записей
+[2026-12-24 18:01:16] RSS BBC News: 21 записей
+[2026-12-24 18:01:17] RSS IEEE Spectrum: 30 записей
+[2026-12-24 18:01:17] AI feeds: 3 candidates from quality outlets
+[2026-12-24 18:01:17] NewsAPI (AI): пришло 59 статей
+[2026-12-24 18:01:17] Нет фото: aix 0.0.91
+[2026-12-24 18:01:17] Заблокированный источник (biztoc.com): Anthropic Researcher Reveals AI 'Shadow 
+[2026-12-24 18:01:17] Неизвестный источник (baseten.co): Inference Engineering for Decision Model
+[2026-12-24 18:01:17] Неизвестный источник (usatoday.com): Last minute NBA Christmas Day ticket pri
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.72.1
+[2026-12-24 18:01:17] Заблокированный источник (finance.yahoo.com): Cosmos Health Granted Amazon U.K. Resell
+[2026-12-24 18:01:17] Неизвестный источник (siliconangle.com): Fortytwo launches Laser Blue, says it be
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Iran’s strategy for a wider war and building econo
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Customer data stolen in hack of popular Cash Machi
+[2026-12-24 18:01:17] Неизвестный источник (dansdeals.com): Amazon Saver Frosted Flakes Cereal 13.5o
+[2026-12-24 18:01:17] Неизвестный источник (business-standard.com): Eleven days on, hunt for trapped miners 
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.71.0
+[2026-12-24 18:01:17] Заблокированный источник (journals.plos.org): Energy efficient chain-based routing in 
+[2026-12-24 18:01:17] Заблокированный источник (journals.plos.org): Mapping soil organic carbon in arid zone
+[2026-12-24 18:01:17] Неизвестный источник (snopes.com): Was 81-year-old grandma arrested for spi
+[2026-12-24 18:01:17] Неизвестный источник (kpbs.org): Doctors, nurses object to UCSD Health’s 
+[2026-12-24 18:01:17] Заблокированный источник (journals.plos.org): Real-world emotion measurement in autist
+[2026-12-24 18:01:17] Нет фото: obdeect-sources 0.19.1
+[2026-12-24 18:01:17] Нет фото: obdeect-propagation 0.19.1
+[2026-12-24 18:01:17] Неизвестный источник (buffalorumblings.com): Let’s air of NFL grievances on Festivus
+[2026-12-24 18:01:17] Неизвестный источник (en.protothema.gr): Greece to push for EU-wide identity chec
+[2026-12-24 18:01:17] Неизвестный источник (cointelegraph.com): Ethereum devs back PQ Orbit for post-qua
+[2026-12-24 18:01:17] Заблокированный источник (dailymail.com): The robots really run Anthropic: Bombshe
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: The Best Conversations of the Year
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.70.0
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: China's pursuit of Nvidia chips hid in plain sight
+[2026-12-24 18:01:17] Неизвестный источник (cointelegraph.com): How to survive a merry little crypto int
+[2026-12-24 18:01:17] Неизвестный источник (thenation.com): An Astonishing Year for Student Journali
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.69.2
+[2026-12-24 18:01:17] Неизвестный источник (securityaffairs.com): German Police Investigate Teen Who Ran A
+[2026-12-24 18:01:17] Заблокированный источник (naturalnews.com): Banks Face Rising AI-Driven Cyberattacks
+[2026-12-24 18:01:17] Нет фото: Is Dasani water Coke or Pepsi?
+[2026-12-24 18:01:17] Неизвестный источник (timesofindia.indiatimes.com): Why Meta's WhatsApp ban on rival AI agen
+[2026-12-24 18:01:17] Неизвестный источник (livemint.com): Why is SAP betting $3 billion on Pigment
+[2026-12-24 18:01:17] Неизвестный источник (livemint.com): India’s creators may face a tougher figh
+[2026-12-24 18:01:17] Неизвестный источник (siliconangle.com): OpenAI makes safety cases mandatory for 
+[2026-12-24 18:01:17] Неизвестный источник (siliconangle.com): Google reportedly testing new advertisin
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.66.0
+[2026-12-24 18:01:17] Неизвестный источник (cointelegraph.com): US lawmakers urge crypto, banks to go po
+[2026-12-24 18:01:17] Неизвестный источник (fool.com.au): Should I buy NDQ for exposure to SpaceX,
+[2026-12-24 18:01:17] Нет фото: sail-kd 0.11.0
+[2026-12-24 18:01:17] Not a news item (listing, forum post), skipping: On-chip training and planning with cogni
+[2026-12-24 18:01:17] Not a news item (listing, forum post), skipping: Structure-free generation of transition 
+[2026-12-24 18:01:17] Неизвестный источник (siliconangle.com): Claude Code creator says AI coding tools
+[2026-12-24 18:01:17] Неизвестный источник (indiewire.com): ‘Artificial’ Screenwriter Simon Rich on 
+[2026-12-24 18:01:17] Неизвестный источник (siliconangle.com): Incident response firms turn away client
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.65.3
+[2026-12-24 18:01:17] Неизвестный источник (digitaljournal.com): AI can build the app, Pi Network wants t
+[2026-12-24 18:01:17] Неизвестный источник (digitaljournal.com): AI agents expose a new weakness in zero-
+[2026-12-24 18:01:17] Неизвестный источник (deseret.com): Bibles, babies, borders and bullets: Heg
+[2026-12-24 18:01:17] Неизвестный источник (cbc.ca): New surveillance system headed for Selki
+[2026-12-24 18:01:17] Неизвестный источник (siliconangle.com): Report: Anthropic expects to develop RSI
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: China’s Year on Edge
+[2026-12-24 18:01:17] Неизвестный источник (clickorlando.com): In ‘Artificial,’ Garfield and Guadagnino
+[2026-12-24 18:01:17] Неизвестный источник (bitcoinfoundation.org): Ethereum 3.0: Vitalik Buterin’s Biggest 
+[2026-12-24 18:01:17] Неизвестный источник (soldiersystems.net): DroneShield Accelerates Counter-Drone Op
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: SpaceX wraps Starship test flight with recovery of
+[2026-12-24 18:01:17] Неизвестный источник (futurity.org): 1 part of the brain holds the secret to 
+[2026-12-24 18:01:17] AI news: 4 candidates from quality and trusted outlets
+[2026-12-24 18:01:17] Not enough quality AI candidates, adding second-tier outlets
+[2026-12-24 18:01:17] Нет фото: aix 0.0.91
+[2026-12-24 18:01:17] Заблокированный источник (biztoc.com): Anthropic Researcher Reveals AI 'Shadow 
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Inference Engineering for Decision Models
+[2026-12-24 18:01:17] Спорт, пропускаю: Last minute NBA Christmas Day ticket pri
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.72.1
+[2026-12-24 18:01:17] Заблокированный источник (finance.yahoo.com): Cosmos Health Granted Amazon U.K. Resell
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Iran’s strategy for a wider war and building econo
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Customer data stolen in hack of popular Cash Machi
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Amazon Saver Frosted Flakes Cereal 13.5oz. Box For
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Eleven days on, hunt for trapped miners at Bengal 
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.71.0
+[2026-12-24 18:01:17] Заблокированный источник (journals.plos.org): Energy efficient chain-based routing in 
+[2026-12-24 18:01:17] Заблокированный источник (journals.plos.org): Mapping soil organic carbon in arid zone
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Was 81-year-old grandma arrested for spiking eggno
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Doctors, nurses object to UCSD Health’s plan to ha
+[2026-12-24 18:01:17] Заблокированный источник (journals.plos.org): Real-world emotion measurement in autist
+[2026-12-24 18:01:17] Нет фото: obdeect-sources 0.19.1
+[2026-12-24 18:01:17] Нет фото: obdeect-propagation 0.19.1
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Greece to push for EU-wide identity checks to unma
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Ethereum devs back PQ Orbit for post-quantum conse
+[2026-12-24 18:01:17] Заблокированный источник (dailymail.com): The robots really run Anthropic: Bombshe
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: The Best Conversations of the Year
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.70.0
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: China's pursuit of Nvidia chips hid in plain sight
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: How to survive a merry little crypto interrogation
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: An Astonishing Year for Student Journalism
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.69.2
+[2026-12-24 18:01:17] Заблокированный источник (naturalnews.com): Banks Face Rising AI-Driven Cyberattacks
+[2026-12-24 18:01:17] Нет фото: Is Dasani water Coke or Pepsi?
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Why is SAP betting $3 billion on Pigment? How the 
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: India’s creators may face a tougher fight for atte
+[2026-12-24 18:01:17] Пропускаю уже отправленную: OpenAI makes safety cases mandatory for all fronti
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.66.0
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: US lawmakers urge crypto, banks to go post-quantum
+[2026-12-24 18:01:17] Нет фото: sail-kd 0.11.0
+[2026-12-24 18:01:17] Not a news item (listing, forum post), skipping: On-chip training and planning with cogni
+[2026-12-24 18:01:17] Not a news item (listing, forum post), skipping: Structure-free generation of transition 
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: ‘Artificial’ Screenwriter Simon Rich on AI: ‘We Ca
+[2026-12-24 18:01:17] Пропускаю уже отправленную: Incident response firms turn away clients as AI-po
+[2026-12-24 18:01:17] Нет фото: steuermaschine 0.65.3
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Bibles, babies, borders and bullets: Hegseth caps 
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: New surveillance system headed for Selkirk after v
+[2026-12-24 18:01:17] Пропускаю уже отправленную: Report: Anthropic expects to develop RSI as early 
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: China’s Year on Edge
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: Ethereum 3.0: Vitalik Buterin’s Biggest Blockchain
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: DroneShield Accelerates Counter-Drone Operational 
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: SpaceX wraps Starship test flight with recovery of
+[2026-12-24 18:01:17] Не про ИИ, пропускаю: 1 part of the brain holds the secret to flexible t
+[2026-12-24 18:01:17] AI news: 13 candidates after filtering
+[2026-12-24 18:01:18] Редакторский отбор: выбраны позиции [4, 6, 12, 1]
+[2026-12-24 18:01:20] Обрабатываю: AI brain devices could enable "mental surveillance," experts | https://www.cbsnews.com/news/ai-brain-computer-interfaces-mental-surve
+[2026-12-24 18:01:20] Полный текст получен (3000 символов)
+[2026-12-24 18:01:20] Попытка 1 (qwen/qwen3.8-27b) для: AI brain devices could enable "mental su
+[2026-12-24 18:01:22] Успешно, получено 1017 символов. Заголовок: Ученые предупреждают о рисках ментального надзора со стороны ИИ
+[2026-12-24 18:01:22] Обрабатываю: German Police Investigate Teen Who Ran AI-Powered darknet dr | https://securityaffairs.com/206239/cyber-crime/german-police-investiga
+[2026-12-24 18:01:22] Полный текст получен (3000 символов)
+[2026-12-24 18:01:22] Попытка 1 (qwen/qwen3.8-27b) для: German Police Investigate Teen Who Ran A
+[2026-12-24 18:01:23] Text to rewrite: В тексте остались английские слова: ace. Замени их русскими.
+[2026-12-24 18:01:28] Попытка 2 (qwen/qwen3.8-27b) для: German Police Investigate Teen Who Ran A
+[2026-12-24 18:02:25] Успешно, получено 1079 символов. Заголовок: Полиция Германии расследует деятельность подростка, который с помощью ИИ создавал и управлял даркнет-площадкой Prime Market для продажи наркотиков
+[2026-12-24 18:02:25] Обрабатываю: AI agents expose a new weakness in zero-trust cybersecurity | https://www.digitaljournal.com/article/ai-agents-expose-a-new-weakness
+[2026-12-24 18:02:25] Полный текст получен (3000 символов)
+[2026-12-24 18:02:25] Попытка 1 (qwen/qwen3.8-27b) для: AI agents expose a new weakness in zero-
+[2026-12-24 18:03:26] Успешно, получено 1036 символов. Заголовок: ИИ-агенты выявили уязвимость в системе нулевого доверия
+[2026-12-24 18:03:26] Обрабатываю: A Former Student Tricked Me for a New York Times Story About | https://www.wired.com/story/former-student-tricked-me-for-new-york-tim
+[2026-12-24 18:03:27] Полный текст получен (3000 символов)
+[2026-12-24 18:03:27] Попытка 1 (qwen/qwen3.8-27b) для: A Former Student Tricked Me for a New Yo
+[2026-12-24 18:03:28] Успешно, получено 702 символов. Заголовок: Бывший студент обманул преподавателя ради материала для The New York Times
+[2026-12-24 18:03:31] Пауза 60 секунд...
+[2026-12-24 18:04:32] Пауза 60 секунд...
+[2026-12-24 18:05:32] Пауза 60 секунд...
+[2026-12-24 18:06:33] sent_urls.txt обрезан: 304 -> 300
+[2026-12-24 18:06:33] === Блок ai_evening завершён ===
