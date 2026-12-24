@@ -1,54 +1,3 @@
-[2026-12-18 18:01:24] Неизвестный источник (cointelegraph.com): Zcash activates quantum-resistant paymen
-[2026-12-18 18:01:24] Неизвестный источник (malwarebytes.com): Inside the AI deepfake tool that turns y
-[2026-12-18 18:01:24] Неизвестный источник (ics-cert.kaspersky.com): APT and financial attacks on industrial 
-[2026-12-18 18:01:24] Неизвестный источник (insidehighered.com): 7 Student Success Predictions for 2027
-[2026-12-18 18:01:24] Неизвестный источник (lockergnome.com): Egron Is an Open-Source macOS Firewall T
-[2026-12-18 18:01:24] Нет фото: steuermaschine 0.47.4
-[2026-12-18 18:01:24] Нет фото: steuermaschine 0.47.3
-[2026-12-18 18:01:24] Нет фото: steuermaschine 0.47.2
-[2026-12-18 18:01:24] Неизвестный источник (smallwarsjournal.com): The Cyber Kill Chain at Machine Speed: A
-[2026-12-18 18:01:24] Заблокированный источник (naturalnews.com): Bitcoin Holders Move $30B From Quantum-V
-[2026-12-18 18:01:24] Same story twice in candidates: Is China's AI boom starting to show signs of being
-[2026-12-18 18:01:24] AI news: 10 candidates from quality and trusted outlets
-[2026-12-18 18:01:24] AI news: 10 candidates after filtering
-[2026-12-18 18:01:26] Редакторский отбор: выбраны позиции [1, 8, 9, 10]
-[2026-12-18 18:01:28] Repeat dropped: Anthropic unveils hundreds of potential biological AI discoveries ~ Anthropic Wants to Solve Biology. It Needs Scientists’ Help
-[2026-12-18 18:01:28] Обрабатываю: A Kill Switch for AI Chips Is a Security Nightmare | https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-n
-[2026-12-18 18:01:28] Полный текст получен (3000 символов)
-[2026-12-18 18:01:28] Попытка 1 (qwen/qwen3.8-27b) для: A Kill Switch for AI Chips Is a Security
-[2026-12-18 18:01:29] Успешно, получено 885 символов. Заголовок: Министерство торговли США готовит запретительный механизм для чипов ИИ
-[2026-12-18 18:01:29] Обрабатываю: Mistral Thinks Its New Open-Weight AI Models Are Cheap Enoug | https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/
-[2026-12-18 18:01:29] Полный текст получен (3000 символов)
-[2026-12-18 18:01:29] Попытка 1 (qwen/qwen3.8-27b) для: Mistral Thinks Its New Open-Weight AI Mo
-[2026-12-18 18:01:31] Text to rewrite: В прогнозе появились рынки, инвесторы, курсы или цены, о кот
-[2026-12-18 18:01:36] Попытка 2 (qwen/qwen3.8-27b) для: Mistral Thinks Its New Open-Weight AI Mo
-[2026-12-18 18:01:37] Text to rewrite: В прогнозе появились рынки, инвесторы, курсы или цены, о кот
-[2026-12-18 18:01:42] Попытка 3 (qwen/qwen3.8-27b) для: Mistral Thinks Its New Open-Weight AI Mo
-[2026-12-18 18:02:33] Best version taken, soft problems left: 1
-[2026-12-18 18:02:33] Успешно, получено 770 символов. Заголовок: Mistral представила новые открытые ИИ-модели, которые дешевле китайских аналогов
-[2026-12-18 18:02:33] Обрабатываю: AI Insiders Want to Audit Frontier Labs Using—You Guessed It | https://www.wired.com/story/automated-auditing-research-ai-agents-hall
-[2026-12-18 18:02:33] Полный текст получен (3000 символов)
-[2026-12-18 18:02:33] Попытка 1 (qwen/qwen3.8-27b) для: AI Insiders Want to Audit Frontier Labs 
-[2026-12-18 18:02:34] Успешно, получено 961 символов. Заголовок: ИИ-аудиторы для проверки передовых лабораторий
-[2026-12-18 18:02:34] Обрабатываю: These Couples Therapists Think AI Can Help Solve Your Relati | https://www.wired.com/story/these-couples-therapists-are-embracing-ai-
-[2026-12-18 18:02:34] Полный текст получен (3000 символов)
-[2026-12-18 18:02:34] Попытка 1 (qwen/qwen3.8-27b) для: These Couples Therapists Think AI Can He
-[2026-12-18 18:02:40] Успешно, получено 850 символов. Заголовок: Терапевты считают, что ИИ способен помочь парам преодолеть кризис
-[2026-12-18 18:02:43] Пауза 60 секунд...
-[2026-12-18 18:03:44] Пауза 60 секунд...
-[2026-12-18 18:04:44] Пауза 60 секунд...
-[2026-12-18 18:05:45] sent_urls.txt обрезан: 304 -> 300
-[2026-12-18 18:05:45] === Блок ai_evening завершён ===
-[2026-12-19 06:01:06] Загружено 300 уже отправленных новостей
-[2026-12-19 06:01:06] === Запуск блока: morning (тест: False) ===
-[2026-12-19 06:01:06] Story memory: 103 headlines from the last 96 h
-[2026-12-19 06:01:06] Заблокированный источник (sports.yahoo.com): Cooper Flagg posts first career triple-d
-[2026-12-19 06:01:06] Неизвестный источник (espn.com): Judge grants TRO to Texas Tech's Thomas 
-[2026-12-19 06:01:06] Неизвестный источник (nbcsports.com): Brock Purdy’s second TD pass gives 49ers
-[2026-12-19 06:01:06] Неизвестный источник (nintendolife.com): Capcom Updates Mega Man: Dual Override S
-[2026-12-19 06:01:06] Неизвестный источник (variety.com): Justin Timberlake Reveals He Was Sexuall
-[2026-12-19 06:01:06] Лента обновлений, пропускаю: Defiant Lutnick deflects blame for Nvidi
-[2026-12-19 06:01:06] Лента обновлений, пропускаю: Nasdaq-100 futures slide, dragged lower 
 [2026-12-19 06:01:06] Неизвестный источник (kotaku.com): Avengers: Doomsday Post-Credits Scenes, 
 [2026-12-19 06:01:06] Заблокированный источник (nypost.com): Deadly sickness surge hits California ci
 [2026-12-19 06:01:06] Неизвестный источник (missionlocal.org): DA’s TV remarks signal no charges in Oli
@@ -2998,3 +2947,54 @@
 [2026-12-24 08:04:32] Пауза 60 секунд...
 [2026-12-24 08:05:32] sent_urls.txt обрезан: 304 -> 300
 [2026-12-24 08:05:32] === Блок ai_morning завершён ===
+[2026-12-24 11:01:17] Загружено 300 уже отправленных новостей
+[2026-12-24 11:01:17] === Запуск блока: midday (тест: False) ===
+[2026-12-24 11:01:17] Story memory: 90 headlines from the last 96 h
+[2026-12-24 11:01:17] Неизвестный источник (kcci.com): Iowa DOT to close parts of I-35, I-80 ah
+[2026-12-24 11:01:17] Неизвестный источник (variety.com): Justin Timberlake Opens Up About How His
+[2026-12-24 11:01:17] Заблокированный источник (sports.yahoo.com): 6 medical professionals sentenced to pri
+[2026-12-24 11:01:17] Пропускаю уже отправленную: Trump downplays immediate Cuba operation - Politic
+[2026-12-24 11:01:17] Неизвестный источник (komonews.com): 2 unvaccinated children diagnosed with m
+[2026-12-24 11:01:17] Same story already published: SpaceX scores its first double catch of Starship i ~ SpaceX scores its first double catch of Starship i
+[2026-12-24 11:01:17] Неизвестный источник (patch.com): Over Or Under? Setting The Snow Line For
+[2026-12-24 11:01:17] Неизвестный источник (consequence.net): Sky Ferreira Calls Out Charli XCX for Al
+[2026-12-24 11:01:17] Неизвестный источник (news.wttw.com): Opposition Coalition Drops Budget Propos
+[2026-12-24 11:01:17] Неизвестный источник (cbssports.com): NFL playoff clinching scenarios for Week
+[2026-12-24 11:01:17] Неизвестный источник (space.com): NASA looks to legendary Apollo director 
+[2026-12-24 11:01:17] Неизвестный источник (pbs.org): Trump says his library foundation is buy
+[2026-12-24 11:01:17] Неизвестный источник (nfl.com): NFL Power Rankings, Week 16: Panthers, G
+[2026-12-24 11:01:17] Неизвестный источник (wmtw.com): Heavy rain and flooding concerns on Chri
+[2026-12-24 11:01:17] Неизвестный источник (variety.com): Xbox Live Reports ‘Major Outage’ Prevent
+[2026-12-24 11:01:17] Неизвестный источник (skyatnightmagazine.com): Rise times for the Christmas Eve Supermo
+[2026-12-24 11:01:17] Старая новость (2026-12-22T07:46:33Z): Famine to hit several areas of South Sud
+[2026-12-24 11:01:17] Старая новость (2026-12-19T15:26:32Z): Fake fixes in OpenAI Codex, Claude Code 
+[2026-12-24 11:01:17] Мировые новости: найдено 9 после фильтрации
+[2026-12-24 11:01:19] Редакторский отбор: выбраны позиции [2, 5, 8, 9]
+[2026-12-24 11:01:20] Обрабатываю: Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Suppl | https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-n
+[2026-12-24 11:01:21] Попытка 1 (qwen/qwen3.8-27b) для: Oil Holds Surge as Pick-Up in Vessel Att
+[2026-12-24 11:01:22] Text to rewrite: В прогнозе появились рынки, инвесторы, курсы или цены, о кот
+[2026-12-24 11:01:27] Попытка 2 (qwen/qwen3.8-27b) для: Oil Holds Surge as Pick-Up in Vessel Att
+[2026-12-24 11:01:27] Успешно, получено 270 символов. Заголовок: Нефть удерживает рост после серии атак на суда, угрожающих поставкам
+[2026-12-24 11:01:27] Обрабатываю: Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wra | https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-
+[2026-12-24 11:01:27] Попытка 1 (qwen/qwen3.8-27b) для: Asian Stocks Set to Fall as US Chip Curb
+[2026-12-24 11:01:34] Text to rewrite: В прогнозе появились рынки, инвесторы, курсы или цены, о кот
+[2026-12-24 11:01:39] Попытка 2 (qwen/qwen3.8-27b) для: Asian Stocks Set to Fall as US Chip Curb
+[2026-12-24 11:01:39] Text to rewrite: В прогнозе появились рынки, инвесторы, курсы или цены, о кот
+[2026-12-24 11:01:44] Попытка 3 (qwen/qwen3.8-27b) для: Asian Stocks Set to Fall as US Chip Curb
+[2026-12-24 11:01:45] Best version taken, soft problems left: 1
+[2026-12-24 11:01:45] Успешно, получено 435 символов. Заголовок: Азиатские акции снижаются на фоне ужесточения экспортных ограничений США на чипы
+[2026-12-24 11:01:45] Обрабатываю: CDC’s measles elimination plan is short on details but long  | https://www.nbcnews.com/health/health-news/cdcs-measles-elimination-pl
+[2026-12-24 11:01:46] Полный текст получен (3000 символов)
+[2026-12-24 11:01:46] Попытка 1 (qwen/qwen3.8-27b) для: CDC’s measles elimination plan is short 
+[2026-12-24 11:02:27] Успешно, получено 848 символов. Заголовок: Центры по контролю заболеваний США представили план по борьбе с корью
+[2026-12-24 11:02:27] Обрабатываю: CDC warns of rise in different type of mpox across U.S. | https://www.washingtonpost.com/health/2026/12/22/cdc-warns-rise-differ
+[2026-12-24 11:02:39] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/health/2026/12/22/cdc-warns-r
+[2026-12-24 11:02:39] Попытка 1 (qwen/qwen3.8-27b) для: CDC warns of rise in different type of m
+[2026-12-24 11:02:40] Text to rewrite: В тексте остались английские слова: mpox. Замени их русскими
+[2026-12-24 11:02:45] Попытка 2 (qwen/qwen3.8-27b) для: CDC warns of rise in different type of m
+[2026-12-24 11:02:46] Успешно, получено 251 символов. Заголовок: Центры по контролю и профилактике заболеваний США предупредили о росте случаев заражения другой формой оспы обезьян в стране
+[2026-12-24 11:02:49] Пауза 60 секунд...
+[2026-12-24 11:03:49] Пауза 60 секунд...
+[2026-12-24 11:04:50] Пауза 60 секунд...
+[2026-12-24 11:05:50] sent_urls.txt обрезан: 304 -> 300
+[2026-12-24 11:05:50] === Блок midday завершён ===
