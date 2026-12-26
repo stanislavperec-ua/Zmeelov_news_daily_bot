@@ -1,103 +1,3 @@
-[2026-12-21 06:01:13] Same story twice in candidates: Russia’s war casualty toll in Ukraine up by 1,950 
-[2026-12-21 06:01:13] Same story twice in candidates: Russia is not invincible, Ukraine must be supporte
-[2026-12-21 06:01:13] Same story twice in candidates: Bundeswehr incorporates Ukraine's combat experienc
-[2026-12-21 06:01:13] Same story twice in candidates: Partisans destroy transformer supplying electricit
-[2026-12-21 06:01:13] Same story twice in candidates: War update: 76 combat engagements along front line
-[2026-12-21 06:01:13] Same story twice in candidates: Injury toll from Russian attacks on Zaporizhzhia r
-[2026-12-21 06:01:13] Same story twice in candidates: Ukrainian air defenses neutralize nearly 8,500 Rus
-[2026-12-21 06:01:13] Same story twice in candidates: 20 Defense Forces strike railway section of Kerch 
-[2026-12-21 06:01:13] Same story twice in candidates: Russian forces attack Nikopol district nearly 20 t
-[2026-12-21 06:01:13] Same story twice in candidates: No signs of Russian offensive toward Zaporizhzhia 
-[2026-12-21 06:01:13] Same story twice in candidates: Russian attacks on Zaporizhzhia kill five, injure 
-[2026-12-21 06:01:13] Same story twice in candidates: Russian shelling kills five and injures nine in Za
-[2026-12-21 06:01:13] Same story twice in candidates: Zelensky says Russia lost more than 26,000 troops 
-[2026-12-21 06:01:13] Same story twice in candidates: Zelensky says Ukraine has received another IRIS-T 
-[2026-12-21 06:01:13] Same story twice in candidates: Russian attack on Zaporizhzhia kills two and injur
-[2026-12-21 06:01:13] Same story twice in candidates: Russian attack on Odesa region damages children's 
-[2026-12-21 06:01:13] Same story twice in candidates: Death toll from Russian drone strike on Zaporizhzh
-[2026-12-21 06:01:13] Same story twice in candidates: Russian authorities report blackout across occupie
-[2026-12-21 06:01:13] Same story twice in candidates: Russian attack on Zaporizhzhia injures two, damage
-[2026-12-21 06:01:13] Same story twice in candidates: Christmas in Ukraine: Bombarded by Russia and hopi
-[2026-12-21 06:01:13] Украинские новости: найдено 58 после фильтрации
-[2026-12-21 06:01:15] Редакторский отбор: выбраны позиции [12, 14]
-[2026-12-21 06:01:15] NewsAPI (Харьков, все издания): пришло 4 статей
-[2026-12-21 06:01:16] RSS Ukrinform: 30 записей
-[2026-12-21 06:01:17] RSS Ukrinform: 30 записей
-[2026-12-21 06:01:17] RSS Euromaidan Press: 29 записей
-[2026-12-21 06:01:17] Заблокированный источник (biztoc.com): Number of injured in Kharkiv rises to 12
-[2026-12-21 06:01:17] Заблокированный источник (biztoc.com): Two injured in Kharkiv after Russian str
-[2026-12-21 06:01:17] Пропускаю уже отправленную: Russian drone attack on Kharkiv injures 12 people
-[2026-12-21 06:01:17] Старая новость (2026-12-18T20:48:06Z): Coming soon: Ukraine’s Gripen fighters a
-[2026-12-21 06:01:17] Старая новость (2026-12-18T20:48:02Z): A Flamingo flew a record 2,185 km to hit
-[2026-12-21 06:01:17] Старая новость (2026-12-18T16:22:23Z): Kyiv links Russia’s strikes on Ukraine’s
-[2026-12-21 06:01:17] Старая новость (2026-12-18T16:05:37Z): Help against drones arrives, but an anti
-[2026-12-21 06:01:17] Старая новость (2026-12-18T15:52:59Z): Russia seizes Ukrainian property in occu
-[2026-12-21 06:01:17] Старая новость (2026-12-18T14:28:28Z): A robot instead of a soldier on the supp
-[2026-12-21 06:01:17] Старая новость (2026-12-18T13:04:05Z): Four months offline: Ukraine says Morozo
-[2026-12-21 06:01:17] Старая новость (2026-12-18T12:44:44Z): Israel’s wider export approvals for Ukra
-[2026-12-21 06:01:17] Старая новость (2026-12-18T12:09:22Z): Russia’s defense minister claims 8,352 k
-[2026-12-21 06:01:17] Старая новость (2026-12-18T12:05:04Z): HUR says its Prymary unit destroyed a Ru
-[2026-12-21 06:01:17] Старая новость (2026-12-18T11:48:02Z): All six EU clusters open for Ukraine, bu
-[2026-12-21 06:01:17] Старая новость (2026-12-18T10:29:18Z): Kerch bridge rail arch still standing af
-[2026-12-21 06:01:17] Харьков: новостей не найдено
-[2026-12-21 06:01:29] Repeat dropped: France deploys 70,000 police to stanch protests over high costs - The  ~ Retailers fear shopping disruption as France braces for pre-Christmas 
-[2026-12-21 06:01:29] Repeat dropped: Diplomats sounded alarms months before Commerce added suspect firm to  ~ What smart people are saying about Howard Lutnick's Senate grilling ov
-[2026-12-21 06:01:29] Обрабатываю: Supreme Court ups ante in battle with DOJ over Dobbs leak: N | https://thehill.com/regulation/court-battles/6292814-supreme-court-doj
-[2026-12-21 06:01:29] Попытка 1 (qwen/qwen3.8-27b) для: Supreme Court ups ante in battle with DO
-[2026-12-21 06:01:30] Успешно, получено 455 символов. Заголовок: Верховный суд США вступил в конфликт с Министерством юстиции из-за расследования утечки черновика решения по делу Роу против Уэйда
-[2026-12-21 06:01:30] Обрабатываю: Trump officials approve $6B arms sale to Israel over Democra | https://www.washingtonpost.com/politics/2026/12/19/trump-officials-app
-[2026-12-21 06:01:42] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/politics/2026/12/19/trump-off
-[2026-12-21 06:01:42] Попытка 1 (qwen/qwen3.8-27b) для: Trump officials approve $6B arms sale to
-[2026-12-21 06:01:43] Успешно, получено 390 символов. Заголовок: США одобрили поставку вооружений в Израиль на 6 млрд долларов
-[2026-12-21 06:01:43] Обрабатываю: ICE prepares for nationwide arrests of Somali refugees follo | https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somal
-[2026-12-21 06:01:43] Полный текст получен (3000 символов)
-[2026-12-21 06:01:43] Попытка 1 (qwen/qwen3.8-27b) для: ICE prepares for nationwide arrests of S
-[2026-12-21 06:01:43] Успешно, получено 675 символов. Заголовок: ICE готовит массовые аресты сомалийских беженцев по указанию Рубио
-[2026-12-21 06:01:43] Обрабатываю: Thousands join Israel’s biggest protest yet against new gove | https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-bigge
-[2026-12-21 06:01:44] Полный текст получен (3000 символов)
-[2026-12-21 06:01:44] Попытка 1 (qwen/qwen3.8-27b) для: Thousands join Israel’s biggest protest 
-[2026-12-21 06:02:35] Успешно, получено 727 символов. Заголовок: Тысячи израильтян вышли на крупнейший протест против нового правительства
-[2026-12-21 06:02:38] Пауза 60 секунд...
-[2026-12-21 06:03:39] Пауза 60 секунд...
-[2026-12-21 06:04:39] Пауза 60 секунд...
-[2026-12-21 06:05:42] Обрабатываю: Macron seeks to bolster military aid to Ukraine before leavi | https://www.ukrinform.net/rubric-polytics/4197317-macron-seeks-to-bols
-[2026-12-21 06:05:43] Полный текст получен (2984 символов)
-[2026-12-21 06:05:43] Попытка 1 (qwen/qwen3.8-27b) для: Macron seeks to bolster military aid to 
-[2026-12-21 06:05:44] Успешно, получено 971 символов. Заголовок: Макрон готовит усиление военной помощи Украине перед уходом с поста
-[2026-12-21 06:05:44] Обрабатываю: Canada approves $3.15B in budget support for Ukraine in 2027 | https://www.ukrinform.net/rubric-economy/4197314-canada-approves-315b-
-[2026-12-21 06:05:45] Полный текст получен (1099 символов)
-[2026-12-21 06:05:45] Попытка 1 (qwen/qwen3.8-27b) для: Canada approves $3.15B in budget support
-[2026-12-21 06:05:46] Успешно, получено 572 символов. Заголовок: Канада одобрила выделение 3,15 млрд долларов на поддержку бюджета Украины в 2027 году
-[2026-12-21 06:05:49] Пауза 60 секунд...
-[2026-12-21 06:06:49] sent_urls.txt обрезан: 306 -> 300
-[2026-12-21 06:06:49] === Блок morning завершён ===
-[2026-12-21 08:01:18] Загружено 300 уже отправленных новостей
-[2026-12-21 08:01:18] === Запуск блока: ai_morning (тест: False) ===
-[2026-12-21 08:01:18] Story memory: 103 headlines from the last 96 h
-[2026-12-21 08:01:18] RSS The Guardian: код 403
-[2026-12-21 08:01:18] RSS Wired: 10 записей
-[2026-12-21 08:01:18] RSS TechCrunch: код 403
-[2026-12-21 08:01:18] RSS Ars Technica: 20 записей
-[2026-12-21 08:01:18] RSS MIT Technology Review: 10 записей
-[2026-12-21 08:01:18] RSS BBC News: 21 записей
-[2026-12-21 08:01:19] RSS IEEE Spectrum: 30 записей
-[2026-12-21 08:01:19] AI feeds: 0 candidates from quality outlets
-[2026-12-21 08:01:19] NewsAPI (AI): пришло 31 статей
-[2026-12-21 08:01:19] Неизвестный источник (en.politis.com.cy): GESY Financially Sustainable Until 2033
-[2026-12-21 08:01:19] Неизвестный источник (positivelypositive.com): Best Smart TVs Under Budget in 2027
-[2026-12-21 08:01:19] Заблокированный источник (dailymail.com): SNL host Timothee Chalamet stuns viewers
-[2026-12-21 08:01:19] Заблокированный источник (naturalnews.com): South Korea Plans Up to 20-Year Prison T
-[2026-12-21 08:01:19] Неизвестный источник (m.economictimes.com): Crypto outlook 2027: Four structural shi
-[2026-12-21 08:01:19] Неизвестный источник (en.antaranews.com): UGM strengthens global standing while ex
-[2026-12-21 08:01:19] Нет фото: steuermaschine 0.53.4
-[2026-12-21 08:01:19] Неизвестный источник (thejournal.ie): Bohs had barely unveiled their new kit b
-[2026-12-21 08:01:19] Неизвестный источник (nationalgeographic.com): How to Explore the Secret Bunkers Beneat
-[2026-12-21 08:01:19] Нет фото: gift-fusion 0.1.1
-[2026-12-21 08:01:19] Нет фото: steuermaschine 0.53.3
-[2026-12-21 08:01:19] Нет фото: steuermaschine 0.53.2
-[2026-12-21 08:01:19] Неизвестный источник (radaronline.com): EXCLUSIVE: Mark Zuckerberg Trolled After
-[2026-12-21 08:01:19] Неизвестный источник (defenseone.com): A warning from tomorrow
-[2026-12-21 08:01:19] Неизвестный источник (radaronline.com): 'They're Very Different Types': Donald T
 [2026-12-21 08:01:19] Неизвестный источник (usmagazine.com): Andrew Garfield Gets Candid About Markin
 [2026-12-21 08:01:19] Неизвестный источник (landezine.com): Apply for “Our Common Grounds”, a reside
 [2026-12-21 08:01:19] Нет фото: steuermaschine 0.53.1
@@ -2998,3 +2898,103 @@
 [2026-12-26 16:02:37] Пауза 60 секунд...
 [2026-12-26 16:03:38] sent_urls.txt обрезан: 304 -> 300
 [2026-12-26 16:03:38] === Блок evening завершён ===
+[2026-12-26 18:01:12] Загружено 300 уже отправленных новостей
+[2026-12-26 18:01:12] === Запуск блока: ai_evening (тест: False) ===
+[2026-12-26 18:01:12] Story memory: 94 headlines from the last 96 h
+[2026-12-26 18:01:12] RSS The Guardian: код 403
+[2026-12-26 18:01:12] RSS Wired: 10 записей
+[2026-12-26 18:01:12] RSS TechCrunch: код 403
+[2026-12-26 18:01:13] RSS Ars Technica: 20 записей
+[2026-12-26 18:01:13] RSS MIT Technology Review: 10 записей
+[2026-12-26 18:01:13] RSS BBC News: 21 записей
+[2026-12-26 18:01:13] RSS IEEE Spectrum: 30 записей
+[2026-12-26 18:01:13] AI feeds: 4 candidates from quality outlets
+[2026-12-26 18:01:13] NewsAPI (AI): пришло 38 статей
+[2026-12-26 18:01:13] Неизвестный источник (menshealth.com): Is Artificial the AI Movie Amazon Doesn’
+[2026-12-26 18:01:13] Нет фото: Uber Lower Empty Miles is Uber Eats
+[2026-12-26 18:01:13] Неизвестный источник (decrypt.co): The Year in AI Security 2026: The Machin
+[2026-12-26 18:01:13] Неизвестный источник (business-standard.com): CEA pitches outcome-based scheme assessm
+[2026-12-26 18:01:13] Нет фото: steuermaschine 0.76.1
+[2026-12-26 18:01:13] Неизвестный источник (decider.com): Is Andrew Garfield’s AI movie ‘Artificia
+[2026-12-26 18:01:13] Неизвестный источник (sylhetmirror.com): No major concerns over online banking se
+[2026-12-26 18:01:13] Заблокированный источник (rt-english.com): WINNERS OF THE 2026 KHALED ALKHATEB INTE
+[2026-12-26 18:01:13] Неизвестный источник (livemint.com): Indo-Finnish firm takes on Instagram wit
+[2026-12-26 18:01:13] Нет фото: The OpenAI movie 'Artificial' feels like
+[2026-12-26 18:01:13] Неизвестный источник (ibtimes.com.au): PointClickCare Down on Christmas Day: Ou
+[2026-12-26 18:01:13] Неизвестный источник (business-standard.com): Cyber fraud in 2026: New tricks, rising 
+[2026-12-26 18:01:13] Неизвестный источник (newrepublic.com): How Pope Leo XIV Filled the Vacuum of Mo
+[2026-12-26 18:01:13] Неизвестный источник (timesofindia.indiatimes.com): Deep-sea breakthrough: India's underwate
+[2026-12-26 18:01:13] Неизвестный источник (livemint.com): Flipkart Minutes orders surge 4x, crosse
+[2026-12-26 18:01:13] Нет фото: steuermaschine 0.76.0
+[2026-12-26 18:01:13] Неизвестный источник (cbc.ca): Why 'neuralese' has AI safety experts so
+[2026-12-26 18:01:13] Неизвестный источник (cbc.ca): Timeline of major Canadian cyberattacks 
+[2026-12-26 18:01:13] Неизвестный источник (m.economictimes.com): Flights, payments, emails: How tech outa
+[2026-12-26 18:01:13] Неизвестный источник (m.economictimes.com): India to host World Travel & Tourism Cou
+[2026-12-26 18:01:13] Не про ИИ, пропускаю: Japan to boost support for US military bases by 50
+[2026-12-26 18:01:13] Заблокированный источник (zerohedge.com): The Man With An Asteroid Named After Him
+[2026-12-26 18:01:13] Неизвестный источник (siliconangle.com): China’s MiniMax is using its most advanc
+[2026-12-26 18:01:13] Неизвестный источник (news.sankakucomplex.com): Sony Files Patent for AI-Powered Control
+[2026-12-26 18:01:13] Неизвестный источник (punchng.com): GBV: Initiative deploys platform to prot
+[2026-12-26 18:01:13] Неизвестный источник (activistpost.com): BlackRock, Fidelity back plan to shield 
+[2026-12-26 18:01:13] Неизвестный источник (siliconangle.com): Chinese podcast platform blocks Anthropi
+[2026-12-26 18:01:13] Нет фото: steuermaschine 0.75.4
+[2026-12-26 18:01:13] Неизвестный источник (siliconangle.com): Texas bill would classify AI as a produc
+[2026-12-26 18:01:13] Неизвестный источник (siliconangle.com): ARTEX agents posed as an Air Force colon
+[2026-12-26 18:01:13] Неизвестный источник (siliconangle.com): Pentagon’s 2026 Cyber Strategy gives pri
+[2026-12-26 18:01:13] Неизвестный источник (digitaljournal.com): Quantum computing is not the only threat
+[2026-12-26 18:01:13] Неизвестный источник (techradar.com): 'This new AI risk solidifies the need to
+[2026-12-26 18:01:13] Заблокированный источник (nypost.com): Amazon dumped $45M movie about OpenAI’s 
+[2026-12-26 18:01:13] Неизвестный источник (siliconangle.com): Amid year-end AI blitz, model makers inc
+[2026-12-26 18:01:13] AI news: 7 candidates from quality and trusted outlets
+[2026-12-26 18:01:13] Not enough quality AI candidates, adding second-tier outlets
+[2026-12-26 18:01:14] Нет фото: Uber Lower Empty Miles is Uber Eats
+[2026-12-26 18:01:14] Нет фото: steuermaschine 0.76.1
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: Is Andrew Garfield’s AI movie ‘Artificial’ worth s
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: No major concerns over online banking security: Fi
+[2026-12-26 18:01:14] Заблокированный источник (rt-english.com): WINNERS OF THE 2026 KHALED ALKHATEB INTE
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: Indo-Finnish firm takes on Instagram with 70% crea
+[2026-12-26 18:01:14] Нет фото: The OpenAI movie 'Artificial' feels like
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: PointClickCare Down on Christmas Day: Outage Knock
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: Cyber fraud in 2026: New tricks, rising losses and
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: How Pope Leo XIV Filled the Vacuum of Moral Author
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: Deep-sea breakthrough: India's underwater drone HE
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: Flipkart Minutes orders surge 4x, crosses 1,300 da
+[2026-12-26 18:01:14] Нет фото: steuermaschine 0.76.0
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: Timeline of major Canadian cyberattacks in 2026, t
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: Flights, payments, emails: How tech outages brough
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: India to host World Travel & Tourism Council Globa
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: Japan to boost support for US military bases by 50
+[2026-12-26 18:01:14] Заблокированный источник (zerohedge.com): The Man With An Asteroid Named After Him
+[2026-12-26 18:01:14] Пропускаю уже отправленную: China’s MiniMax is using its most advanced frontie
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: GBV: Initiative deploys platform to protect Hausa 
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: BlackRock, Fidelity back plan to shield Bitcoin fr
+[2026-12-26 18:01:14] Нет фото: steuermaschine 0.75.4
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: ARTEX agents posed as an Air Force colonel in atta
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: Pentagon’s 2026 Cyber Strategy gives private compa
+[2026-12-26 18:01:14] Не про ИИ, пропускаю: Quantum computing is not the only threat: Research
+[2026-12-26 18:01:14] Пропускаю уже отправленную: 'This new AI risk solidifies the need to move to P
+[2026-12-26 18:01:14] Заблокированный источник (nypost.com): Amazon dumped $45M movie about OpenAI’s 
+[2026-12-26 18:01:14] AI news: 15 candidates after filtering
+[2026-12-26 18:01:15] Редакторский отбор: выбраны позиции [5, 7, 3, 2]
+[2026-12-26 18:01:17] Обрабатываю: Trump set to sign bill seeking AI chip curbs on China: What  | https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeki
+[2026-12-26 18:01:17] Полный текст получен (3000 символов)
+[2026-12-26 18:01:17] Попытка 1 (qwen/qwen3.8-27b) для: Trump set to sign bill seeking AI chip c
+[2026-12-26 18:01:18] Успешно, получено 1191 символов. Заголовок: Трамп подпишет закон об ограничении экспорта чипов для ИИ в Китай
+[2026-12-26 18:01:18] Обрабатываю: The Year in AI Security 2026: The Machines Start Hacking on  | https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking
+[2026-12-26 18:01:18] Полный текст получен (3000 символов)
+[2026-12-26 18:01:18] Попытка 1 (qwen/qwen3.8-27b) для: The Year in AI Security 2026: The Machin
+[2026-12-26 18:01:19] Успешно, получено 792 символов. Заголовок: ИИ начал самостоятельно взламывать системы в 2026 году
+[2026-12-26 18:01:19] Обрабатываю: Power-Hungry Data Centers Welcome Analog Chips in 2027 | https://spectrum.ieee.org/analog-ai-chips
+[2026-12-26 18:01:19] Полный текст получен (3000 символов)
+[2026-12-26 18:01:19] Попытка 1 (qwen/qwen3.8-27b) для: Power-Hungry Data Centers Welcome Analog
+[2026-12-26 18:02:20] Успешно, получено 794 символов. Заголовок: Аналоговые чипы Mythic AI покорят дата-центры в 2027 году
+[2026-12-26 18:02:20] Обрабатываю: German voice actors who fear being dubbed out of existence b | https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&amp;at
+[2026-12-26 18:02:20] Полный текст получен (3000 символов)
+[2026-12-26 18:02:20] Попытка 1 (qwen/qwen3.8-27b) для: German voice actors who fear being dubbe
+[2026-12-26 18:02:21] Успешно, получено 730 символов. Заголовок: Немецкие дубляжные актёры опасаются, что их голоса заменит искусственный интеллект
+[2026-12-26 18:02:24] Пауза 60 секунд...
+[2026-12-26 18:03:28] Пауза 60 секунд...
+[2026-12-26 18:04:31] Пауза 60 секунд...
+[2026-12-26 18:05:31] Ошибка отправки сообщения с превью: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-26 18:05:32] sent_urls.txt обрезан: 304 -> 300
+[2026-12-26 18:05:32] === Блок ai_evening завершён ===
