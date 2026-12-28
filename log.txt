@@ -1,80 +1,3 @@
-[2026-12-22 16:01:19] Same story twice in candidates: Russian drone attack damages critical infrastructu
-[2026-12-22 16:01:19] Same story twice in candidates: Air defences shoot down 114 Russian drones launche
-[2026-12-22 16:01:19] Same story twice in candidates: Russian forces attack Dnipropetrovsk region more t
-[2026-12-22 16:01:19] Украинские новости: найдено 68 после фильтрации
-[2026-12-22 16:01:21] Редакторский отбор: выбраны позиции [8, 7]
-[2026-12-22 16:01:21] NewsAPI (Харьков, все издания): пришло 4 статей
-[2026-12-22 16:01:22] RSS Ukrinform: 30 записей
-[2026-12-22 16:01:22] RSS Ukrinform: 30 записей
-[2026-12-22 16:01:22] RSS Euromaidan Press: 29 записей
-[2026-12-22 16:01:22] Заблокированный источник (dailymail.com): The terrifying potential for destruction
-[2026-12-22 16:01:22] Старая новость (2026-12-20T13:00:00Z): Two years ago, Ukraine was desperately s
-[2026-12-22 16:01:22] Старая новость (2026-12-20T12:38:11Z): The 2,000 Ukrainian civilians Russia sho
-[2026-12-22 16:01:22] Старая новость (2026-12-20T12:02:49Z): Romania’s president is certain the drone
-[2026-12-22 16:01:22] Старая новость (2026-12-20T11:26:51Z): Serbia asks foreign investigators for he
-[2026-12-22 16:01:22] Старая новость (2026-12-20T10:29:59Z): A Czech planemaker will build Ukraine fo
-[2026-12-22 16:01:22] Same story twice in candidates: Russia strikes Ukrenergo substation in Kharkiv
-[2026-12-22 16:01:22] Same story twice in candidates: Ukrainian forces strike Tornado-S MLRS Russia used
-[2026-12-22 16:01:22] Same story twice in candidates: Russia unlikely to intensify offensive operations 
-[2026-12-22 16:01:22] Same story twice in candidates: Russian strike on Kharkiv injures two, cuts power 
-[2026-12-22 16:01:22] Same story twice in candidates: Russia fails to establish 20-kilometer buffer zone
-[2026-12-22 16:01:22] Харьков: найдена новость: Russia strikes Ukrenergo substation in Kharkiv
-[2026-12-22 16:01:26] Repeat dropped: WHO Probes Unexplained Spread of Deadly MERS Virus in China - Bloomber ~ China confirms first MERS cases since 2015, with one death
-[2026-12-22 16:01:26] Repeat dropped: Netanyahu’s strategy: Turn violent protests into a path back to power  ~ Thousands join Israel’s biggest protest yet against new government
-[2026-12-22 16:01:26] Repeat dropped: Millions face Christmas travel chaos as powerful snow storms, hail and ~ US braces for storm that could bring Christmas travel disruption
-[2026-12-22 16:01:26] Repeat dropped: How hostility toward Vance is affecting the GOP’s debates - The Washin ~ Vance defiant as hecklers try to overtake Turning Point speech
-[2026-12-22 16:01:26] Repeat dropped: Heavy Pacific Northwest snow snarls Christmas travel, knocks out power ~ US braces for storm that could bring Christmas travel disruption
-[2026-12-22 16:01:26] Обрабатываю: OpenAI to Offer Select Customers Access to Powerful Unreleas | https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-sel
-[2026-12-22 16:01:26] Попытка 1 (qwen/qwen3.8-27b) для: OpenAI to Offer Select Customers Access 
-[2026-12-22 16:01:27] Успешно, получено 528 символов. Заголовок: OpenAI предоставит ограниченной группе клиентов доступ к мощным ИИ-моделям, которые еще не вышли на рынок
-[2026-12-22 16:01:27] Обрабатываю: Inside Trump’s rush to invest billions of taxpayer dollars i | https://www.washingtonpost.com/technology/2026/12/21/inside-trumps-rus
-[2026-12-22 16:01:39] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/technology/2026/12/21/inside-
-[2026-12-22 16:01:39] Попытка 1 (qwen/qwen3.8-27b) для: Inside Trump’s rush to invest billions o
-[2026-12-22 16:01:40] Успешно, получено 440 символов. Заголовок: Трамп ускоряет вливание миллиардов долларов налогоплательщиков в частный сектор
-[2026-12-22 16:01:42] Пауза 60 секунд...
-[2026-12-22 16:02:44] Обрабатываю: Rada votes to remove Pyshnyy as NBU Governor | https://www.ukrinform.net/rubric-economy/4197882-rada-votes-to-remove-
-[2026-12-22 16:02:45] Полный текст получен (1998 символов)
-[2026-12-22 16:02:45] Попытка 1 (qwen/qwen3.8-27b) для: Rada votes to remove Pyshnyy as NBU Gove
-[2026-12-22 16:02:46] Успешно, получено 607 символов. Заголовок: Верховная Рада Украины 22 декабря 2026 года проголосовала за отставку главы Национального банка
-[2026-12-22 16:02:46] Обрабатываю: Russia strikes bridge over Dnipro in Kremenchuk | https://www.ukrinform.net/rubric-ato/4197890-russia-strikes-bridge-ove
-[2026-12-22 16:02:47] Полный текст получен (857 символов)
-[2026-12-22 16:02:47] Попытка 1 (qwen/qwen3.8-27b) для: Russia strikes bridge over Dnipro in Kre
-[2026-12-22 16:02:48] Успешно, получено 433 символов. Заголовок: Российские военные нанесли удар по мосту через Днепр в Кременчуге
-[2026-12-22 16:02:48] Обрабатываю: Russia strikes Ukrenergo substation in Kharkiv | https://www.ukrinform.net/rubric-ato/4197892-russia-strikes-ukrenergo-
-[2026-12-22 16:02:49] Полный текст получен (878 символов)
-[2026-12-22 16:02:49] Попытка 1 (qwen/qwen3.8-27b) для: Russia strikes Ukrenergo substation in K
-[2026-12-22 16:02:50] Успешно, получено 600 символов. Заголовок: Российские военные нанесли ракетный удар по подстанции «Укрэнерго» в Харькове, оставив без электроснабжения несколько районов города
-[2026-12-22 16:02:52] Пауза 60 секунд...
-[2026-12-22 16:03:53] Пауза 60 секунд...
-[2026-12-22 16:04:53] sent_urls.txt обрезан: 305 -> 300
-[2026-12-22 16:04:53] === Блок evening завершён ===
-[2026-12-22 18:01:11] Загружено 300 уже отправленных новостей
-[2026-12-22 18:01:11] === Запуск блока: ai_evening (тест: False) ===
-[2026-12-22 18:01:11] Story memory: 95 headlines from the last 96 h
-[2026-12-22 18:01:11] RSS The Guardian: код 403
-[2026-12-22 18:01:12] RSS Wired: 10 записей
-[2026-12-22 18:01:12] RSS TechCrunch: код 403
-[2026-12-22 18:01:12] RSS Ars Technica: 20 записей
-[2026-12-22 18:01:12] RSS MIT Technology Review: 10 записей
-[2026-12-22 18:01:12] RSS BBC News: 21 записей
-[2026-12-22 18:01:13] RSS IEEE Spectrum: 30 записей
-[2026-12-22 18:01:13] AI feeds: 5 candidates from quality outlets
-[2026-12-22 18:01:13] NewsAPI (AI): пришло 59 статей
-[2026-12-22 18:01:13] Неизвестный источник (siliconangle.com): Dalpha raises $35M to build AI that can 
-[2026-12-22 18:01:13] Неизвестный источник (microsoft.com): Beyond ARTEX: What CyberStrikeAI teaches
-[2026-12-22 18:01:13] Неизвестный источник (pymnts.com): Banks Face $25 Billion Account Takeover 
-[2026-12-22 18:01:13] Неизвестный источник (siliconangle.com): Amazon and AI agent provider Instinct pa
-[2026-12-22 18:01:13] Неизвестный источник (research.jfrog.com): 4k malicious agent skills on skills.sh d
-[2026-12-22 18:01:13] Заблокированный источник (nypost.com): ‘Artificial’ review: Sam Altman AI biopi
-[2026-12-22 18:01:13] Неизвестный источник (slate.com): The Real Reason It Felt Like There Were 
-[2026-12-22 18:01:13] Не про ИИ, пропускаю: Nilay Patel answers your questions about Bill Gate
-[2026-12-22 18:01:13] Нет фото: The Psychological Operation of Sentient 
-[2026-12-22 18:01:13] Неизвестный источник (military.com): Tech Companies Claim Russia Used US AI T
-[2026-12-22 18:01:13] Неизвестный источник (thewrap.com): How the AP Is Reinventing Its Business W
-[2026-12-22 18:01:13] Нет фото: steuermaschine 0.58.1
-[2026-12-22 18:01:13] Неизвестный источник (siliconangle.com): Vurvey Labs taps YouGov’s vast market re
-[2026-12-22 18:01:13] Заблокированный источник (journals.plos.org): Spatial‑guided attention deep residual n
-[2026-12-22 18:01:13] Заблокированный источник (journals.plos.org): Ultrasonic physics-constrained neural OD
 [2026-12-22 18:01:13] Заблокированный источник (journals.plos.org): Comp2GPR: A sequence-driven framework fo
 [2026-12-22 18:01:13] Заблокированный источник (journals.plos.org): Evaluating generative structural models 
 [2026-12-22 18:01:13] Заблокированный источник (journals.plos.org): Multi-temporal urban landcover classific
@@ -2998,3 +2921,80 @@
 [2026-12-28 06:06:51] Пауза 60 секунд...
 [2026-12-28 06:07:52] sent_urls.txt обрезан: 307 -> 300
 [2026-12-28 06:07:52] === Блок morning завершён ===
+[2026-12-28 08:01:19] Загружено 300 уже отправленных новостей
+[2026-12-28 08:01:19] === Запуск блока: ai_morning (тест: False) ===
+[2026-12-28 08:01:19] Story memory: 93 headlines from the last 96 h
+[2026-12-28 08:01:19] RSS The Guardian: код 403
+[2026-12-28 08:01:19] RSS Wired: 10 записей
+[2026-12-28 08:01:19] RSS TechCrunch: код 403
+[2026-12-28 08:01:19] RSS Ars Technica: 20 записей
+[2026-12-28 08:01:19] RSS MIT Technology Review: 10 записей
+[2026-12-28 08:01:19] RSS BBC News: 21 записей
+[2026-12-28 08:01:19] RSS IEEE Spectrum: 30 записей
+[2026-12-28 08:01:19] AI feeds: 1 candidates from quality outlets
+[2026-12-28 08:01:20] NewsAPI (AI): пришло 23 статей
+[2026-12-28 08:01:20] Неизвестный источник (thehindubusinessline.com): AI-powered hack hits over 50 Chinese pay
+[2026-12-28 08:01:20] Неизвестный источник (m.economictimes.com): PM Modi's 2026: Bengal breakthrough, BRI
+[2026-12-28 08:01:20] Неизвестный источник (verysane.ai): AI Safety Is Mostly A Sex Cult In Berkel
+[2026-12-28 08:01:20] Неизвестный источник (smb.bluegrasslive.com): Azurity Pharmaceuticals and Flatiron Hea
+[2026-12-28 08:01:20] Неизвестный источник (business-standard.com): AI-driven cyberattacks hit China's payme
+[2026-12-28 08:01:20] Нет фото: What are the 3 types of immune systems?
+[2026-12-28 08:01:20] Неизвестный источник (digitimes.com): Analysis: Musk can't quit Nvidia yet, bu
+[2026-12-28 08:01:20] Нет фото: Do hedgehogs need grass?
+[2026-12-28 08:01:20] Неизвестный источник (milliondollarjourney.com): 2027 Economic and Stock Market Predictio
+[2026-12-28 08:01:20] Неизвестный источник (articles.mercola.com): The No. 1 Thing to Do to Protect Yoursel
+[2026-12-28 08:01:20] Неизвестный источник (articles.mercola.com): Body Burden — The Toxins We Carry
+[2026-12-28 08:01:20] Нет фото: lorybird added to PyPI
+[2026-12-28 08:01:20] Неизвестный источник (digitaljournal.com): The hidden cyber threat: How AI is expos
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: Mercedes-Benz CEO says the company's business mode
+[2026-12-28 08:01:20] Нет фото: Further AI Improvements
+[2026-12-28 08:01:20] Нет фото: deep-learning-toolkit 0.6.0
+[2026-12-28 08:01:20] Неизвестный источник (siliconangle.com): Your security budget shouldn’t be set by
+[2026-12-28 08:01:20] Неизвестный источник (siliconangle.com): Don’t suppress the Jevons paradox. In th
+[2026-12-28 08:01:20] Неизвестный источник (decrypt.co): Every AI Tool You Need in 2027
+[2026-12-28 08:01:20] Нет фото: kp26kit added to PyPI
+[2026-12-28 08:01:20] Неизвестный источник (uk.pcmag.com): Unwrapped a New PC? Do These 11 Things o
+[2026-12-28 08:01:20] Неизвестный источник (logisticsviewpoints.com): The Ten Developments That Reshaped Suppl
+[2026-12-28 08:01:20] Неизвестный источник (bgr.com): Lucille Ball's Son Starred As An AI Geni
+[2026-12-28 08:01:20] AI news: 1 candidates from quality and trusted outlets
+[2026-12-28 08:01:20] Not enough quality AI candidates, adding second-tier outlets
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: AI-powered hack hits over 50 Chinese payment firms
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: AI Safety Is Mostly A Sex Cult In Berkeley, Califo
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: AI-driven cyberattacks hit China's payment firms o
+[2026-12-28 08:01:20] Нет фото: What are the 3 types of immune systems?
+[2026-12-28 08:01:20] Нет фото: Do hedgehogs need grass?
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: 2027 Economic and Stock Market Predictions
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: The No. 1 Thing to Do to Protect Yourself from EMF
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: Body Burden — The Toxins We Carry
+[2026-12-28 08:01:20] Нет фото: lorybird added to PyPI
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: Mercedes-Benz CEO says the company's business mode
+[2026-12-28 08:01:20] Нет фото: Further AI Improvements
+[2026-12-28 08:01:20] Нет фото: deep-learning-toolkit 0.6.0
+[2026-12-28 08:01:20] Пропускаю уже отправленную: Your security budget shouldn’t be set by the peopl
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: Don’t suppress the Jevons paradox. In the AI era, 
+[2026-12-28 08:01:20] Нет фото: kp26kit added to PyPI
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: Unwrapped a New PC? Do These 11 Things on Day One
+[2026-12-28 08:01:20] Не про ИИ, пропускаю: The Ten Developments That Reshaped Supply Chain Ma
+[2026-12-28 08:01:20] AI news: 6 candidates after filtering
+[2026-12-28 08:01:22] Редакторский отбор: выбраны позиции [1, 4, 2, 3]
+[2026-12-28 08:01:23] Обрабатываю: Indian courts have more than 50 million pending cases | https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&amp;at
+[2026-12-28 08:01:24] Полный текст получен (3000 символов)
+[2026-12-28 08:01:24] Попытка 1 (qwen/qwen3.8-27b) для: Indian courts have more than 50 million 
+[2026-12-28 08:01:25] Успешно, получено 1190 символов. Заголовок: В индийских судах скопилось более 50 миллионов нерешённых дел
+[2026-12-28 08:01:25] Обрабатываю: The hidden cyber threat: How AI is exposing weaknesses in co | https://www.digitaljournal.com/article/the-hidden-cyber-threat-how-ai-
+[2026-12-28 08:01:25] Текст не совпадает с заголовком, беру описание: https://www.digitaljournal.com/article/the-hidden-cyber-thre
+[2026-12-28 08:01:25] Попытка 1 (qwen/qwen3.8-27b) для: The hidden cyber threat: How AI is expos
+[2026-12-28 08:01:26] Успешно, получено 457 символов. Заголовок: Скрытая киберугроза: ИИ обнажает уязвимости в цепочках поставок
+[2026-12-28 08:01:26] Обрабатываю: Azurity Pharmaceuticals and Flatiron Health Announce Real-Wo | https://smb.bluegrasslive.com/article/Azurity-Pharmaceuticals-and-Flat
+[2026-12-28 08:01:26] Полный текст получен (3000 символов)
+[2026-12-28 08:01:26] Попытка 1 (qwen/qwen3.8-27b) для: Azurity Pharmaceuticals and Flatiron Hea
+[2026-12-28 08:02:27] Успешно, получено 946 символов. Заголовок: Azurity и Flatiron Health объявили о запуске исследования реальных данных по хроническому миелоидному лейкозу
+[2026-12-28 08:02:27] Обрабатываю: Analysis: Musk can't quit Nvidia yet, but that cuts both way | https://www.digitimes.com/news/a20261224VL208/nvidia-industrial-allian
+[2026-12-28 08:02:28] Полный текст получен (505 символов)
+[2026-12-28 08:02:28] Попытка 1 (qwen/qwen3.8-27b) для: Analysis: Musk can't quit Nvidia yet, bu
+[2026-12-28 08:02:29] Успешно, получено 440 символов. Заголовок: Маск не может пока отказаться от Nvidia, но это обоюдоострый меч
+[2026-12-28 08:02:32] Пауза 60 секунд...
+[2026-12-28 08:03:32] Пауза 60 секунд...
+[2026-12-28 08:04:33] Пауза 60 секунд...
+[2026-12-28 08:05:33] sent_urls.txt обрезан: 304 -> 300
+[2026-12-28 08:05:33] === Блок ai_morning завершён ===
