@@ -1,43 +1,3 @@
-[2026-12-24 16:01:20] Старая новость (2026-12-22T11:37:47Z): Rise times for the Christmas Eve Supermo
-[2026-12-24 16:01:20] Старая новость (2026-12-22T10:47:05Z): Samsung announces Exynos 2700 mobile SoC
-[2026-12-24 16:01:20] Старая новость (2026-12-21T11:10:55Z): James Webb’s mysterious Little Red Dots 
-[2026-12-24 16:01:20] Мировые новости: найдено 12 после фильтрации
-[2026-12-24 16:01:22] Редакторский отбор: выбраны позиции [8, 12, 9, 2]
-[2026-12-24 16:01:23] RSS Ukrinform: 30 записей
-[2026-12-24 16:01:23] Пропускаю уже отправленную: Vice-President of Czech Senate: Ukraine's future s
-[2026-12-24 16:01:25] RSS Ukrinform: 30 записей
-[2026-12-24 16:01:25] Пропускаю уже отправленную: Russian mass attack on Kyiv kills five people in P
-[2026-12-24 16:01:25] RSS Euromaidan Press: 29 записей
-[2026-12-24 16:01:25] NewsAPI (мировые про Украину): пришло 50 статей
-[2026-12-24 16:01:25] Заблокированный источник (dailymail.com): Ukraine strikes ANOTHER key Crimea bridg
-[2026-12-24 16:01:25] Not a news item (listing, forum post), skipping: Ukrainians shelter in Kyiv’s metro stati
-[2026-12-24 16:01:25] Заблокированный источник (biztoc.com): Zelensky expects partners to react to 'R
-[2026-12-24 16:01:25] Заблокированный источник (nypost.com): LA Christmas tree sales rebound as celeb
-[2026-12-24 16:01:25] Заблокированный источник (biztoc.com): Stubb: Finland feeling effects of Ukrain
-[2026-12-24 16:01:25] Заблокированный источник (nypost.com): 10 killed after Russian missile barrages
-[2026-12-24 16:01:25] Not a news item (listing, forum post), skipping: Deadly Russian strike on Kyiv damages re
-[2026-12-24 16:01:25] Заблокированный источник (rt-english.com): European officials mock Trump envoy’s Uk
-[2026-12-24 16:01:25] Нет фото: ua-power-outage-mcp 0.2.1
-[2026-12-24 16:01:25] Заблокированный источник (rt-english.com): Western ‘help’ for Serbian blast probe c
-[2026-12-24 16:01:25] Заблокированный источник (biztoc.com): Ballistic Missiles Pummel Ukraine Just A
-[2026-12-24 16:01:25] Заблокированный источник (zerohedge.com): Ballistic Missiles Pummel Ukraine Just A
-[2026-12-24 16:01:25] Заблокированный источник (zerohedge.com): Futures Edge Higher As Trump Dithers On 
-[2026-12-24 16:01:25] Заблокированный источник (biztoc.com): Five killed in Russian attacks on Kyiv
-[2026-12-24 16:01:25] Заблокированный источник (breitbart.com): Zelensky Says Ukraine Has Attacked Russi
-[2026-12-24 16:01:25] Заблокированный источник (biztoc.com): Christmas ballet goes ahead at war-scarr
-[2026-12-24 16:01:25] Заблокированный источник (biztoc.com): Sybiha calls for war crimes prosecution 
-[2026-12-24 16:01:25] Нет фото: Russia launches heavy missile attack on 
-[2026-12-24 16:01:25] Нет фото: Russian Intelligence Troops Creep Toward
-[2026-12-24 16:01:25] Same story twice in candidates: Russian forces launch armored assault on Orikhiv f
-[2026-12-24 16:01:25] Same story twice in candidates: AFU General Staff reports over 100 Russian ceasefi
-[2026-12-24 16:01:25] Same story twice in candidates: No major air attacks, but Russia continues to viol
-[2026-12-24 16:01:25] Same story twice in candidates: Russian forces launch drone towards Zaporizhzhia d
-[2026-12-24 16:01:25] Same story twice in candidates: U.S. launches mechanism to monitor compliance with
-[2026-12-24 16:01:25] Same story twice in candidates: War update: 132 clashes on front line over past da
-[2026-12-24 16:01:25] Same story twice in candidates: Air defenses down 40 of 52 Russian drones launched
-[2026-12-24 16:01:25] Same story twice in candidates: Russia’s war casualty toll in Ukraine up by 1,448 
-[2026-12-24 16:01:25] Same story twice in candidates: Ukraine’s Defense Forces pledge to observe Christm
-[2026-12-24 16:01:25] Same story twice in candidates: Russian mass attack on Kyiv kills eight and injure
 [2026-12-24 16:01:25] Same story twice in candidates: Russian strikes kill at least 19 in Ukraine, hours
 [2026-12-24 16:01:26] Same story twice in candidates: Russian Missile Barrages Kill Civilians In Ukraini
 [2026-12-24 16:01:26] Украинские новости: найдено 88 после фильтрации
@@ -2998,3 +2958,43 @@
 [2026-12-30 08:04:32] Пауза 60 секунд...
 [2026-12-30 08:05:33] sent_urls.txt обрезан: 304 -> 300
 [2026-12-30 08:05:33] === Блок ai_morning завершён ===
+[2026-12-30 11:01:13] Загружено 300 уже отправленных новостей
+[2026-12-30 11:01:13] === Запуск блока: midday (тест: False) ===
+[2026-12-30 11:01:13] Story memory: 97 headlines from the last 96 h
+[2026-12-30 11:01:13] Неизвестный источник (thenationalnews.com): Iran war latest: Drone attack kills Indi
+[2026-12-30 11:01:13] Неизвестный источник (profootballrumors.com): Updated 2027 NFL Draft Order - ProFootba
+[2026-12-30 11:01:13] Неизвестный источник (nbcsports.com): Monday Night Football: Lions hold on to 
+[2026-12-30 11:01:13] Неизвестный источник (parade.com): Francesca Eastwood Shares Emotional Last
+[2026-12-30 11:01:13] Неизвестный источник (komonews.com): Fifth child diagnosed with measles in Ki
+[2026-12-30 11:01:13] Неизвестный источник (pagesix.com): Exclusive | Nick Cannon’s multimillion-d
+[2026-12-30 11:01:13] Неизвестный источник (variety.com): 'The Wire' Cast Reacts After White Woman
+[2026-12-30 11:01:13] Неизвестный источник (macrumors.com): Your AirPods Pro 3 Might Be Eating Your 
+[2026-12-30 11:01:13] Неизвестный источник (rollingstone.com): Zac Brown and Kendra Scott Announce Spli
+[2026-12-30 11:01:13] Неизвестный источник (thebaynet.com): SMECO Active Outages Drop Below 700, But
+[2026-12-30 11:01:13] Неизвестный источник (pbs.org): A solar eclipse, a giant asteroid and ro
+[2026-12-30 11:01:13] Неизвестный источник (mmafighting.com): Shara Bullet rocks Giga Chikadze at Hype
+[2026-12-30 11:01:13] Неизвестный источник (macrumors.com): The iOS 27 Home Screen Upgrades You Didn
+[2026-12-30 11:01:13] Неизвестный источник (courthousenews.com): Ousted Bangladesh PM Hasina says she was
+[2026-12-30 11:01:13] Неизвестный источник (9to5google.com): Gmail will keep ‘send as’ feature as Gma
+[2026-12-30 11:01:13] Лента обновлений, пропускаю: Bomb cyclone nor’easter slams East Coast
+[2026-12-30 11:01:13] Неизвестный источник (foxnews.com): Cancer survival hits 70% as expert spotl
+[2026-12-30 11:01:13] Старая новость (2026-12-28T11:00:21Z): Got sick over the holidays? Here’s what 
+[2026-12-30 11:01:13] Старая новость (2026-12-28T11:00:00Z): NASA is rolling out 'short stack' Artemi
+[2026-12-30 11:01:13] Старая новость (2026-12-28T04:41:00Z): Galaxy S27 Ultra leak names five colors 
+[2026-12-30 11:01:13] Старая новость (2026-12-27T21:16:14Z): Astronauts install spare pump; third spa
+[2026-12-30 11:01:13] Старая новость (2026-12-24T15:00:20Z): AI helps discover possible dwarf planet,
+[2026-12-30 11:01:13] Старая новость (2026-12-22T16:19:24Z): The CDC says it will reverse the spread 
+[2026-12-30 11:01:13] Мировые новости: найдено 4 после фильтрации
+[2026-12-30 11:01:15] Repeat check overruled, different events: 1 killed, 5 others injured in ‘isolated’ shooting at Califor ~ Six people injured in targeted shooting at California Sikh t
+[2026-12-30 11:01:15] Repeat dropped: Tougher U.S. chip curbs put Washington and Beijing’s trade truce to te ~ What to know about how new US chip export curbs would impact China and
+[2026-12-30 11:01:15] Repeat dropped: Flight disruptions ripple across the Americas after US attack on Cuba  ~ US launches strike against Cuba, Trump says
+[2026-12-30 11:01:15] Обрабатываю: 1 killed, 5 others injured in ‘isolated’ shooting at Califor | https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-californi
+[2026-12-30 11:01:16] Полный текст получен (3000 символов)
+[2026-12-30 11:01:16] Попытка 1 (qwen/qwen3.8-27b) для: 1 killed, 5 others injured in ‘isolated’
+[2026-12-30 11:01:17] Успешно, получено 626 символов. Заголовок: В воскресенье в сикхском храме в округе Сан-Хоакин, штат Калифорния, открыли огонь
+[2026-12-30 11:01:17] Обрабатываю: Palestinian death toll from the Israel-Hamas war has reached | https://apnews.com/article/israel-palestinians-hamas-war-death-toll-ca
+[2026-12-30 11:01:17] Попытка 1 (qwen/qwen3.8-27b) для: Palestinian death toll from the Israel-H
+[2026-12-30 11:01:18] Успешно, получено 327 символов. Заголовок: Число жертв войны в Газе достигло 75 тысяч человек
+[2026-12-30 11:01:21] Пауза 60 секунд...
+[2026-12-30 11:02:22] sent_urls.txt обрезан: 302 -> 300
+[2026-12-30 11:02:22] === Блок midday завершён ===
