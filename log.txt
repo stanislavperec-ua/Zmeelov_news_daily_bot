@@ -1,44 +1,3 @@
-[2026-12-25 11:01:09] Пропускаю уже отправленную: Christmas Eve storm could break all-time winter ra
-[2026-12-25 11:01:09] Неизвестный источник (sacbee.com): ‘Highly contagious’ virus sweeps Califor
-[2026-12-25 11:01:09] Неизвестный источник (militarnyi.com): Drones Attack Sites in Russian Rostov-on
-[2026-12-25 11:01:09] Неизвестный источник (wric.com): Adult with measles may have exposed othe
-[2026-12-25 11:01:09] Неизвестный источник (pbs.org): Federal judge halts Trump administration
-[2026-12-25 11:01:09] Неизвестный источник (channel3000.com): Wisconsin child dies from RSV - Channel 
-[2026-12-25 11:01:09] Неизвестный источник (investors.com): Anthropic Stock Rallies To Break Skid Am
-[2026-12-25 11:01:09] Неизвестный источник (macrumors.com): Apple Warns Screen Protectors Could Dama
-[2026-12-25 11:01:09] Неизвестный источник (giantbomb.com): Dylan Bakalar's Top 10 Games of 2026 - G
-[2026-12-25 11:01:09] Неизвестный источник (9to5mac.com): iPhone 20 Pro: Three new features coming
-[2026-12-25 11:01:09] Неизвестный источник (cbssports.com): Predicting full 14-team NFL playoff fiel
-[2026-12-25 11:01:09] Старая новость (2026-12-23T02:13:00Z): ‘Extremely Sophisticated Attack’: Apple 
-[2026-12-25 11:01:09] Старая новость (2026-12-22T23:46:36Z): NASA plans Christmas Eve spacewalk to re
-[2026-12-25 11:01:09] Мировые новости: найдено 6 после фильтрации
-[2026-12-25 11:01:11] Редакторский отбор: выбраны позиции [1, 5, 4, 3]
-[2026-12-25 11:01:12] Repeat dropped: After "great meeting" with Eisenkot, Trump tells Axios Iran strikes "n ~ Eisenkot says he and Trump agreed to thwart Iran's chemical weapons pr
-[2026-12-25 11:01:12] Обрабатываю: 6 Cuban exiles, including an American, locked in Havana pris | https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-pris
-[2026-12-25 11:01:12] Полный текст получен (3000 символов)
-[2026-12-25 11:01:12] Попытка 1 (qwen/qwen3.8-27b) для: 6 Cuban exiles, including an American, l
-[2026-12-25 11:01:14] Успешно, получено 1094 символов. Заголовок: В Гаване задержали шестерых кубинских эмигрантов, включая гражданина США, в тюрьме строгого режима
-[2026-12-25 11:01:14] Обрабатываю: 'I don't know that we're going to be able to do it': Trump w | https://fortune.com/2026/12/23/trump-wavers-25-million-dollar-red-cros
-[2026-12-25 11:01:14] Полный текст получен (3000 символов)
-[2026-12-25 11:01:14] Попытка 1 (qwen/qwen3.8-27b) для: 'I don't know that we're going to be abl
-[2026-12-25 11:01:15] Успешно, получено 1043 символов. Заголовок: Трамп сомневается в покупке здания Красного Креста за 25 млн долларов
-[2026-12-25 11:01:15] Обрабатываю: Three dead, two injured in Texas warehouse collapse | https://www.nbcnews.com/news/us-news/three-dead-two-injured-texas-ware
-[2026-12-25 11:01:15] Полный текст получен (1832 символов)
-[2026-12-25 11:01:15] Попытка 1 (qwen/qwen3.8-27b) для: Three dead, two injured in Texas warehou
-[2026-12-25 11:02:16] Успешно, получено 658 символов. Заголовок: Обрушение склада в Техасе унесло жизни трех человек
-[2026-12-25 11:02:16] Обрабатываю: Is Trump planning to invade Cuba? What we know | https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-
-[2026-12-25 11:02:16] Полный текст получен (3000 символов)
-[2026-12-25 11:02:16] Попытка 1 (qwen/qwen3.8-27b) для: Is Trump planning to invade Cuba? What w
-[2026-12-25 11:02:17] Успешно, получено 757 символов. Заголовок: США наращивают военное присутствие у берегов Кубы
-[2026-12-25 11:02:20] Пауза 60 секунд...
-[2026-12-25 11:03:20] Пауза 60 секунд...
-[2026-12-25 11:04:21] Пауза 60 секунд...
-[2026-12-25 11:05:21] sent_urls.txt обрезан: 304 -> 300
-[2026-12-25 11:05:21] === Блок midday завершён ===
-[2026-12-25 16:01:13] Загружено 300 уже отправленных новостей
-[2026-12-25 16:01:13] === Запуск блока: evening (тест: False) ===
-[2026-12-25 16:01:13] Story memory: 98 headlines from the last 96 h
-[2026-12-25 16:01:13] Заблокированный источник (sports.yahoo.com): Jake Paul vs. Cedric Doumbe live results
 [2026-12-25 16:01:13] Пропускаю уже отправленную: Christmas Eve storm could break all-time winter ra
 [2026-12-25 16:01:13] Заблокированный источник (finance.yahoo.com): Stock market today: Dow, S&P 500, Nasdaq
 [2026-12-25 16:01:13] Неизвестный источник (pagesix.com): Chad Lowe pens heartwrenching message to
@@ -2998,3 +2957,44 @@
 [2026-12-31 08:04:37] Пауза 60 секунд...
 [2026-12-31 08:05:37] sent_urls.txt обрезан: 304 -> 300
 [2026-12-31 08:05:37] === Блок ai_morning завершён ===
+[2026-12-31 11:01:11] Загружено 300 уже отправленных новостей
+[2026-12-31 11:01:11] === Запуск блока: midday (тест: False) ===
+[2026-12-31 11:01:11] Story memory: 98 headlines from the last 96 h
+[2026-12-31 11:01:11] Неизвестный источник (bleacherreport.com): Watch OK State Eat Edible Mascot, Celebr
+[2026-12-31 11:01:11] Неизвестный источник (bleacherreport.com): Rich Paul Reveals Draymond Green's React
+[2026-12-31 11:01:11] Неизвестный источник (katu.com): Two weeks after Burns officer fatally sh
+[2026-12-31 11:01:11] Лента обновлений, пропускаю: Trump defends Cuba attack before Latin A
+[2026-12-31 11:01:11] Неизвестный источник (marketwatch.com): Dow and S&P 500 see their first ‘death c
+[2026-12-31 11:01:11] Неизвестный источник (sfgate.com): Major Tahoe ski resorts preemptively clo
+[2026-12-31 11:01:11] Неизвестный источник (bleedinggreennation.com): NFL Power Rankings: Week 17 Edition - Bl
+[2026-12-31 11:01:11] Пропускаю уже отправленную: Fidel Castro's daughter, living in exile, says Cub
+[2026-12-31 11:01:11] Неизвестный источник (chicago.suntimes.com): City Council passes budget on last day b
+[2026-12-31 11:01:11] Неизвестный источник (9to5google.com): Google removing ‘Camera Coach’ from the 
+[2026-12-31 11:01:11] Пропускаю уже отправленную: Measles surges toward 10,000 US cases - AP News
+[2026-12-31 11:01:11] Неизвестный источник (foxnews.com): New Alzheimer’s blood test rivals costly
+[2026-12-31 11:01:11] Неизвестный источник (hollywoodreporter.com): Joyce Carol Oates Body Shames Seth Rogen
+[2026-12-31 11:01:11] Неизвестный источник (variety.com): Top-Rated Television Networks: Ranking 2
+[2026-12-31 11:01:11] Неизвестный источник (space.com): Birds of a different feather photo of th
+[2026-12-31 11:01:11] Старая новость (2026-12-29T11:00:00Z): The top 10 astronomical discoveries of 2
+[2026-12-31 11:01:11] Старая новость (2026-12-29T08:00:00Z): RPG dev hopes GTA 6 lead Jason seriously
+[2026-12-31 11:01:11] Мировые новости: найдено 10 после фильтрации
+[2026-12-31 11:01:13] Редакторский отбор: выбраны позиции [5, 3, 2, 7]
+[2026-12-31 11:01:16] Repeat dropped: Casualties, blackouts reported as Russia targets Kyiv with missiles, d ~ Russian strikes on Ukraine kill 4 and bring new blackouts ahead of pla
+[2026-12-31 11:01:16] Repeat dropped: Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - AP ~ Google says cutting-edge AI code stolen in Christmas hack
+[2026-12-31 11:01:16] Обрабатываю: Trump says Rubio having ‘extremely good talks’ with Cuba in  | https://www.politico.com/news/2026/12/29/trump-rubio-cuba-us-strikes-0
+[2026-12-31 11:01:16] Попытка 1 (qwen/qwen3.8-27b) для: Trump says Rubio having ‘extremely good 
+[2026-12-31 11:01:17] Успешно, получено 386 символов. Заголовок: Трамп заявил о плодотворных переговорах с Кубой
+[2026-12-31 11:01:17] Обрабатываю: Massive storm moves into California with blizzard conditions | https://apnews.com/article/extreme-weather-storm-atmospheric-river-cal
+[2026-12-31 11:01:17] Попытка 1 (qwen/qwen3.8-27b) для: Massive storm moves into California with
+[2026-12-31 11:01:18] Успешно, получено 391 символов. Заголовок: Мощный зимний шторм обрушился на Калифорнию, принеся обильные осадки и метельные условия
+[2026-12-31 11:01:18] Обрабатываю: Michigan hospital ERs feel strain as flu, COVID-19, RSV case | https://www.freep.com/story/news/health/2026/12/29/michigan-flu-activi
+[2026-12-31 11:01:18] Попытка 1 (qwen/qwen3.8-27b) для: Michigan hospital ERs feel strain as flu
+[2026-12-31 11:01:20] Успешно, получено 358 символов. Заголовок: Больницы Мичигана испытывают острый дефицит ресурсов из-за резкого роста числа пациентов с респираторными заболеваниями
+[2026-12-31 11:01:20] Обрабатываю: Trump will sign the college sports bill into law at the Whit | https://apnews.com/article/trump-college-sports-bill-sign-white-house-
+[2026-12-31 11:01:20] Попытка 1 (qwen/qwen3.8-27b) для: Trump will sign the college sports bill 
+[2026-12-31 11:01:46] Успешно, получено 391 символов. Заголовок: Трамп подпишет закон о реформе студенческого спорта в Белом доме
+[2026-12-31 11:01:48] Пауза 60 секунд...
+[2026-12-31 11:02:49] Пауза 60 секунд...
+[2026-12-31 11:03:49] Пауза 60 секунд...
+[2026-12-31 11:04:50] sent_urls.txt обрезан: 304 -> 300
+[2026-12-31 11:04:50] === Блок midday завершён ===
