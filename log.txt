@@ -1,50 +1,3 @@
-[2026-12-26 11:01:19] Repeat dropped: OpenAI’s Altman warns AI has reached a turning point, urges stronger f ~ Sam Altman Calls for Federal Oversight as AI Models ‘Are Now Smarter T
-[2026-12-26 11:01:19] Repeat dropped: Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ce ~ Christmas Eve storm could break all-time winter rain records. Here's t
-[2026-12-26 11:01:19] Обрабатываю: Trump questions suspected Russian sabotage behind Serbia bla | https://apnews.com/article/trump-serbia-explosions-russia-sabotage-dro
-[2026-12-26 11:01:19] Попытка 1 (qwen/qwen3.8-27b) для: Trump questions suspected Russian sabota
-[2026-12-26 11:01:20] Успешно, получено 412 символов. Заголовок: Трамп сомневается в причастности России к взрывам в Сербии
-[2026-12-26 11:01:20] Обрабатываю: Musk blasts House Democrat as ‘traitor to the United States’ | https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-tra
-[2026-12-26 11:01:20] Попытка 1 (qwen/qwen3.8-27b) для: Musk blasts House Democrat as ‘traitor t
-[2026-12-26 11:01:20] Успешно, получено 358 символов. Заголовок: Маск назвал демократа предателем из-за запроса по Starlink
-[2026-12-26 11:01:20] Обрабатываю: OpenAI reveals details about ‘wedding’ organised by its AI a | https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about
-[2026-12-26 11:01:20] Полный текст получен (3000 символов)
-[2026-12-26 11:01:20] Попытка 1 (qwen/qwen3.8-27b) для: OpenAI reveals details about ‘wedding’ o
-[2026-12-26 11:01:21] Успешно, получено 786 символов. Заголовок: OpenAI раскрыла детали виртуальной свадьбы, организованной её ИИ-агентами
-[2026-12-26 11:01:21] Обрабатываю: What 2026 taught me about doing more with less | https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doin
-[2026-12-26 11:01:22] Текст не совпадает с заголовком, беру описание: https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-
-[2026-12-26 11:01:22] Попытка 1 (qwen/qwen3.8-27b) для: What 2026 taught me about doing more wit
-[2026-12-26 11:02:22] Успешно, получено 403 символов. Заголовок: Автор Ars Technica делится опытом сборки устройств на дешёвом железе
-[2026-12-26 11:02:25] Пауза 60 секунд...
-[2026-12-26 11:03:26] Пауза 60 секунд...
-[2026-12-26 11:04:26] Пауза 60 секунд...
-[2026-12-26 11:05:27] sent_urls.txt обрезан: 304 -> 300
-[2026-12-26 11:05:27] === Блок midday завершён ===
-[2026-12-26 16:01:13] Загружено 300 уже отправленных новостей
-[2026-12-26 16:01:13] === Запуск блока: evening (тест: False) ===
-[2026-12-26 16:01:13] Story memory: 99 headlines from the last 96 h
-[2026-12-26 16:01:14] Неизвестный источник (nbcwashington.com): Trump's Christmas Eve calls with kids ta
-[2026-12-26 16:01:14] Неизвестный источник (espn.com): NFL Week 16, Christmas games preview: Pi
-[2026-12-26 16:01:14] Неизвестный источник (nbcsports.com): NFL Playoff Picture 2026: Updated AFC an
-[2026-12-26 16:01:14] Неизвестный источник (wmtw.com): Track live: Tens of thousands lose power
-[2026-12-26 16:01:14] Пропускаю уже отправленную: Trump questions suspected Russian sabotage behind 
-[2026-12-26 16:01:14] Неизвестный источник (thehackernews.com): iOS Certificate Flaw Could Let Nearby At
-[2026-12-26 16:01:14] Неизвестный источник (the-independent.com): Clint Eastwood’s cause of death released
-[2026-12-26 16:01:14] Неизвестный источник (gizmodo.com): OpenAI Shares Images From the Wedding He
-[2026-12-26 16:01:14] Неизвестный источник (topgear.com): Merry Christmas from TopGear.com! Here a
-[2026-12-26 16:01:14] Неизвестный источник (bleacherreport.com): Jake Paul Loses to Cedric Doumbe via KO,
-[2026-12-26 16:01:14] Заблокированный источник (sports.yahoo.com): 2026 NBA Christmas Day games, ranked: Le
-[2026-12-26 16:01:14] Неизвестный источник (9to5mac.com): iPhone 20 Pro leak offers a closer look 
-[2026-12-26 16:01:14] Неизвестный источник (phonearena.com): Rumor says Google will do something unus
-[2026-12-26 16:01:14] Неизвестный источник (gothamist.com): Wettest. Christmas. Eve. Ever: NYC shatt
-[2026-12-26 16:01:14] Неизвестный источник (hollywoodreporter.com): ‘Jumanji: Open World’ to Lead New Christ
-[2026-12-26 16:01:14] Неизвестный источник (phys.org): JWST spots 'The Bazaar,' a group of earl
-[2026-12-26 16:01:14] Неизвестный источник (investors.com): Stock Market Jumpstarts Santa Claus Rall
-[2026-12-26 16:01:14] Пропускаю уже отправленную: Abandonment of safe medical advice by large langua
-[2026-12-26 16:01:14] Неизвестный источник (who13.com): New measles exposure location identified
-[2026-12-26 16:01:14] Неизвестный источник (giantbomb.com): Dan Amrich's Top 10 Games That He Played
-[2026-12-26 16:01:14] Неизвестный источник (slashfilm.com): Avengers: Doomsday Co-Director Joe Russo
-[2026-12-26 16:01:14] Not an English headline, skipping: Zelenskyy on Christmas Eve: Russia can't
-[2026-12-26 16:01:14] Старая новость (2026-12-24T12:00:10Z): We made some big predictions for 2026 in
 [2026-12-26 16:01:14] Старая новость (2026-12-24T11:30:37Z): Biggest supermoon of 2026 dazzles skywat
 [2026-12-26 16:01:14] Старая новость (2026-12-23T21:09:00Z): ‘Highly contagious’ virus sweeps Califor
 [2026-12-26 16:01:14] Мировые новости: найдено 4 после фильтрации
@@ -2998,3 +2951,50 @@
 [2027-01-01 08:04:34] Пауза 60 секунд...
 [2027-01-01 08:05:35] sent_urls.txt обрезан: 304 -> 300
 [2027-01-01 08:05:35] === Блок ai_morning завершён ===
+[2027-01-01 11:01:11] Загружено 300 уже отправленных новостей
+[2027-01-01 11:01:11] === Запуск блока: midday (тест: False) ===
+[2027-01-01 11:01:11] Story memory: 99 headlines from the last 96 h
+[2027-01-01 11:01:11] Неизвестный источник (foxnews.com): Utah keeps undefeated season alive, rout
+[2027-01-01 11:01:11] Неизвестный источник (the-independent.com): Pedro Pascal fires back at critics of bo
+[2027-01-01 11:01:11] Неизвестный источник (nbcsportsbayarea.com): What jersey number, locker space Anthony
+[2027-01-01 11:01:11] Неизвестный источник (kmbc.com): From a new wild cat to a spider with a d
+[2027-01-01 11:01:11] Неизвестный источник (hollywoodreporter.com): Peter Walker, Marlboro Man and Actor in 
+[2027-01-01 11:01:11] Неизвестный источник (pbs.org): What makes this week's storms in Califor
+[2027-01-01 11:01:11] Пропускаю уже отправленную: Xi Has Reason to Wait on Taiwan After Trump Invasi
+[2027-01-01 11:01:11] Пропускаю уже отправленную: Kim Jong Un says U.S. actions in Cuba justify Nort
+[2027-01-01 11:01:11] Пропускаю уже отправленную: Asian Stocks Set to Drop After Hawkish Fed Minutes
+[2027-01-01 11:01:11] Неизвестный источник (macrumors.com): Everything Apple is Releasing in 2027: A
+[2027-01-01 11:01:11] Неизвестный источник (nhl.com): Kucherov suspended without pay by Lightn
+[2027-01-01 11:01:11] Заблокированный источник (finance.yahoo.com): The S&P 500 just flashed a ‘death cross’
+[2027-01-01 11:01:11] Пропускаю уже отправленную: Rates of respiratory viruses are high, but there's
+[2027-01-01 11:01:11] Неизвестный источник (usatoday.com): Travis Kelce reveals 'sweet' Christmas g
+[2027-01-01 11:01:11] Заблокированный источник (nypost.com): Nvidia boss Jensen Huang flew to China w
+[2027-01-01 11:01:11] Заблокированный источник (nypost.com): Worried about GLP-1 blindness? People wi
+[2027-01-01 11:01:11] Неизвестный источник (9to5mac.com): New iPhone 20 Pro leak signals an unexpe
+[2027-01-01 11:01:11] Неизвестный источник (phys.org): How life could survive Mars' harsh condi
+[2027-01-01 11:01:11] Неизвестный источник (sammobile.com): Galaxy Unpacked date for Galaxy S27 seri
+[2027-01-01 11:01:11] Старая новость (2026-12-29T21:48:13Z): Beetles, spiders and flies, oh my! Scien
+[2027-01-01 11:01:11] Старая новость (2026-12-29T14:47:07Z): Birds of a different feather photo of th
+[2027-01-01 11:01:11] Мировые новости: найдено 6 после фильтрации
+[2027-01-01 11:01:14] Редакторский отбор: выбраны позиции [3, 1, 4, 2]
+[2027-01-01 11:01:15] Repeat dropped: Trump sends formal war powers notification on Cuba to Congress - NBC N ~ Trump says Rubio having ‘extremely good talks’ with Cuba in wake of US
+[2027-01-01 11:01:15] Repeat dropped: Marco Rubio dreamed of setting foot in a free Cuba. Now he’s under fir ~ Trump says Rubio having ‘extremely good talks’ with Cuba in wake of US
+[2027-01-01 11:01:15] Repeat dropped: Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty  ~ Trump says Rubio having ‘extremely good talks’ with Cuba in wake of US
+[2027-01-01 11:01:15] Обрабатываю: Institutional failure allowed for Epstein abuse at New Mexic | https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-
+[2027-01-01 11:01:16] Полный текст получен (3000 символов)
+[2027-01-01 11:01:16] Попытка 1 (qwen/qwen3.8-27b) для: Institutional failure allowed for Epstei
+[2027-01-01 11:01:17] Ответ модели без нужной структуры (1901 символов): Специальный комитет законодательного органа Нью-Мексико опубликовал доклад о системных сбоях, позволивших Джеффри Эпштейну эксплуатировать женщин и девушек на ранчо. Депутат Андреа Ромеро заявила, что
+[2027-01-01 11:01:22] Попытка 2 (qwen/qwen3.8-27b) для: Institutional failure allowed for Epstei
+[2027-01-01 11:02:19] Успешно, получено 1237 символов. Заголовок: Отчёт о системном сбое в штате Нью-Мексико
+[2027-01-01 11:02:19] Обрабатываю: Special meeting to speed up Trump’s construction projects ca | https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-
+[2027-01-01 11:02:31] Полный текст не скачался (ReadTimeout): https://www.washingtonpost.com/politics/2026/12/30/trump-off
+[2027-01-01 11:02:31] Попытка 1 (qwen/qwen3.8-27b) для: Special meeting to speed up Trump’s cons
+[2027-01-01 11:02:31] Успешно, получено 441 символов. Заголовок: Судья разрешил Национальной комиссии по планированию столицы провести внеочередное заседание для ускорения строительных проектов Дональда Трампа
+[2027-01-01 11:02:31] Обрабатываю: Smart gadget vendors made dumb devices feel smart in 2026 | https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb
+[2027-01-01 11:02:31] Полный текст получен (1765 символов)
+[2027-01-01 11:02:31] Попытка 1 (qwen/qwen3.8-27b) для: Smart gadget vendors made dumb devices f
+[2027-01-01 11:02:32] Успешно, получено 397 символов. Заголовок: Смарт-холодильники Samsung в Корее остались без питания
+[2027-01-01 11:02:35] Пауза 60 секунд...
+[2027-01-01 11:03:35] Пауза 60 секунд...
+[2027-01-01 11:04:36] sent_urls.txt обрезан: 303 -> 300
+[2027-01-01 11:04:36] === Блок midday завершён ===
