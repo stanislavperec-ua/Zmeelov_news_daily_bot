@@ -1,49 +1,3 @@
-[2026-12-27 16:01:22] Спорт, пропускаю: Explaining generic Canada jerseys, lack 
-[2026-12-27 16:01:22] Заблокированный источник (zerohedge.com): Pentagon Wants 500-Kilowatt Laser Gun To
-[2026-12-27 16:01:22] Нет фото: Russia attacks Kyiv after Christmas ceas
-[2026-12-27 16:01:22] Заблокированный источник (rt-english.com): Russia resumes strikes on Ukraine’s mili
-[2026-12-27 16:01:22] Заблокированный источник (biztoc.com): Russia: Ukraine violated ceasefire 5,924
-[2026-12-27 16:01:22] Заблокированный источник (dailymail.com): Russia strikes Ukraine hour after Christ
-[2026-12-27 16:01:22] Заблокированный источник (rt-english.com): Zelensky rival parrots British ‘deep sta
-[2026-12-27 16:01:22] Заблокированный источник (zerohedge.com): Spain, France, & Italy Absorb Nearly 90%
-[2026-12-27 16:01:22] Same story twice in candidates: Expert comments on Belarus placing security forces
-[2026-12-27 16:01:22] Same story twice in candidates: Recovery from Russian strikes most challenging in 
-[2026-12-27 16:01:22] Same story twice in candidates: Russian attack damages apartment building in Kyiv,
-[2026-12-27 16:01:22] Same story twice in candidates: Injury toll from Russian strike on Kremenchuk rise
-[2026-12-27 16:01:22] Same story twice in candidates: Russian attacks damage half of Zaporizhzhia’s apar
-[2026-12-27 16:01:22] Same story twice in candidates: Russian forces strike truck parking lot in Lutsk, 
-[2026-12-27 16:01:22] Same story twice in candidates: Ukraine’s own ballistic missiles strike Russian mi
-[2026-12-27 16:01:22] Same story twice in candidates: Russia deploys additional EW systems affecting Sta
-[2026-12-27 16:01:22] Same story twice in candidates: Russian airstrike on Sloviansk kills one, injures 
-[2026-12-27 16:01:22] Same story twice in candidates: Russian attempts to infiltrate Kupiansk through un
-[2026-12-27 16:01:22] Same story twice in candidates: Fresh attack on Kremenchuk kills one, injures thre
-[2026-12-27 16:01:22] Same story twice in candidates: Russia launches 87 missiles, more than 1,750 drone
-[2026-12-27 16:01:22] Same story twice in candidates: Russian drones damage apartment building in Kyiv r
-[2026-12-27 16:01:22] Same story twice in candidates: Russian drone strikes spark fires at warehouses an
-[2026-12-27 16:01:22] Same story twice in candidates: Russian drone hits five-story apartment block in K
-[2026-12-27 16:01:22] Same story twice in candidates: Russian drone attack kills man in Ivano-Frankivsk 
-[2026-12-27 16:01:22] Same story twice in candidates: Russian drone attacks damage property in four dist
-[2026-12-27 16:01:22] Same story twice in candidates: Two people injured, civilian infrastructure damage
-[2026-12-27 16:01:22] Same story twice in candidates: Russian forces strike energy infrastructure facili
-[2026-12-27 16:01:22] Same story twice in candidates: Defense plant in Russia’s Bryansk region hit by mi
-[2026-12-27 16:01:22] Same story twice in candidates: War update: 154 clashes on front line over past da
-[2026-12-27 16:01:22] Same story twice in candidates: Air defenses down 192 drones in Russian overnight 
-[2026-12-27 16:01:22] Same story twice in candidates: Russia’s war casualty toll in Ukraine up by 2,110 
-[2026-12-27 16:01:22] Same story twice in candidates: Russia hits Kyiv after Christmas truce ends as Fin
-[2026-12-27 16:01:22] Same story twice in candidates: Russian strikes pummel Ukraine as Christmas ceasef
-[2026-12-27 16:01:22] Same story twice in candidates: Kyiv missile attack kills one and cuts off water a
-[2026-12-27 16:01:22] Same story twice in candidates: Russia hits Kyiv after truce ends; Finland probes 
-[2026-12-27 16:01:22] Украинские новости: найдено 61 после фильтрации
-[2026-12-27 16:01:24] Редакторский отбор: выбраны позиции [13, 7]
-[2026-12-27 16:01:24] NewsAPI (Харьков, все издания): пришло 4 статей
-[2026-12-27 16:01:25] RSS Ukrinform: 30 записей
-[2026-12-27 16:01:26] RSS Ukrinform: 30 записей
-[2026-12-27 16:01:26] RSS Euromaidan Press: 29 записей
-[2026-12-27 16:01:26] Заблокированный источник (thegatewaypundit.com): Russian Strike Kills Mother and Two Daug
-[2026-12-27 16:01:26] Старая новость (2026-12-25T14:29:00Z): He left Mexico after an offer of well-pa
-[2026-12-27 16:01:26] Старая новость (2026-12-25T13:35:00Z): That neighbor in your Kyiv chat may be a
-[2026-12-27 16:01:26] Старая новость (2026-12-25T13:06:10Z): A drone fell in a Moldovan field. Police
-[2026-12-27 16:01:26] Старая новость (2026-12-25T12:45:07Z): Finland downed a very likely Russian cru
 [2026-12-27 16:01:26] Старая новость (2026-12-25T10:09:28Z): Less than two weeks after reportedly sig
 [2026-12-27 16:01:26] Старая новость (2026-12-25T08:53:15Z): The Kremlin claims both sides are observ
 [2026-12-27 16:01:26] Старая новость (2026-12-24T17:10:49Z): Soviet habits out, accountability in: Uk
@@ -2998,3 +2952,49 @@
 [2027-01-02 08:05:38] Пауза 60 секунд...
 [2027-01-02 08:06:39] sent_urls.txt обрезан: 304 -> 300
 [2027-01-02 08:06:39] === Блок ai_morning завершён ===
+[2027-01-02 11:01:06] Загружено 300 уже отправленных новостей
+[2027-01-02 11:01:06] === Запуск блока: midday (тест: False) ===
+[2027-01-02 11:01:06] Story memory: 99 headlines from the last 96 h
+[2027-01-02 11:01:07] Неизвестный источник (variety.com): Dave Chappelle Makes Homophobic Joke Abo
+[2027-01-02 11:01:07] Неизвестный источник (kcra.com): California Supreme Court denies Gov. New
+[2027-01-02 11:01:07] Неизвестный источник (nbcsports.com): Thursday Night Football: Bengals clinch 
+[2027-01-02 11:01:07] Неизвестный источник (rollingstone.com): Taylor Swift Delivers Surprise Message D
+[2027-01-02 11:01:07] Спорт, пропускаю: Trump’s East Potomac golf course plan cl
+[2027-01-02 11:01:07] Пропускаю уже отправленную: At least 60 dead after avalanche buries Kashmir vi
+[2027-01-02 11:01:07] Пропускаю уже отправленную: Norfolk Southern settles with Ohio and Pennsylvani
+[2027-01-02 11:01:07] Неизвестный источник (6abc.com): Respiratory illnesses surge as doctors w
+[2027-01-02 11:01:07] Пропускаю уже отправленную: Britain enacts groundbreaking law to create a smok
+[2027-01-02 11:01:07] Неизвестный источник (fool.com): Prediction: Nvidia Stock Will Trade at T
+[2027-01-02 11:01:07] Заблокированный источник (sports.yahoo.com): BYU's Bear Bachmeier grew up breaking th
+[2027-01-02 11:01:07] Пропускаю уже отправленную: Millions of iPhones may be vulnerable to hackers, 
+[2027-01-02 11:01:07] Неизвестный источник (omaha.com): Husker Report Card: Grading Nebraska's R
+[2027-01-02 11:01:07] Неизвестный источник (space.com): Party at the Artemis launch pad photo of
+[2027-01-02 11:01:07] Неизвестный источник (seattletimes.com): What to watch in January on Netflix, HBO
+[2027-01-02 11:01:07] Неизвестный источник (sciencealert.com): The Y Chromosome May Be Slowly Vanishing
+[2027-01-02 11:01:07] Старая новость (2026-12-31T11:00:00Z): Travel through cosmic time with the best
+[2027-01-02 11:01:07] Старая новость (2026-12-31T09:00:21Z): Meteor showers, supermoons and eclipses 
+[2027-01-02 11:01:07] Старая новость (2026-12-30T21:43:59Z): Everything Apple is Releasing in 2027: A
+[2027-01-02 11:01:07] Мировые новости: найдено 7 после фильтрации
+[2027-01-02 11:01:08] Редакторский отбор: выбраны позиции [1, 3, 5, 2]
+[2027-01-02 11:01:10] Repeat check overruled, different events: The government squeezes in one more startup stake before 202 ~ The FAA secures the option to buy potential 10% stake in AI 
+[2027-01-02 11:01:10] Repeat dropped: Rose Parade is postponed by a day as giant storm drenches California - ~ Rains hit California as a major atmospheric river storm is set to soak
+[2027-01-02 11:01:10] Обрабатываю: The year ahead: What the world can expect in 2027 | https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027
+[2027-01-02 11:01:11] Полный текст получен (3000 символов)
+[2027-01-02 11:01:11] Попытка 1 (qwen/qwen3.8-27b) для: The year ahead: What the world can expec
+[2027-01-02 11:01:12] Успешно, получено 795 символов. Заголовок: 2027 год: мировые перспективы и ключевые события
+[2027-01-02 11:01:12] Обрабатываю: Rains hit California as a major atmospheric river storm is s | https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmo
+[2027-01-02 11:01:12] Полный текст получен (3000 символов)
+[2027-01-02 11:01:12] Попытка 1 (qwen/qwen3.8-27b) для: Rains hit California as a major atmosphe
+[2027-01-02 11:01:14] Успешно, получено 638 символов. Заголовок: Мощный атмосферный фронт обрушил на Калифорнию ливни, вызвав наводнения и эвакуации
+[2027-01-02 11:01:14] Обрабатываю: The government squeezes in one more startup stake before 202 | https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-
+[2027-01-02 11:01:14] Полный текст получен (3000 символов)
+[2027-01-02 11:01:14] Попытка 1 (qwen/qwen3.8-27b) для: The government squeezes in one more star
+[2027-01-02 11:01:15] Успешно, получено 971 символов. Заголовок: Правительство США зафиксировало последнюю долю в стартапе перед 2027 годом
+[2027-01-02 11:01:15] Обрабатываю: Trump says EPA's Lee Zeldin will serve as acting US ambassad | https://apnews.com/article/trump-united-nations-ambassador-lee-zeldin-
+[2027-01-02 11:01:15] Попытка 1 (qwen/qwen3.8-27b) для: Trump says EPA's Lee Zeldin will serve a
+[2027-01-02 11:02:16] Успешно, получено 365 символов. Заголовок: Трамп назначил Зельдина исполняющим обязанности посла США в ООН
+[2027-01-02 11:02:19] Пауза 60 секунд...
+[2027-01-02 11:03:19] Пауза 60 секунд...
+[2027-01-02 11:04:20] Пауза 60 секунд...
+[2027-01-02 11:05:21] sent_urls.txt обрезан: 304 -> 300
+[2027-01-02 11:05:21] === Блок midday завершён ===
